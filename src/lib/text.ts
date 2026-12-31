@@ -33,9 +33,14 @@ export function keyWords(s: string): string[] {
     .map((w) => w.replace(/[sx]$/, ''));
 }
 
+/** "2 800": French groups thousands with a narrow space. */
+export function number(n: number): string {
+  return String(n).replace(/\B(?=(\d{3})+$)/g, '\u202f');
+}
+
 export function plural(n: number, one: string, many = `${one}s`): string {
   // French uses the singular for 0 and 1.
-  return `${n}\u00a0${Math.abs(n) < 2 ? one : many}`;
+  return `${number(n)}\u00a0${Math.abs(n) < 2 ? one : many}`;
 }
 
 /** Font size, in % of the card's width, that lets the longest word and the whole name fit. */

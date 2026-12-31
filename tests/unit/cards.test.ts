@@ -35,6 +35,10 @@ describe('text helpers', () => {
     expect([plural(0, 'point'), plural(1, 'point'), plural(2, 'point')]).toEqual(['0\u00a0point', '1\u00a0point', '2\u00a0points']);
   });
 
+  it('groups thousands with a narrow space', () => {
+    expect([plural(999, 'carte'), plural(2800, 'carte'), plural(12800, 'carte')]).toEqual(['999\u00a0cartes', '2\u202f800\u00a0cartes', '12\u202f800\u00a0cartes']);
+  });
+
   it('never separates a number, or ! and ?, from the word before', () => {
     expect(typo("C'est parti ! Encore 30 s ?")).toBe('C’est parti\u00a0! Encore 30\u00a0s\u00a0?');
   });

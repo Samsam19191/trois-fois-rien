@@ -1,6 +1,6 @@
 import { CARDS } from '../../lib/cards';
 import { SKINS } from '../../lib/settings';
-import { plural } from '../../lib/text';
+import { number, plural } from '../../lib/text';
 import { applyUpdate, useUpdateAvailable } from '../../platform/pwa';
 import { sounds } from '../../platform/sound';
 import { RoundMark, Switch, t, TopBar } from '../components';
@@ -51,7 +51,7 @@ export function SettingsScreen() {
         </section>
         <section class="panel">
           <h2>{t('Cartes')}</h2>
-          <p>{t(`${plural(seen, 'carte déjà vue', 'cartes déjà vues')} sur ${CARDS.length}. Les cartes jamais vues sortent toujours en premier.`)}</p>
+          <p>{t(`${plural(seen, 'carte déjà vue', 'cartes déjà vues')} sur ${number(CARDS.length)}. Les cartes jamais vues sortent toujours en premier.`)}</p>
           <button type="button" class="btn small plain" disabled={!seen} onClick={() => void reset()}>{t('Remélanger toutes les cartes')}</button>
         </section>
         <section class="panel">
