@@ -48,7 +48,7 @@ Zinédine Zidane | Footballeur, champion du monde 1998
 Lionel Messi | Footballeur argentin
 Cristiano Ronaldo | Footballeur portugais
 Neymar | Footballeur brésilien
-Antoine Griezmann | Footballeur français
+Antoine Griezmann | Footballeur surnommé « Grizou »
 Antoine Dupont | Rugbyman français, demi de mêlée
 Rafael Nadal | Tennisman espagnol, roi de Roland-Garros
 Roger Federer | Tennisman suisse
@@ -60,7 +60,6 @@ Michael Jordan | Basketteur américain des Chicago Bulls
 LeBron James | Basketteur américain
 Victor Wembanyama | Très grand basketteur français
 Léon Marchand | Nageur français, champion olympique
-Tiger Woods | Golfeur américain
 Squeezie | Youtubeur français
 Cyprien | Youtubeur français
 Barack Obama | Ancien président des États-Unis
@@ -88,11 +87,12 @@ Jennifer Lopez | Chanteuse et actrice, « On the Floor »
 Mika | Chanteur, « Relax, Take It Easy »
 DJ Snake | DJ français, « Taki Taki »
 BTS | Groupe de K-pop, « Dynamite »
-Kids United | Groupe d'enfants chanteurs
 Lamine Yamal | Footballeur espagnol du Barça
 Stephen Curry | Basketteur américain, roi du tir à trois points
 N'Golo Kanté | Footballeur, « il est petit, il est gentil »
 Paul Pogba | Footballeur, champion du monde 2018
+Walt Disney | Créateur de Mickey
+Tibo InShape | Youtubeur musclé
 # normal
 Édith Piaf | Chanteuse, « La Vie en rose »
 Charles Aznavour | Chanteur, « La Bohème »
@@ -214,10 +214,10 @@ Guillaume Canet | Acteur et réalisateur, « Les Petits Mouchoirs »
 François Cluzet | Acteur, « Intouchables »
 Gilles Lellouche | Acteur et réalisateur, « Le Grand Bain »
 Pierre Niney | Acteur, « Le Comte de Monte-Cristo »
-François Civil | Acteur, D'Artagnan au cinéma
-Adèle Exarchopoulos | Actrice, « La Vie d'Adèle »
+François Civil | Acteur, d'Artagnan au cinéma
+Adèle Exarchopoulos | Actrice, « L'Amour ouf »
 Virginie Efira | Actrice belge, ancienne animatrice
-Camille Cottin | Actrice, « Connasse », « Dix pour cent »
+Camille Cottin | Actrice, « Dix pour cent »
 Franck Dubosc | Acteur, « Camping »
 Alexandra Lamy | Actrice, Chouchou dans « Un gars, une fille »
 Léa Seydoux | Actrice, James Bond girl
@@ -231,7 +231,6 @@ Quentin Tarantino | Réalisateur, « Pulp Fiction »
 Tim Burton | Réalisateur, « Edward aux mains d'argent »
 James Cameron | Réalisateur, « Titanic », « Avatar »
 Hayao Miyazaki | Cinéaste japonais, « Mon voisin Totoro »
-Walt Disney | Créateur de Mickey
 Johnny Depp | Acteur, « Pirates des Caraïbes »
 George Clooney | Acteur, « Urgences »
 Robert De Niro | Acteur, « Taxi Driver »
@@ -266,7 +265,7 @@ Pierre Desproges | Humoriste, « Chroniques de la haine ordinaire »
 Muriel Robin | Humoriste, sketch « L'Addition »
 Élie Semoun | Humoriste, « Les Petites Annonces »
 Laurent Gerra | Imitateur
-Nicolas Canteloup | Imitateur
+Nicolas Canteloup | Imitateur, « C'est Canteloup »
 Anne Roumanoff | Humoriste, « On ne nous dit pas tout »
 Mimie Mathy | Actrice, « Joséphine, ange gardien »
 Les Inconnus | Trio comique, « Les Trois Frères »
@@ -320,7 +319,7 @@ Simone Biles | Gymnaste américaine
 Surya Bonaly | Patineuse artistique française
 Tony Estanguet | Céiste, patron des JO de Paris 2024
 Clarisse Agbégnénou | Judoka française
-David Douillet | Judoka français
+David Douillet | Judoka, double champion olympique
 Nikola Karabatic | Handballeur français
 Sébastien Chabal | Rugbyman barbu surnommé « l'Homme des cavernes »
 Alain Prost | Pilote de F1 français
@@ -342,15 +341,13 @@ Kate Middleton | Princesse de Galles, épouse de William
 Meghan Markle | Épouse du prince Harry
 Le prince William | Fils aîné de Charles III
 Le prince Albert de Monaco | Souverain du Rocher
-Nicolas Sarkozy | Ancien président de la République
-François Hollande | Ancien président de la République
-Brigitte Macron | Épouse d'Emmanuel Macron
+Nicolas Sarkozy | Ancien président, mari de Carla Bruni
+François Hollande | Ancien président, « Moi président… »
 Angela Merkel | Ancienne chancelière allemande
 Greta Thunberg | Militante suédoise pour le climat
 Oprah Winfrey | Animatrice de télévision américaine
 Kim Kardashian | Vedette américaine de télé-réalité
 Nabilla | « Allô, non mais allô, quoi »
-Loana | Gagnante de « Loft Story »
 Léna Situations | Youtubeuse et créatrice de contenu
 Mcfly et Carlito | Duo de youtubeurs
 Inoxtag | Youtubeur parti gravir l'Everest
@@ -367,7 +364,7 @@ Annie Cordy | Chanteuse belge, « Tata Yoyo »
 Line Renaud | Chanteuse et meneuse de revue
 Patrick Sébastien | Animateur, « Le Plus Grand Cabaret du monde »
 Nolwenn Leroy | Chanteuse bretonne, « Cassé »
-Grégory Lemarchal | Gagnant de la « Star Academy »
+Grégory Lemarchal | Gagnant de la « Star Academy », « Écris l'histoire »
 Matthieu Chedid | Chanteur aux cheveux en M, « Machistador »
 Diam's | Rappeuse, « La Boulette »
 The Weeknd | Chanteur canadien, « Blinding Lights »
@@ -417,7 +414,9 @@ Pauline Ferrand-Prévot | Cycliste, gagnante du Tour de France femmes
 Charles Leclerc | Pilote de F1 monégasque
 Jeff Bezos | Fondateur d'Amazon
 Bernard Tapie | Homme d'affaires et patron de l'OM
-Boris Johnson | Ancien Premier ministre anglais décoiffé
+Boris Johnson | Ancien Premier ministre britannique décoiffé
 Camilla | Reine consort, épouse de Charles III
-Bernadette Chirac | Première dame aux pièces jaunes
+Bernadette Chirac | Ancienne première dame, les Pièces jaunes
 Geneviève de Fontenay | Dame au chapeau de Miss France
+Tiger Woods | Golfeur américain
+Kids United | Groupe d'enfants chanteurs

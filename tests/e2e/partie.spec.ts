@@ -27,6 +27,8 @@ test('une partie complète en trois manches, avec les mêmes cartes @tailles', a
       }
       if (await card(page).isVisible()) {
         await jump(page, 30_000);
+        await expect(page.getByRole('alert')).toContainText('écoulé');
+        await jump(page, 1700);
         await expect(page.getByText('Temps écoulé !')).toBeVisible();
       }
       await confirmTurn(page);

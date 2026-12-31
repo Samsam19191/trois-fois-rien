@@ -83,7 +83,7 @@ Flash McQueen | Voiture de course rouge
 Les Minions | Petits êtres jaunes en salopette
 Kirikou | Il n'est pas grand mais il est vaillant
 Bob l'éponge | Il vit dans un ananas sous la mer
-Homer Simpson | « D'oh ! », amateur de donuts
+Homer Simpson | Père de famille jaune, amateur de donuts
 Bart Simpson | Garnement en skateboard
 Scooby-Doo | Grand chien peureux
 Titi et Grosminet | Un canari et un chat affamé
@@ -101,7 +101,7 @@ Lara Croft | Aventurière de « Tomb Raider »
 Pac-Man | Rond jaune mangeur de points
 Son Goku | Héros de « Dragon Ball »
 Naruto | Ninja blond au bandeau
-Hello Kitty | Petite chatte japonaise au nœud rouge
+Hello Kitty | Personnage japonais au nœud rouge
 Totoro | Gros esprit de la forêt
 Ladybug | Super-héroïne parisienne à pois
 T'choupi | Petit personnage des tout-petits
@@ -117,11 +117,9 @@ Les Trois Petits Cochons | Paille, bois ou briques ?
 Boucle d'or | Fillette chez les trois ours
 Le Petit Poucet | Il sème des cailloux
 Hansel et Gretel | Enfants dans la maison en pain d'épices
-Barbe-Bleue | Mari à ne pas contrarier
+Barbe-Bleue | Mari qui cache une pièce interdite
 Le père Noël | Il passe par la cheminée
-Le père Fouettard | Compagnon sévère de saint Nicolas
 La petite souris | Elle échange les dents contre une pièce
-Le croque-mitaine | Il fait peur aux enfants
 Dracula | Comte vampire
 King Kong | Gorille géant sur l'Empire State Building
 Godzilla | Monstre géant japonais
@@ -145,8 +143,12 @@ Zeus | Dieu grec de la foudre
 Hercule | Héros aux douze travaux
 Le cheval de Troie | Ruse de bois des Grecs
 Cupidon | Dieu de l'amour à l'arc
-Le Père Castor | « Raconte-nous une histoire »
-Casimir | Dinosaure orange de « L'Île aux enfants »
+La Belle et la Bête | Elle l'aime malgré son apparence
+Ron Weasley | Meilleur ami roux de Harry Potter
+Woody | Shérif de « Toy Story »
+Stitch | Petit extraterrestre bleu, ami de Lilo
+Le Grinch | Ronchon vert qui déteste Noël
+La Cigale et la Fourmi | Fable de La Fontaine
 # normal
 Assurancetourix | Barde gaulois qu'on ligote
 Abraracourcix | Chef gaulois porté sur un bouclier
@@ -165,7 +167,6 @@ Garfield | Chat roux amateur de lasagnes
 Le Petit Nicolas | Écolier de Sempé et Goscinny
 Bécassine | Bretonne en robe verte
 Bibendum | Bonhomme en pneus
-Ron Weasley | Meilleur ami roux de Harry Potter
 Severus Rogue | Professeur de potions
 Hagrid | Demi-géant, garde-chasse de Poudlard
 Dobby | Elfe de maison libéré par une chaussette
@@ -186,7 +187,6 @@ Harley Quinn | Compagne du Joker aux couettes colorées
 Aquaman | Roi de l'Atlantide
 Groot | « Je s'appelle Groot »
 Les Tortues Ninja | Elles mangent des pizzas dans les égouts
-La Belle et la Bête | Elle l'aime malgré son apparence
 Jafar | Grand vizir, ennemi d'Aladdin
 Scar | Oncle félon de Simba
 Rafiki | Singe sage du « Roi lion »
@@ -197,7 +197,6 @@ Esmeralda | Danseuse bohémienne de « Notre-Dame de Paris »
 Jiminy Cricket | La conscience de Pinocchio
 Geppetto | Père de Pinocchio
 Les Aristochats | « Tout le monde veut devenir un cat »
-Woody | Shérif de « Toy Story »
 Dory | Poisson bleu qui oublie tout
 Bob Razowski | Monstre vert à un seul œil
 Sulli | Gros monstre bleu et poilu
@@ -241,7 +240,7 @@ Fantômas | Criminel masqué
 Le Fantôme de l'Opéra | Il hante le palais Garnier
 Belphégor | Fantôme du Louvre
 Frankenstein | Savant et créateur d'un monstre
-La Momie | Morte vivante en bandelettes
+La Momie | Mort-vivant en bandelettes
 Le docteur Jekyll et Mister Hyde | Un homme, deux personnalités
 Moby Dick | Cachalot blanc
 Le capitaine Nemo | Commandant du Nautilus
@@ -263,7 +262,6 @@ Guignol | Marionnette lyonnaise
 Gavroche | Gamin des barricades
 Cosette | Petite fille chez les Thénardier
 Jean Valjean | Ancien forçat des « Misérables »
-Edmond Dantès | Le comte de Monte-Cristo
 Gargantua | Géant à l'appétit énorme
 Fifi Brindacier | Fillette rousse très forte
 Edward aux mains d'argent | Garçon aux ciseaux
@@ -340,3 +338,7 @@ Monsieur Propre | Chauve à la boucle d'oreille
 Ronald McDonald | Clown d'un restaurant rapide
 Géant Vert | Il vend du maïs
 Captain Igloo | Marin des poissons panés
+Casimir | Dinosaure orange de « L'Île aux enfants »
+Le Père Castor | « Raconte-nous une histoire »
+Le père Fouettard | Compagnon sévère de saint Nicolas
+Le croque-mitaine | Il fait peur aux enfants

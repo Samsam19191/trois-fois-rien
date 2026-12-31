@@ -153,6 +153,11 @@ Drapeau
 Trésor
 Ventilateur
 Sifflet
+Casquette
+Lego
+Feu rouge
+Lunettes
+Pantalon
 # normal
 Rasoir électrique
 Coton-tige
@@ -171,7 +176,6 @@ Brosse à toilettes
 Nœud papillon
 Bretelles
 Béret
-Casquette
 Bonnet de bain
 Marinière
 Collant
@@ -205,7 +209,6 @@ Klaxon
 Roue de secours
 GPS
 Radar automatique
-Feu rouge
 Parcmètre
 Caddie
 Escalator
@@ -296,23 +299,17 @@ Lentilles de contact
 Bouillotte
 Haltère
 Tapis de course
-Gants de boxe
 Raquettes à neige
-Planche de surf
 Palmes
 Tuba
 Canne à pêche
 Hameçon
-Arc à flèches
+Arc et flèches
 Fléchettes
-Boules de pétanque
-Quille de bowling
-Table de ping-pong
 Baby-foot
 Échiquier
 Rubik's Cube
 Dominos
-Lego
 Pistolet à eau
 Feu d'artifice
 Confettis

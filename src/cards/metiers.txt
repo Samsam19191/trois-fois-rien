@@ -62,6 +62,10 @@ Détective
 Espion
 Youtubeur
 Dresseur de chiens
+Président de la République
+Gardien de but
+Prince
+Loup-garou
 # normal
 Fromager
 Poissonnier
@@ -114,9 +118,7 @@ Gendarme
 Douanier
 Militaire
 Démineur
-Agent secret
 Gardien de prison
-Gardien de but
 Concierge
 Femme de ménage
 Majordome
@@ -150,7 +152,7 @@ Alpiniste
 Moniteur de ski
 Jockey
 Torero
-Sumo
+Lutteur de sumo
 Boxeur
 Majorette
 Pom-pom girl
@@ -183,7 +185,6 @@ Rabbin
 Maire
 Député
 Ministre
-Président de la République
 Ambassadeur
 Syndicaliste
 Influenceuse
@@ -191,3 +192,4 @@ Paparazzi
 Mime
 Stagiaire
 Retraité
+Imam

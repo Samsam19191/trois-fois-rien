@@ -83,6 +83,13 @@ Galette des Rois
 Œuf de Pâques
 Sucre
 Sel
+Sushi
+Kebab
+Tacos
+Cookie
+Nutella
+Saucisse
+Petit-déjeuner
 # normal
 Abricot
 Figue
@@ -132,7 +139,6 @@ Gratin dauphinois
 Choucroute
 Cassoulet
 Bouillabaisse
-Ratatouille niçoise
 Pot-au-feu
 Blanquette de veau
 Bœuf bourguignon
@@ -156,12 +162,9 @@ Couscous
 Tajine
 Paella
 Tapas
-Sushi
 Nems
 Ramen
 Curry
-Kebab
-Tacos
 Guacamole
 Risotto
 Tiramisu
@@ -189,7 +192,6 @@ Calisson
 Praline
 Caramel au beurre salé
 Chantilly
-Cookie
 Donut
 Cheesecake
 Pain perdu
@@ -208,7 +210,6 @@ Eau gazeuse
 Smoothie
 Fraise Tagada
 Dragibus
-Nutella
 Carambar
 Kinder Surprise
 Big Mac

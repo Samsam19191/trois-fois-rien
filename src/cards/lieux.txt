@@ -5,10 +5,10 @@ Le Louvre | Musée à la pyramide de verre
 Le château de Versailles | Palais de Louis XIV
 Notre-Dame de Paris | Monument de l'île de la Cité
 Disneyland Paris | Parc à Marne-la-Vallée
-Le parc Astérix | Parc gaulois au nord de Paris
+Le Parc Astérix | Parc gaulois au nord de Paris
 Le Mont-Saint-Michel | Abbaye entourée par la marée
 Le mont Blanc | Plus haut sommet des Alpes
-La statue de la Liberté | Cadeau de la France à New York
+La statue de la Liberté | Cadeau de la France aux États-Unis
 Les pyramides d'Égypte | Tombeaux de pharaons
 La Grande Muraille de Chine | Très long rempart
 Le Colisée | Arène de Rome
@@ -16,7 +16,7 @@ La tour de Pise | Elle penche
 Big Ben | Horloge de Londres
 Le pôle Nord | Tout en haut du globe
 Le désert du Sahara | Plus grand désert chaud
-La jungle amazonienne | Immense forêt d'Amérique du Sud
+La forêt amazonienne | Immense jungle d'Amérique du Sud
 La Lune | Satellite de la Terre
 Mars | Planète rouge
 Saturne | Planète aux anneaux
@@ -75,9 +75,17 @@ Le Maroc | Pays du couscous et de l'Atlas
 Parc d'attractions
 Aire de jeux
 Magasin de jouets
+Londres | Capitale des bus rouges
+New York | La ville qui ne dort jamais
+Église
+Les États-Unis | Pays de l'Oncle Sam
+L'Angleterre | Pays du thé et du fish and chips
+École
+Restaurant
+Prison
 # normal
 Le Sacré-Cœur | Basilique de Montmartre
-Le Moulin-Rouge | Cabaret parisien
+Le Moulin Rouge | Cabaret parisien
 Le Centre Pompidou | Musée aux tuyaux colorés
 Le Panthéon | Ici reposent de grands personnages
 Le Stade de France | Enceinte de Saint-Denis
@@ -101,10 +109,9 @@ Le Vieux-Port | Cœur de Marseille
 La grotte de Lascaux | Peintures préhistoriques
 Le Périphérique | Boulevard autour de Paris
 La promenade des Anglais | Bord de mer de Nice
-La place Bellecour | Grande place de Lyon
 Le tunnel sous la Manche | Entre Calais et l'Angleterre
 La Bretagne | Région des crêpes
-La Corse | Île de beauté
+La Corse | L'île de Beauté
 La Réunion | Île du piton de la Fournaise
 Tahiti | Île de Polynésie
 Monaco | Principauté du Rocher
@@ -113,14 +120,13 @@ Pompéi | Ville ensevelie par le Vésuve
 Le Vatican | Le plus petit État du monde
 La Sagrada Família | Basilique de Barcelone
 Ibiza | Île des boîtes de nuit
-Londres | Capitale des bus rouges
 Buckingham Palace | Résidence de la famille royale
 Stonehenge | Cercle de pierres anglais
 L'Écosse | Pays des kilts
 Amsterdam | Ville des canaux et des vélos
 Bruxelles | Capitale au petit garçon qui fait pipi
 L'Atomium | Neuf boules géantes en Belgique
-La Suisse | Pays du chocolat et des coucous
+La Suisse | Pays du chocolat et des montres
 Berlin | Ville autrefois coupée par un mur
 La porte de Brandebourg | Monument de Berlin
 Le mur de Berlin | Tombé en 1989
@@ -142,7 +148,6 @@ L'Everest | Toit du monde
 La Cité interdite | Palais de Pékin
 L'opéra de Sydney | Toits en forme de voiles
 La Grande Barrière de corail | Récifs d'Australie
-New York | La ville qui ne dort jamais
 Times Square | Place aux écrans géants
 Central Park | Poumon vert de Manhattan
 L'Empire State Building | Gratte-ciel de King Kong
@@ -184,7 +189,6 @@ Brocante
 Maison de retraite
 Déchetterie
 Cabine d'essayage
-Église
 Monastère
 Station spatiale
 Le Canada | Pays de la feuille d'érable
@@ -214,3 +218,4 @@ L'Élysée | Palais du président
 Les Galeries Lafayette | Grand magasin parisien
 Le lac Léman | Entre la France et la Suisse
 Le Vésuve | Volcan de Naples
+Le Stade Vélodrome | Le terrain de l'OM

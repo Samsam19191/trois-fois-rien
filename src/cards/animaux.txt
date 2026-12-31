@@ -80,6 +80,10 @@ Flamant rose
 Tyrannosaure
 Licorne
 Dragon
+Poney
+Taureau
+Rat
+Léopard
 # normal
 Chihuahua
 Caniche
@@ -88,8 +92,6 @@ Bouledogue
 Dalmatien
 Berger allemand
 Saint-bernard
-Poney
-Taureau
 Dindon
 Pintade
 Oie
@@ -172,3 +174,5 @@ Mammouth
 Diplodocus
 Dodo
 Phénix
+Loutre
+Capybara

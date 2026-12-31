@@ -38,6 +38,8 @@ Bouddha | Sage fondateur du bouddhisme
 J. K. Rowling | Écrivaine, « Harry Potter »
 Antoine de Saint-Exupéry | Aviateur, « Le Petit Prince »
 Charles Perrault | Auteur de contes, « Cendrillon »
+La Joconde | Tableau de Léonard de Vinci
+Adam et Ève | Premier couple selon la Bible
 # normal
 Henri IV | Roi de France au panache blanc
 François Ier | Roi de France, vainqueur à Marignan
@@ -65,11 +67,11 @@ Robert Badinter | Ministre, abolition de la peine de mort
 Jean Jaurès | Socialiste assassiné en 1914
 Georges Clemenceau | Homme politique surnommé « le Tigre »
 Jules Ferry | Ministre de l'école laïque et obligatoire
-Jacques Chirac | Ancien président, amateur de salons agricoles
+Jacques Chirac | Ancien président, habitué du Salon de l'agriculture
 François Mitterrand | Ancien président, élu en 1981
 Valéry Giscard d'Estaing | Ancien président, « Au revoir »
 Georges Pompidou | Ancien président, un musée porte son nom
-Winston Churchill | Premier ministre anglais au cigare
+Winston Churchill | Premier ministre britannique au cigare
 Margaret Thatcher | Première ministre surnommée « la Dame de fer »
 John F. Kennedy | Président américain assassiné à Dallas
 Abraham Lincoln | Président américain, abolition de l'esclavage
@@ -108,8 +110,8 @@ Vauban | Bâtisseur de citadelles
 Pierre de Coubertin | Rénovateur des Jeux olympiques
 Galilée | Astronome, « et pourtant, elle tourne »
 Archimède | Savant grec, « Eurêka ! »
-Pythagore | Mathématicien au théorème célèbre
-Thalès | Mathématicien au théorème célèbre
+Pythagore | Théorème du triangle rectangle
+Thalès | Théorème des droites parallèles
 Nicolas Copernic | Astronome, la Terre tourne autour du Soleil
 Charles Darwin | Naturaliste, théorie de l'évolution
 Sigmund Freud | Père de la psychanalyse
@@ -125,7 +127,7 @@ Blaise Pascal | Savant et penseur, « Pensées »
 Antoine Parmentier | Il popularisa la pomme de terre
 Henry Ford | Constructeur automobile américain
 André Citroën | Constructeur automobile français
-Louis Blériot | Aviateur, première traversée de la Manche
+Louis Blériot | Aviateur, première traversée de la Manche en avion
 Charles Lindbergh | Aviateur, New York-Paris sans escale
 Amelia Earhart | Aviatrice américaine disparue
 Youri Gagarine | Premier homme dans l'espace
@@ -200,11 +202,10 @@ Auguste Renoir | Peintre, « Bal du moulin de la Galette »
 Paul Cézanne | Peintre de la montagne Sainte-Victoire
 Paul Gauguin | Peintre parti à Tahiti
 Edgar Degas | Peintre des danseuses
-Henri de Toulouse-Lautrec | Peintre du Moulin-Rouge
+Henri de Toulouse-Lautrec | Peintre du Moulin Rouge
 Henri Matisse | Peintre et ses papiers découpés
 Gustav Klimt | Peintre autrichien, « Le Baiser »
 Salvador Dalí | Peintre surréaliste à la moustache
-Joan Miró | Peintre catalan
 René Magritte | Peintre belge, « Ceci n'est pas une pipe »
 Frida Kahlo | Peintre mexicaine aux autoportraits
 Andy Warhol | Artiste pop art et ses boîtes de soupe
@@ -228,12 +229,11 @@ Tchaïkovski | Compositeur, « Le Lac des cygnes »
 Coco Chanel | Couturière à la petite robe noire
 Christian Dior | Couturier du « New Look »
 Yves Saint Laurent | Couturier, smoking pour femme
-Joséphine Baker | Artiste, résistante, ceinture de bananes
+Joséphine Baker | Chanteuse, danseuse et résistante entrée au Panthéon
 Sarah Bernhardt | Tragédienne, « monstre sacré »
 Harry Houdini | Roi de l'évasion
 Le mime Marceau | Mime au visage blanc
 Nostradamus | Astrologue aux prophéties
-Adam et Ève | Premier couple selon la Bible
 Noé | Il sauva les animaux dans son arche
 David et Goliath | Le petit berger contre le géant
 Judas | Apôtre qui trahit Jésus
@@ -250,7 +250,6 @@ Franklin Roosevelt | Président américain du New Deal
 Les Misérables | Roman de Victor Hugo
 Germinal | Roman de Zola chez les mineurs
 Le Malade imaginaire | Pièce de Molière
-La Joconde | Tableau de Léonard de Vinci
 Le Cri | Tableau d'Edvard Munch
 Le Penseur | Statue de Rodin
 Le Lac des cygnes | Ballet de Tchaïkovski

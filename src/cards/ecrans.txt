@@ -50,7 +50,6 @@ Le Meilleur Pâtissier | Émission, des gâteaux sous une tente
 Fort Boyard | Émission, des clés et des tigres
 Qui veut gagner des millions ? | Émission, « C'est votre dernier mot ? »
 Questions pour un champion | Émission, « Je suis, je suis… »
-Des chiffres et des lettres | Émission, « Le compte est bon »
 N'oubliez pas les paroles ! | Émission, un karaoké qui rapporte gros
 L'amour est dans le pré | Émission, des agriculteurs célibataires
 C'est pas sorcier | Émission, le camion des sciences
@@ -83,6 +82,9 @@ Une souris verte | Comptine, qui courait dans l'herbe
 Alouette, gentille alouette | Comptine, « je te plumerai »
 Il était un petit navire | Comptine de marin
 Vive le vent | Chanson de Noël
+Les Tuche | Film, une famille gagne au loto
+Les 12 Coups de midi | Jeu télévisé de Jean-Luc Reichmann
+Mon beau sapin | Chanson de Noël
 # normal
 Autant en emporte le vent | Film, Scarlett O'Hara
 Casablanca | Film avec Humphrey Bogart
@@ -116,7 +118,7 @@ Very Bad Trip | Film, un enterrement de vie de garçon
 Inception | Film, un rêve dans un rêve
 Interstellar | Film, un voyage à travers un trou noir
 Gravity | Film, seule dans l'espace
-Apollo 13 | Film, « Houston, on a un problème »
+Apollo 13 | Film, « Houston, nous avons un problème »
 Armageddon | Film, un astéroïde à détruire
 Top Gun | Film, des pilotes de chasse
 Le Cinquième Élément | Film, Leeloo et son multipass
@@ -184,10 +186,9 @@ Les Lacs du Connemara | Chanson de fin de mariage
 La Bamba | Chanson, « Para bailar… »
 YMCA | Chanson des Village People, avec les bras
 I Will Survive | Chanson reprise par les Bleus en 1998
-Bohemian Rhapsody | Chanson de Queen, « Mamma mia ! »
+Bohemian Rhapsody | Chanson de Queen, « Galileo ! »
 Billie Jean | Chanson de Michael Jackson
 La Lambada | Danse brésilienne de l'été 1989
-La Chenille | Danse en file indienne des mariages
 Le Petit Bonhomme en mousse | Chanson de Patrick Sébastien
 Tourner les serviettes | Chanson de fête, un linge en l'air
 Alexandrie Alexandra | Chanson de Claude François
@@ -217,10 +218,10 @@ Doctor Who | Série, une cabine bleue voyage dans le temps
 Le Jeu de la dame | Série, une prodige des échecs
 L'Attaque des Titans | Manga, des géants derrière un mur
 Les Enfoirés | Concert annuel des Restos du cœur
-Tout le monde veut prendre sa place | Jeu télévisé
+Tout le monde veut prendre sa place | Jeu télévisé, un champion à détrôner
 Hunger Games | Film, un arc et un combat télévisé
 X-Men | Film, une école pour mutants
-Twilight | Film, une histoire d'amour entre vampires
+Twilight | Film, une lycéenne amoureuse d'un vampire
 Bella ciao | Chanson des partisans italiens
 Mission impossible | Film, un message qui s'autodétruit
 Les Goonies | Film, des enfants et un trésor de pirates
@@ -228,15 +229,16 @@ Gremlins | Film, ne pas les nourrir après minuit
 La Mort aux trousses | Film, un avion poursuit un homme
 Le Bon, la Brute et le Truand | Western et sa musique célèbre
 Il était une fois dans l'Ouest | Western et son harmonica
-Orange mécanique | Film de Stanley Kubrick
-2001, l'Odyssée de l'espace | Film de Stanley Kubrick
+Orange mécanique | Film de Kubrick, un voyou au chapeau melon
+2001, l'Odyssée de l'espace | Film de Kubrick, un ordinateur se rebelle
 Un jour sans fin | Film, la même journée en boucle
 The Truman Show | Film, une vie filmée à son insu
 Slumdog Millionaire | Film, un jeu télévisé en Inde
 Billy Elliot | Film, un garçon qui danse
 Sister Act | Film, une chanteuse chez les bonnes sœurs
 Blade Runner | Film, la chasse aux androïdes
-Joker | Film avec Joaquin Phoenix
 Parasite | Film coréen, une famille s'incruste
 La Môme | Film sur Édith Piaf
 Fantasia | Dessin animé, Mickey apprenti sorcier
+Des chiffres et des lettres | Émission, « Le compte est bon »
+Burger Quiz | Jeu télévisé d'Alain Chabat, ketchup ou mayo

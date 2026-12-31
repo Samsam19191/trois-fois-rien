@@ -65,6 +65,18 @@ Faire une grimace
 Faire la roue
 Marcher sur les mains
 Danser le rock
+Minecraft | Jeu vidéo de cubes
+Mario Kart | Jeu vidéo, course et peaux de banane
+Fortnite | Jeu vidéo, le dernier survivant gagne
+Monopoly
+Karaoké
+Uno
+Pierre-feuille-ciseaux
+Un, deux, trois, soleil
+La balle aux prisonniers
+Se maquiller
+Éternuer
+Cyclisme
 # normal
 Rugby
 Handball
@@ -118,7 +130,6 @@ Bricolage
 Méditation
 Sudoku
 Mots croisés
-Monopoly
 Scrabble
 Poker
 Escape game
@@ -161,7 +172,6 @@ Monter une tente
 Planter un clou
 Peindre un plafond
 Porter un canapé
-Passer à la télévision
 Signer des autographes
 Tirer un penalty
 Faire une ola
@@ -189,8 +199,6 @@ Vendée Globe
 Tournoi des Six Nations
 Candy Crush | Jeu mobile de bonbons
 Tetris | Jeu vidéo de blocs qui tombent
-Minecraft | Jeu vidéo de cubes
-Fortnite | Jeu vidéo, le dernier survivant gagne
 Les Sims | Jeu vidéo de vie quotidienne
-Mario Kart | Jeu vidéo, course et peaux de banane
-Karaoké
+Padel
+Tir à la corde

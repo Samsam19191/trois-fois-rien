@@ -12,7 +12,6 @@ Avoir les yeux plus gros que le ventre | Se servir trop
 Être rouge comme une tomate | Rougir
 Prendre ses jambes à son cou | S'enfuir
 Se lever du pied gauche | Être de mauvaise humeur
-Avoir la tête dans les nuages | Rêvasser
 Faire la grasse matinée | Se lever tard
 Pleurer comme une Madeleine | Pleurer beaucoup
 Verser des larmes de crocodile | Faire semblant de pleurer
@@ -27,13 +26,17 @@ Croiser les doigts | Espérer que ça marche
 Faire l'autruche | Refuser de voir le problème
 Avoir des fourmis dans les jambes | Sentir des picotements
 Haut les mains !
-Joyeux Noël !
 Bon appétit !
 Noël | Le 25 décembre
 Pâques | Des œufs dans le jardin
 La Chandeleur | Le jour des crêpes
 La fête des Mères | Collier de nouilles
 La rentrée des classes | Début septembre
+Halloween | Des bonbons ou un sort
+Le poisson d'avril | Farce du 1er avril
+La Saint-Valentin | Fête des amoureux
+Le carnaval | Tout le monde se déguise
+Le 14 Juillet | Fête nationale
 # normal
 Tirer les vers du nez | Faire avouer
 Avoir le cafard | Être déprimé
@@ -44,7 +47,7 @@ Couper les cheveux en quatre | Chercher la petite bête
 Coûter les yeux de la tête | Être très cher
 Jeter l'argent par les fenêtres | Dépenser sans compter
 Avoir le bras long | Avoir de l'influence
-Mettre la main à la pâte | Aider
+Mettre la main à la pâte | Participer au travail
 Avoir la main verte | Savoir s'occuper des plantes
 Prendre la mouche | Se vexer
 Avoir une araignée au plafond | Être un peu fou
@@ -93,7 +96,6 @@ Donner carte blanche | Laisser toute liberté
 Être vert de rage | Être furieux
 Perdre la boule | Devenir fou
 Péter un câble | S'énerver d'un coup
-Péter les plombs | Craquer
 Avoir la grosse tête | Être prétentieux
 Se creuser la tête | Réfléchir fort
 Se mettre le doigt dans l'œil | Se tromper
@@ -117,7 +119,6 @@ Obéir au doigt et à l'œil | Obéir sans discuter
 Avoir l'estomac dans les talons | Avoir très faim
 En avoir plein le dos | En avoir assez
 Avoir le coup de foudre | Tomber amoureux au premier regard
-Avoir un coup de pompe | Être épuisé
 Tirer sur la corde | Abuser
 Mettre les voiles | S'en aller
 Jeter l'éponge | Abandonner
@@ -128,7 +129,7 @@ Enfoncer le clou | Insister
 Vider son sac | Tout avouer
 Faire chou blanc | Échouer
 Être dans de beaux draps | Avoir des ennuis
-Tenir la chandelle | Accompagner un couple
+Tenir la chandelle | Être de trop avec un couple
 Brûler la chandelle par les deux bouts | S'épuiser à force d'excès
 Mettre le feu aux poudres | Déclencher un conflit
 Il n'y a pas de fumée sans feu | Une rumeur a toujours une cause
@@ -156,11 +157,6 @@ Les murs ont des oreilles | Quelqu'un pourrait nous entendre
 Jamais deux sans trois | Ça va encore arriver
 Tous les chemins mènent à Rome | Il y a plusieurs façons d'y arriver
 À la Saint-Glinglin | Jamais
-Le poisson d'avril | Farce du 1er avril
-La Saint-Valentin | Fête des amoureux
-Halloween | Des bonbons ou un sort
-Le 14 Juillet | Fête nationale
-Le carnaval | Tout le monde se déguise
 La gueule de bois | Lendemain de fête difficile
 Un secret de Polichinelle | Tout le monde est au courant
 Le réveillon du Nouvel An | « Cinq, quatre, trois, deux, un… »
@@ -170,3 +166,9 @@ Mardi gras | Déguisements et beignets
 Le Black Friday | Journée de promotions
 Un enterrement de vie de garçon | Dernière fête avant le mariage
 Une crémaillère | Fête pour un nouveau logement
+La moutarde me monte au nez | La colère arrive
+Être une poule mouillée | Manquer de courage
+Revenir à ses moutons | Reprendre le sujet
+Être serrés comme des sardines | Manquer de place
+En faire tout un fromage | Exagérer un petit problème
+Le 1er Mai | Jour du muguet
