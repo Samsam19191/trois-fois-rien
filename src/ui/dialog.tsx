@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'preact/hooks';
+import { Scrim } from './components';
 
 export interface ConfirmOptions {
   title: string;
@@ -44,7 +45,7 @@ export function DialogHost() {
   const p = pending;
   return (
     <div class="dialog-wrap">
-      <div class="scrim" onClick={() => close(false)} />
+      <Scrim onClose={() => close(false)} />
       <div class="dialog" role="alertdialog" aria-modal="true" aria-label={p.title}>
         <div class="dialog-title">{p.title}</div>
         {p.message && <div class="dialog-msg">{p.message}</div>}

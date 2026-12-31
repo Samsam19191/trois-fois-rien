@@ -77,12 +77,18 @@ function isProgress(p: unknown, teamCount: number, ids: Set<string>): boolean {
   if (!Array.isArray(p.scores) || p.scores.length !== teamCount || !p.scores.every((s) => Array.isArray(s) && s.length === 3 && s.every(isCount))) return false;
   if (!isObject(p.misses) || !Object.entries(p.misses).every(([id, n]) => ids.has(id) && isCount(n))) return false;
   if (p.bestTurn !== null && !(isObject(p.bestTurn) && isCount(p.bestTurn.team) && p.bestTurn.team < teamCount && isCount(p.bestTurn.found))) return false;
-  if (p.phase === 'tour') {
-    const t = p.turn;
+  const isTurn = (t: unknown): boolean => {
     if (!isObject(t) || !known(t.queue) || !(t.queue as string[]).length || !attempts(t.log) || !isObject(t.clock)) return false;
     const c = t.clock;
-    if (!(c.state === 'paused' ? isCount(c.left) : c.state === 'running' && isCount(c.endsAt) && isCount(c.beat))) return false;
+    return c.state === 'paused' ? isCount(c.left) : c.state === 'running' && isCount(c.endsAt) && isCount(c.beat);
+  };
+  // Only a finished round has no card left to find.
+  if (!(p.pile as string[]).length && p.phase !== 'bilan' && p.phase !== 'fin') return false;
+  if (p.phase === 'tour' && !isTurn(p.turn)) return false;
+  if (p.phase === 'verification') {
+    const r = p.review;
+    if (!isObject(r) || !attempts(r.attempts) || !['temps', 'pioche', 'faute'].includes(r.end as string)) return false;
+    if (r.back && !isTurn(r.back)) return false;
   }
-  if (p.phase === 'verification' && !(isObject(p.review) && attempts(p.review.attempts))) return false;
   return true;
 }

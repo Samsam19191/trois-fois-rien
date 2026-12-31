@@ -2,8 +2,8 @@ import { CARDS } from '../../lib/cards';
 import { SKINS } from '../../lib/settings';
 import { number, plural } from '../../lib/text';
 import { applyUpdate, useUpdateAvailable } from '../../platform/pwa';
-import { sounds } from '../../platform/sound';
-import { RoundMark, Switch, t, TopBar } from '../components';
+import { sounds, unlockAudio } from '../../platform/sound';
+import { RoundMark, Screen, Switch, t, TopBar } from '../components';
 import { confirmDialog } from '../dialog';
 import { forgetPlayed, go, updateSettings, useStore } from '../store';
 import { SKIN_TEXTS } from '../texts';
@@ -21,8 +21,13 @@ export function SettingsScreen() {
     toast('Toutes les cartes sont de retour dans la boîte.');
   };
 
+  const testSound = () => {
+    unlockAudio();
+    sounds.timeUp();
+  };
+
   return (
-    <main class="screen">
+    <Screen>
       <TopBar title="Réglages" onBack={() => go('accueil')} />
       <div class="scroll">
         <section class="panel">
@@ -47,7 +52,7 @@ export function SettingsScreen() {
               onChange={(evenWhenSilent) => updateSettings({ evenWhenSilent })}
             />
           )}
-          {s.sound && <button type="button" class="btn small plain" onClick={() => sounds.timeUp()}>{t('Écouter la sonnerie de fin')}</button>}
+          {s.sound && <button type="button" class="btn small plain" onClick={testSound}>{t('Écouter la sonnerie de fin')}</button>}
         </section>
         <section class="panel">
           <h2>{t('Cartes')}</h2>
@@ -61,6 +66,6 @@ export function SettingsScreen() {
           <p class="note">{t('Tout reste sur ce téléphone. Le chrono, les cartes et les thèmes se choisissent au début de chaque partie.')}</p>
         </section>
       </div>
-    </main>
+    </Screen>
   );
 }

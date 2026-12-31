@@ -14,7 +14,7 @@ function setStatus(s: WakeStatus) {
   listeners.forEach((l) => l());
 }
 
-async function acquire(): Promise<void> {
+async function acquire(fromTap = false): Promise<void> {
   if (!wanted) return;
   if (!('wakeLock' in navigator)) {
     setStatus('unsupported');
@@ -38,7 +38,8 @@ async function acquire(): Promise<void> {
     });
   } catch {
     requesting = false;
-    setStatus('failed');
+    // Browsers may refuse until the first tap: only a refusal right after a tap is worth telling the player about.
+    if (fromTap) setStatus('failed');
   }
 }
 
@@ -63,7 +64,7 @@ export function setKeepAwake(on: boolean): void {
 
 /** Call from tap handlers: some browsers only grant the lock during a user gesture. */
 export function nudgeKeepAwake(): void {
-  if (wanted && (!sentinel || sentinel.released)) void acquire();
+  if (wanted && (!sentinel || sentinel.released)) void acquire(true);
 }
 
 export function useWakeStatus(): WakeStatus {

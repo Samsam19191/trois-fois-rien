@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  answer, closeRound, confirmReview, createGame, endTurn, pauseTurn, recoverTurn, reopenReview, resumeTurn, shownCards, standings, startRound,
+  answer, backToTurn, callFoul, closeRound, confirmReview, createGame, endTurn, pauseTurn, recoverTurn, reopenReview, resumeTurn, shownCards, standings, startRound,
   startTurn, tick, timeLeft, toggleAttempt, total, toughestCard, undoAnswer, type Game,
 } from '../../src/lib/game';
 import { cardList, confirm, newGame, playing, playTurn, seeded, T0, TEAMS } from './helpers';
@@ -81,9 +81,25 @@ describe('during a turn', () => {
 
   it('stops on a foul and gives the card back', () => {
     const g = playing();
-    const s = endTurn(g, 'faute', T0 + 3000);
+    const s = callFoul(g, T0 + 3000);
     expect(s.review).toMatchObject({ end: 'faute', last: 0 });
     expect(confirm(s).pile).toContain(g.turn!.queue[0]);
+  });
+
+  it('can undo a foul, or the answer that ended the turn, with the time that was left', () => {
+    const g = answer(playing(2), true, T0 + 1000);
+    const afterFoul = backToTurn(callFoul(g, T0 + 4000), T0 + 60_000);
+    expect(afterFoul).toMatchObject({ phase: 'tour', review: null, turn: { clock: { state: 'paused', left: 26_000 }, queue: g.turn!.queue, log: g.turn!.log } });
+    const afterLast = backToTurn(answer(g, false, T0 + 5000), T0 + 60_000);
+    expect(afterLast).toMatchObject({ phase: 'tour', review: null, turn: { clock: { state: 'paused', left: 25_000 }, queue: g.turn!.queue, log: g.turn!.log } });
+    // The foul was called from the pause screen: the time does not move either.
+    expect(backToTurn(callFoul(pauseTurn(g, T0 + 2000), T0 + 9000), T0).turn!.clock).toEqual({ state: 'paused', left: 28_000 });
+  });
+
+  it('cannot go back once the time ran out', () => {
+    const s = tick(playing(), T0 + 30_000);
+    expect(s.review!.end).toBe('temps');
+    expect(backToTurn(s, T0 + 31_000)).toBe(s);
   });
 });
 

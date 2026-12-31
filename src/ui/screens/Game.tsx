@@ -1,14 +1,15 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { themeOf } from '../../lib/cards';
 import {
-  answer, cardOf, closeRound, confirmReview, endTurn, reopenReview, resumeTurn, standings, startRound, startTurn, tick, timeLeft, toggleAttempt,
+  answer, backToTurn, callFoul, cardOf, closeRound, confirmReview, reopenReview, resumeTurn, standings, startRound, startTurn, tick, timeLeft, toggleAttempt,
   toughestCard, undoAnswer, type Game, type Phase,
 } from '../../lib/game';
 import { nameSize, plural } from '../../lib/text';
 import { sounds } from '../../platform/sound';
-import { Icon, RoundMark, ScoreTable, Sheet, Switch, t, useSettled } from '../components';
+import { useWakeStatus } from '../../platform/wakelock';
+import { Icon, RoundMark, ScoreTable, Screen, Sheet, Switch, t } from '../components';
 import { getState, leaveGame, newGame, pauseNow, play, updateSettings, useStore } from '../store';
-import { ROUND_TEXTS } from '../texts';
+import { ROUND_TEXTS, SCREEN_MAY_SLEEP } from '../texts';
 import { RoundRules } from './Rules';
 
 const TIME_UP_MS = 1600;
@@ -61,7 +62,7 @@ function useTimeUp(game: Game | null): boolean {
 function RoundIntro({ game }: { game: Game }) {
   const r = ROUND_TEXTS[game.round];
   return (
-    <main class="screen">
+    <Screen>
       <GameBar />
       <div class="scroll intro">
         <RoundMark round={game.round} size={112} />
@@ -76,13 +77,12 @@ function RoundIntro({ game }: { game: Game }) {
       <footer class="bottom">
         <button type="button" class="btn big ok" onClick={() => play(startRound)}>{t("C'est compris")}</button>
       </footer>
-    </main>
+    </Screen>
   );
 }
 
 function Handover({ game }: { game: Game }) {
   const team = game.teams[game.team];
-  const settled = useSettled(500);
   const [count, setCount] = useState<number | null>(null);
 
   useEffect(() => {
@@ -113,7 +113,7 @@ function Handover({ game }: { game: Game }) {
     );
   }
   return (
-    <main class="screen">
+    <Screen>
       <GameBar />
       <div class="handover">
         <p class="kicker">{t("Passez le téléphone à l'équipe")}</p>
@@ -132,12 +132,12 @@ function Handover({ game }: { game: Game }) {
         <p class="note">{game.pile.length === 1 ? t('Il reste 1 carte à trouver.') : t(`Il reste ${game.pile.length} cartes à trouver.`)}</p>
       </div>
       <footer class="bottom">
-        <button type="button" class="btn big ok wait" disabled={!settled} onClick={() => setCount(3)}>{t("C'est parti !")}</button>
+        <button type="button" class="btn big ok" onClick={() => setCount(3)}>{t("C'est parti !")}</button>
         {game.before && (
           <button type="button" class="link" onClick={() => play(reopenReview)}>{t('Corriger le tour précédent')}</button>
         )}
       </footer>
-    </main>
+    </Screen>
   );
 }
 
@@ -164,12 +164,14 @@ function GameBar() {
 
 function GameMenu({ onClose }: { onClose: () => void }) {
   const { settings } = useStore();
+  const wake = useWakeStatus();
   return (
     <Sheet title="Menu" onClose={onClose}>
       <Switch label="Sons du jeu" on={settings.sound} onChange={(sound) => updateSettings({ sound })} />
       <button type="button" class="btn" onClick={onClose}>{t('Continuer')}</button>
       <button type="button" class="btn plain" onClick={leaveGame}>{t("Retour à l'accueil")}</button>
       <p class="note">{t('La partie est sauvegardée.')}</p>
+      {(wake === 'failed' || wake === 'unsupported') && <p class="note">{t(SCREEN_MAY_SLEEP)}</p>}
     </Sheet>
   );
 }
@@ -264,12 +266,12 @@ function PlayingCard({ card }: { card: Game['cards'][number] }) {
 
 function PauseScreen({ game, left }: { game: Game; left: number }) {
   return (
-    <main class="screen pause">
+    <Screen class="pause">
       <h1>Pause</h1>
       <p class="lead">{t(`${game.teams[game.team].name} : encore ${Math.ceil(left / 1000)} s`)}</p>
       <div class="stack">
         <button type="button" class="btn big ok" onClick={() => play((g) => resumeTurn(g, Date.now()))}>{t('Reprendre')}</button>
-        <button type="button" class="btn plain" onClick={() => play((g) => endTurn(g, 'faute', Date.now()))}>
+        <button type="button" class="btn plain" onClick={() => play((g) => callFoul(g, Date.now()))}>
           <span>{t('Faute')}</span>
           <small>{t('Mot interdit : le tour s\'arrête')}</small>
         </button>
@@ -278,46 +280,70 @@ function PauseScreen({ game, left }: { game: Game; left: number }) {
           <small>{t('La partie est sauvegardée')}</small>
         </button>
       </div>
-    </main>
+    </Screen>
   );
 }
 
 function ReviewScreen({ game }: { game: Game }) {
-  const { end, attempts, last } = game.review!;
-  const settled = useSettled(700);
+  const { end, attempts, last, back } = game.review!;
+  // Cards nobody guessed are still in play, and everybody looks at this screen: their names stay hidden until tapped.
+  const [revealed, setRevealed] = useState(() => new Set(attempts.filter((a) => a.found).map((a) => a.card)));
   const points = attempts.filter((a) => a.found).length;
   const team = game.teams[game.team];
-  const title = { temps: 'Temps écoulé !', pioche: 'Plus de cartes !', faute: 'Faute !' }[end];
+  const allFound = points === attempts.length;
+  const title = { temps: 'Temps écoulé !', pioche: allFound ? 'Plus de cartes !' : 'Vous avez fait le tour des cartes !', faute: 'Faute !' }[end];
+  const note = end === 'pioche' && !allFound ? 'Les cartes non trouvées reviendront au prochain tour.' : 'Une erreur ? Touchez la carte pour la corriger.';
   return (
-    <main class="screen">
+    <Screen settle={700}>
       <header class="review-head">
         <p class="kicker">{t(title)}</p>
         <h1>
           <span class="team-dot" style={{ background: team.color }}>{team.emoji}</span> {plural(points, 'point')}
         </h1>
-        <p class="note">{t('Une erreur ? Touchez la carte pour la corriger.')}</p>
+        <p class="note">{t(note)}</p>
       </header>
       <div class="scroll">
         <ul class="review">
-          {attempts.map((a, i) => (
-            <li key={a.card}>
-              <button type="button" role="checkbox" aria-checked={a.found} onClick={() => play((g) => toggleAttempt(g, i))}>
-                <span class="tick"><Icon name={a.found ? 'check' : 'cross'} size={22} /></span>
-                <span class="review-text">
-                  {cardOf(game, a.card).text}
-                  <small>{t(a.found ? 'Trouvée' : i === last ? (end === 'faute' ? 'Faute' : 'À l\'écran à la fin') : 'Passée')}</small>
-                </span>
-              </button>
-            </li>
-          ))}
+          {attempts.map((a, i) => {
+            const status = a.found ? 'Trouvée' : i !== last ? 'Passée' : end === 'faute' ? 'Faute' : "À l'écran à la fin";
+            if (!revealed.has(a.card)) {
+              return (
+                <li key={a.card}>
+                  <button type="button" class="hidden-card" onClick={() => setRevealed(new Set([...revealed, a.card]))}>
+                    <span class="tick" aria-hidden="true">?</span>
+                    <span class="review-text">
+                      {t('Carte cachée')}
+                      <small>{t(`${status}. Touchez pour la voir.`)}</small>
+                    </span>
+                  </button>
+                </li>
+              );
+            }
+            return (
+              <li key={a.card}>
+                <button type="button" role="checkbox" aria-checked={a.found} onClick={() => play((g) => toggleAttempt(g, i))}>
+                  <span class="tick"><Icon name={a.found ? 'check' : 'cross'} size={22} /></span>
+                  <span class="review-text">
+                    {cardOf(game, a.card).text}
+                    <small>{t(status)}</small>
+                  </span>
+                </button>
+              </li>
+            );
+          })}
         </ul>
       </div>
       <footer class="bottom">
-        <button type="button" class="btn big ok wait" disabled={!settled} onClick={() => play((g) => confirmReview(g, Date.now(), Math.random))}>
+        <button type="button" class="btn big ok" onClick={() => play((g) => confirmReview(g, Date.now(), Math.random))}>
           {t('Valider')}
         </button>
+        {back && (
+          <button type="button" class="link" onClick={() => play((g) => backToTurn(g, Date.now()))}>
+            {t(end === 'faute' ? 'Annuler la faute' : 'Annuler la dernière réponse')}
+          </button>
+        )}
       </footer>
-    </main>
+    </Screen>
   );
 }
 
@@ -330,10 +356,9 @@ function CardsList({ game }: { game: Game }) {
 }
 
 function RoundEnd({ game }: { game: Game }) {
-  const settled = useSettled(500);
   const over = game.round === 3;
   return (
-    <main class="screen">
+    <Screen>
       <div class="scroll intro">
         <p class="kicker">{t('Toutes les cartes sont trouvées')}</p>
         <h1>{t(`Fin de la manche ${game.round}`)}</h1>
@@ -347,14 +372,14 @@ function RoundEnd({ game }: { game: Game }) {
         )}
       </div>
       <footer class="bottom">
-        <button type="button" class="btn big ok wait" disabled={!settled} onClick={() => play((g) => closeRound(g, Date.now(), Math.random))}>
+        <button type="button" class="btn big ok" onClick={() => play((g) => closeRound(g, Date.now(), Math.random))}>
           {t(over ? 'Voir le résultat' : `Passer à la manche ${game.round + 1}`)}
         </button>
         {game.before && (
           <button type="button" class="link" onClick={() => play(reopenReview)}>{t('Corriger le dernier tour')}</button>
         )}
       </footer>
-    </main>
+    </Screen>
   );
 }
 
@@ -363,7 +388,7 @@ function Final({ game }: { game: Game }) {
   const tough = toughestCard(game);
   useEffect(() => sounds.win(), []);
   return (
-    <main class="screen final">
+    <Screen class="final" settle={1000}>
       <div class="confetti" aria-hidden="true">
         {Array.from({ length: 28 }, (_, i) => <i key={i} style={{ '--i': i }} />)}
       </div>
@@ -387,12 +412,12 @@ function Final({ game }: { game: Game }) {
         </details>
       </div>
       <footer class="bottom">
-        <button type="button" class="btn big ok" onClick={() => newGame((game.firstTeam + 1) % game.teams.length)}>
+        <button type="button" class="btn big ok" onClick={() => newGame({ rematch: true })}>
           <span>{t('Rejouer')}</span>
           <small>{t('Mêmes équipes, nouvelles cartes')}</small>
         </button>
         <button type="button" class="link" onClick={leaveGame}>{t("Retour à l'accueil")}</button>
       </footer>
-    </main>
+    </Screen>
   );
 }

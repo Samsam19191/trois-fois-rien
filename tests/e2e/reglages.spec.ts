@@ -121,3 +121,31 @@ test('la fin du chrono sonne, sauf si les sons sont coupés', async ({ page }) =
     else expect(await notes()).toBe(0);
   }
 });
+
+test('le jeu ne prend le son du téléphone que pendant une partie', async ({ page }) => {
+  await page.addInitScript(() => {
+    const w = window as unknown as { contexts: AudioContext[] };
+    w.contexts = [];
+    const Real = window.AudioContext;
+    window.AudioContext = class extends Real {
+      constructor() {
+        super();
+        w.contexts.push(this);
+      }
+    };
+  });
+  const states = () => page.evaluate(() => (window as unknown as { contexts: AudioContext[] }).contexts.map((c) => c.state));
+  await open(page);
+  await button(page, 'Règles').click();
+  await button(page, 'Retour').click();
+  await button(page, 'Réglages').click();
+  await button(page, 'Retour').click();
+  await button(page, 'Nouvelle partie').click();
+  await button(page, 'Commencer').click();
+  expect(await states()).toEqual([]);
+  await button(page, 'C’est compris').click();
+  await expect.poll(states).toEqual(['running']);
+  await button(page, 'Menu').click();
+  await button(page, 'Retour à l’accueil').click();
+  await expect.poll(states).toEqual(['suspended']);
+});

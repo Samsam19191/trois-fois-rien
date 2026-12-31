@@ -75,8 +75,19 @@ export function Switch({ label, note, on, onChange }: { label: string; note?: st
   );
 }
 
-/** False for a moment after the screen appears, so a tap meant for the previous screen does nothing here. */
-export function useSettled(ms: number): boolean {
+/** A full screen that ignores taps for a moment after it appears: a double tap on the previous screen must not press anything here. */
+export function Screen({ class: extra = '', settle = 500, children }: { class?: string; settle?: number; children: ComponentChildren }) {
+  const settled = useSettled(settle);
+  return <main class={`screen ${extra} ${settled ? '' : 'settling'}`}>{children}</main>;
+}
+
+/** The shade behind a dialog. A tap closes it, except the second half of the double tap that opened it. */
+export function Scrim({ onClose }: { onClose: () => void }) {
+  const settled = useSettled(400);
+  return <div class="scrim" onClick={() => settled && onClose()} />;
+}
+
+function useSettled(ms: number): boolean {
   const [ready, setReady] = useState(false);
   useEffect(() => {
     const id = setTimeout(() => setReady(true), ms);
@@ -123,7 +134,7 @@ export function ScoreTable({ game, highlight }: { game: Game; highlight?: number
 export function Sheet({ title, onClose, children }: { title: string; onClose: () => void; children: ComponentChildren }) {
   return (
     <div class="dialog-wrap">
-      <div class="scrim" onClick={onClose} />
+      <Scrim onClose={onClose} />
       <div class="dialog sheet" role="dialog" aria-modal="true" aria-label={t(title)}>
         <div class="dialog-title">{t(title)}</div>
         {children}

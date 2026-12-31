@@ -33,13 +33,13 @@ self.addEventListener('fetch', (event) => {
   if (req.mode === 'navigate') {
     event.respondWith(
       caches.open(CACHE).then((cache) =>
-        cache.match('./').then((hit) => hit || fetch(req)),
+        cache.match('./', { ignoreVary: true }).then((hit) => hit || fetch(req)),
       ),
     );
     return;
   }
 
   event.respondWith(
-    caches.open(CACHE).then((cache) => cache.match(req, { ignoreSearch: true }).then((hit) => hit || fetch(req))),
+    caches.open(CACHE).then((cache) => cache.match(req, { ignoreSearch: true, ignoreVary: true }).then((hit) => hit || fetch(req))),
   );
 });

@@ -59,7 +59,7 @@ const SHOTS = [
   ['pause', { ...base, ...turn(['c0'], 12_000) }],
   ['temps-ecoule', { ...base, ...turn(['c0'], 60, log) }, async (p) => { await resume(p); await p.locator('.time-up').waitFor(); }],
   ['verification', { ...base, phase: 'verification', review: { end: 'temps', attempts: [...log, { card: 'c0', found: false }], last: 3 } }],
-  ['faute', { ...base, phase: 'verification', review: { end: 'faute', attempts: [{ card: 'c5', found: false }], last: 0 } }],
+  ['faute', { ...base, phase: 'verification', review: { end: 'faute', attempts: [{ card: 'c1', found: true }, { card: 'c5', found: false }], last: 1, back: turn(['c5']).turn } }],
   ['fin-manche-1', { ...base, phase: 'bilan', pile: [] }],
   ['manche-2', { ...base, round: 2 }],
   ['manche-3', { ...base, round: 3, scores: mid }],

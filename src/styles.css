@@ -139,6 +139,9 @@ ul, ol { list-style: none; }
 .ellipsis { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
 .keep-spaces { white-space: pre-wrap; }
 
+/* Just appeared: ignores the end of a double tap. */
+.settling { pointer-events: none; }
+
 /* The iPhone clock and battery are drawn in white over the page: keep something dark behind them. */
 .status-strip { position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top); background: var(--status); z-index: 30; }
 
@@ -185,15 +188,13 @@ ul, ol { list-style: none; }
   text-align: center;
   transition: transform 0.06s, box-shadow 0.06s;
 }
-.btn small { font-size: 15px; font-weight: 500; opacity: 0.85; margin-top: 3px; }
+.btn small { font-size: 16px; font-weight: 500; opacity: 0.85; margin-top: 3px; }
 .btn:active { transform: translateY(var(--depth)); box-shadow: 0 0 0 var(--line); }
 .btn.big { min-height: 72px; font-size: 25px; }
 .btn.small { min-height: 46px; font-size: 17px; width: auto; padding: 8px 16px; }
 .btn.ok { background: var(--ok); color: var(--ok-ink); }
 .btn.danger { background: var(--danger); color: var(--danger-ink); }
 .btn:disabled { opacity: 0.55; }
-/* Only ignoring taps for an instant after the screen appears: no need to show it. */
-.btn.wait:disabled { opacity: 1; }
 .link { min-height: 48px; padding: 8px 12px; font-size: 18px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; align-self: center; }
 .round-btn {
   display: grid;
@@ -234,7 +235,7 @@ ul, ol { list-style: none; }
 .gamebar { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .mini-scores { display: flex; flex-wrap: wrap; gap: 6px; font-weight: 700; font-size: 18px; }
 .mini-scores > span { padding: 4px 11px; border-radius: 99px; background: var(--soft); }
-.mini-scores > .on { background: var(--paper); color: var(--paper-ink); }
+.mini-scores > .on { background: var(--paper); color: var(--paper-ink); box-shadow: inset 0 0 0 2px var(--line); }
 
 /* ---------- Setup and settings ---------- */
 .teams { display: flex; flex-direction: column; gap: 10px; }
@@ -249,11 +250,11 @@ ul, ol { list-style: none; }
 .segmented [aria-checked='true'] { background: var(--ink); color: var(--bg); }
 [data-skin='neon'] .segmented [aria-checked='true'], [data-skin='ardoise'] .segmented [aria-checked='true'] { background: var(--line); color: #150b2e; }
 .chips { display: flex; flex-wrap: wrap; gap: 9px; }
-.chip { min-height: 46px; padding: 6px 14px; border-radius: 99px; border: 2px solid transparent; background: var(--soft); font-size: 17px; font-weight: 600; opacity: 0.6; }
+.chip { min-height: 46px; padding: 6px 14px; border-radius: 99px; border: 2px solid transparent; background: var(--soft); font-size: 17px; font-weight: 600; opacity: 0.75; }
 .chip[aria-pressed='true'] { opacity: 1; border-color: var(--line); background: var(--ok); color: var(--ok-ink); }
 .switch-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; width: 100%; min-height: 52px; text-align: left; font-size: 19px; font-weight: 600; }
 .switch-text { display: flex; flex-direction: column; }
-.switch-text small { font-size: 15px; font-weight: 500; opacity: 0.78; }
+.switch-text small { font-size: 16px; font-weight: 500; opacity: 0.85; }
 .switch { flex: none; position: relative; width: 60px; height: 36px; border-radius: 99px; border: var(--stroke) solid var(--line); background: var(--soft); transition: background-color 0.15s; }
 .switch::after { content: ''; position: absolute; top: 3px; left: 3px; bottom: 3px; aspect-ratio: 1; border-radius: 50%; background: var(--paper-ink); transition: transform 0.15s; }
 [aria-checked='true'] > .switch { background: var(--ok); }
@@ -360,7 +361,9 @@ details summary { font-weight: 600; font-size: 19px; min-height: 30px; cursor: p
 .review-head .team-dot { font-size: 24px; }
 .review { display: flex; flex-direction: column; gap: 10px; }
 .review button { display: flex; align-items: center; gap: 14px; width: 100%; min-height: 62px; padding: 8px 14px; text-align: left; font-size: 20px; font-weight: 600; line-height: 1.15; border-radius: calc(var(--radius) * 0.8); background: var(--paper); color: var(--paper-ink); border: var(--stroke) solid var(--line); }
-.review small { display: block; margin-top: 2px; font-size: 15px; font-weight: 500; opacity: 0.8; }
+.review small { display: block; margin-top: 2px; font-size: 16px; font-weight: 500; opacity: 0.85; }
+.review .hidden-card { border-style: dashed; }
+.hidden-card .tick { font-size: 22px; }
 .tick { flex: none; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: var(--soft); }
 .review [aria-checked='true'] .tick { background: var(--ok); color: var(--ok-ink); }
 
@@ -381,7 +384,7 @@ details summary { font-weight: 600; font-size: 19px; min-height: 30px; cursor: p
 .dialog-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 20px; }
 .dialog-actions .btn { font-size: 18px; padding: 10px 8px; }
 .sheet { display: flex; flex-direction: column; gap: 14px; }
-.toast { position: fixed; z-index: 60; left: 18px; right: 18px; bottom: calc(env(safe-area-inset-bottom) + 108px); max-width: 480px; margin: 0 auto; padding: 14px 18px; border-radius: 18px; background: #1c1030; color: #fff; border: 2px solid #fff; font-weight: 600; text-align: center; animation: pop 0.18s; }
+.toast { position: fixed; z-index: 60; left: 14px; right: 14px; top: calc(env(safe-area-inset-top) + 8px); max-width: 480px; margin: 0 auto; padding: 14px 18px; border-radius: 18px; background: #1c1030; color: #fff; border: 2px solid #fff; font-weight: 600; text-align: center; animation: pop 0.18s; pointer-events: none; }
 .toast.error { background: #7d1022; }
 
 @keyframes pop { from { transform: scale(0.8); opacity: 0; } }

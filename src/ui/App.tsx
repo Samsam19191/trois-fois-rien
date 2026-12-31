@@ -1,15 +1,41 @@
-import { useEffect } from 'preact/hooks';
-import { configureSound, unlockAudio } from '../platform/sound';
-import { nudgeKeepAwake, setKeepAwake } from '../platform/wakelock';
-import { t } from './components';
+import { Component, type ComponentChildren } from 'preact';
+import { useEffect, useRef } from 'preact/hooks';
+import { configureSound, releaseAudio, unlockAudio } from '../platform/sound';
+import { nudgeKeepAwake, setKeepAwake, useWakeStatus } from '../platform/wakelock';
+import { Screen, t } from './components';
 import { DialogHost } from './dialog';
 import { GameScreen } from './screens/Game';
 import { Home } from './screens/Home';
 import { Rules } from './screens/Rules';
 import { SettingsScreen } from './screens/Settings';
 import { Setup } from './screens/Setup';
-import { pauseNow, useStore } from './store';
-import { useToast } from './toast';
+import { abandonGame, getState, pauseNow, useStore } from './store';
+import { SCREEN_MAY_SLEEP } from './texts';
+import { toast as showToast, useToast } from './toast';
+
+/** If a game can't be displayed, offers a way out instead of a blank screen that would come back at every launch. */
+class Rescue extends Component<{ children: ComponentChildren }, { failed: boolean }> {
+  state = { failed: false };
+
+  static getDerivedStateFromError() {
+    return { failed: true };
+  }
+
+  render() {
+    if (!this.state.failed) return this.props.children;
+    const restart = () => {
+      abandonGame();
+      this.setState({ failed: false });
+    };
+    return (
+      <Screen class="pause">
+        <h1>Oups !</h1>
+        <p class="lead">{t("Cette partie ne peut plus s'afficher. Désolé !")}</p>
+        <button type="button" class="btn big ok" onClick={restart}>{t("Retour à l'accueil")}</button>
+      </Screen>
+    );
+  }
+}
 
 export function App() {
   const { screen, settings, game } = useStore();
@@ -20,6 +46,19 @@ export function App() {
   configureSound(settings);
 
   useEffect(() => setKeepAwake(inGame), [inGame]);
+  useEffect(() => {
+    if (screen !== 'partie') releaseAudio();
+  }, [screen]);
+
+  // If the screen can't be kept on, say what to do at the handover, when nobody is racing the clock. Once is enough.
+  const wake = useWakeStatus();
+  const warned = useRef(false);
+  const cannotStayOn = inGame && game.phase === 'passage' && (wake === 'failed' || wake === 'unsupported');
+  useEffect(() => {
+    if (!cannotStayOn || warned.current) return;
+    warned.current = true;
+    showToast(SCREEN_MAY_SLEEP, 'info', 9000);
+  }, [cannotStayOn]);
 
   useEffect(() => {
     const root = document.documentElement;
@@ -31,7 +70,8 @@ export function App() {
 
   useEffect(() => {
     const onTap = () => {
-      unlockAudio();
+      // Only during a game: taking over the sound stops the music playing on the phone.
+      if (getState().screen === 'partie') unlockAudio();
       nudgeKeepAwake();
     };
     // Locking the phone, a call or another app stops the clock at once.
@@ -53,9 +93,10 @@ export function App() {
       {screen === 'preparation' && <Setup />}
       {screen === 'regles' && <Rules />}
       {screen === 'reglages' && <SettingsScreen />}
-      {screen === 'partie' && <GameScreen />}
+      {screen === 'partie' && <Rescue><GameScreen /></Rescue>}
       <DialogHost />
-      {toast && <div key={toast.id} class={`toast ${toast.tone}`} role="status">{t(toast.message)}</div>}
+      {/* Never over the clock and the card during a turn. */}
+      {toast && !(screen === 'partie' && game?.phase === 'tour') && <div key={toast.id} class={`toast ${toast.tone}`} role="status">{t(toast.message)}</div>}
     </>
   );
 }

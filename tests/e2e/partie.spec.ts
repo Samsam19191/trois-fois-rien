@@ -72,8 +72,10 @@ test('le temps s’arrête exactement, et la dernière carte peut être comptée
   await later(page, 1700);
   await expect(page.getByRole('alert')).toHaveCount(0);
   await expect(page.getByRole('heading', { name: '1 point' })).toBeVisible();
+  // Its name stays hidden from the table until someone asks for it.
+  await expect(page.locator('body')).not.toContainText(last!);
+  await button(page, /Carte cachée.*À l’écran à la fin/).click();
   const row = page.getByRole('checkbox', { name: new RegExp(last!) });
-  await expect(row).toContainText('À l’écran à la fin');
   await row.click();
   await expect(page.getByRole('heading', { name: '2 points' })).toBeVisible();
   await confirmTurn(page);
@@ -102,7 +104,8 @@ test('une carte passée ne revient pas pendant le même tour', async ({ page }) 
   await answer(page, 'Trouvé');
   await expect(card(page)).not.toHaveText(passed!);
   await answer(page, 'Trouvé');
-  await expect(page.getByText('Plus de cartes !')).toBeVisible();
+  await expect(page.getByText('Vous avez fait le tour des cartes !')).toBeVisible();
+  await expect(page.locator('body')).not.toContainText(passed!);
   await confirmTurn(page);
   await startTurn(page);
   await expect(card(page)).toHaveText(passed!);

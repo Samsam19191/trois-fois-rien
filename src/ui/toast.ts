@@ -12,13 +12,13 @@ let seq = 0;
 const listeners = new Set<() => void>();
 const emit = () => listeners.forEach((l) => l());
 
-export function toast(message: string, tone: Toast['tone'] = 'info'): void {
+export function toast(message: string, tone: Toast['tone'] = 'info', ms = tone === 'error' ? 6000 : 2800): void {
   clearTimeout(timer);
   current = { id: ++seq, message, tone };
   timer = setTimeout(() => {
     current = null;
     emit();
-  }, tone === 'error' ? 6000 : 2800);
+  }, ms);
   emit();
 }
 

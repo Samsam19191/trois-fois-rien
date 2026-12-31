@@ -19,8 +19,8 @@ The phone is the deck, the timer and the score sheet. No account, no ads, no tra
 ## How it behaves
 
 - **Passing:** allowed in every round. A passed card goes back in the pile at the end of the turn.
-- **Mistakes:** the arrow undoes the last answer during a turn, the review after each turn lets you change any card, and the previous turn can still be corrected before the next one starts.
-- **Fouls:** Pause, then "Faute" ends the turn and puts the card back.
+- **Mistakes:** the arrow undoes the last answer during a turn, the review after each turn lets you change any card, and the previous turn can still be corrected before the next one starts. Cards nobody guessed stay hidden in the review until tapped, since they are still in play.
+- **Fouls:** Pause, then "Faute" ends the turn and puts the card back. It can be undone from the review.
 - **Interruptions:** locking the phone, a call or closing the app pauses the turn. The card stays hidden until someone taps "Reprendre".
 - **Fresh cards:** the phone remembers which cards were shown, and draws new ones first. "Remélanger toutes les cartes" in the settings starts over.
 - **Options:** team names, 20 to 60 cards, 30 to 60 seconds, easy cards only, card themes, four looks, sounds.

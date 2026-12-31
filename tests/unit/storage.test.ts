@@ -42,7 +42,9 @@ describe('saved games', () => {
 
   it('reports a damaged game instead of crashing', () => {
     const g = playing();
+    const review = playTurn(startRound(newGame(2)), [true, false]);
     const broken: unknown[] = [
+      { ...g, pile: [] }, { ...review, review: { ...review.review!, end: undefined } }, { ...review, review: { ...review.review!, back: { queue: [] } } },
       '{oops', { ...g, version: 9 }, { ...g, teams: [] }, { ...g, cards: [] }, { ...g, round: 4 }, { ...g, team: 7 }, { ...g, scores: [[1]] },
       { ...g, pile: ['inconnue'] }, { ...g, turn: null }, { ...g, turn: { ...g.turn!, queue: [] } }, { ...g, turn: { ...g.turn!, clock: { state: 'running' } } },
       { ...g, phase: 'verification' }, { ...g, misses: { inconnue: 1 } }, { ...g, bestTurn: { team: 5, found: 1 } }, 42, [],

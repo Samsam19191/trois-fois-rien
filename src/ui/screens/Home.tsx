@@ -1,6 +1,6 @@
 import { total, type Game } from '../../lib/game';
 import { applyUpdate, useUpdateAvailable } from '../../platform/pwa';
-import { RoundMark, t } from '../components';
+import { RoundMark, Screen, t } from '../components';
 import { go, useStore } from '../store';
 
 const isIPhoneBrowser = (): boolean =>
@@ -15,7 +15,7 @@ export function Home() {
   const { game } = useStore();
   const update = useUpdateAvailable();
   return (
-    <main class="screen home">
+    <Screen class="home">
       {update && !game && (
         <div class="banner" role="status">
           <span>{t('Une nouvelle version est prête.')}</span>
@@ -49,6 +49,6 @@ export function Home() {
       {isIPhoneBrowser() && (
         <p class="install">{t("Pour jouer en plein écran et sans réseau : touchez Partager, puis « Sur l'écran d'accueil ».")}</p>
       )}
-    </main>
+    </Screen>
   );
 }

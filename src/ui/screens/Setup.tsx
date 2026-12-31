@@ -2,7 +2,7 @@ import { CARDS, THEME_IDS, THEMES, type Level, type ThemeId } from '../../lib/ca
 import { eligible, unseenCount } from '../../lib/draw';
 import { COUNTS, DEFAULT_TEAMS, MIN_TEAMS, NAME_MAX, SECONDS } from '../../lib/settings';
 import { plural } from '../../lib/text';
-import { Icon, Segmented, t, TopBar } from '../components';
+import { Icon, Screen, Segmented, t, TopBar } from '../components';
 import { confirmDialog } from '../dialog';
 import { go, newGame, updateSettings, useStore } from '../store';
 import { toast } from '../toast';
@@ -26,7 +26,7 @@ export function Setup() {
   };
 
   return (
-    <main class="screen">
+    <Screen>
       <TopBar title="Nouvelle partie" onBack={() => go('accueil')} />
       <div class="scroll">
         <section class="panel">
@@ -97,6 +97,6 @@ export function Setup() {
       <footer class="bottom">
         <button type="button" class="btn big ok" onClick={() => void start()}>{t('Commencer')}</button>
       </footer>
-    </main>
+    </Screen>
   );
 }

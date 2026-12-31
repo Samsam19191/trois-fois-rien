@@ -40,6 +40,8 @@ export interface Review {
   attempts: Attempt[];
   /** Index in `attempts` of the card that was on screen when the turn stopped. */
   last: number | null;
+  /** The turn as it was before a tap ended it, paused, so that a wrong tap can be undone. Not when time ran out. */
+  back?: Turn | null;
 }
 
 export type Phase = 'manche' | 'passage' | 'tour' | 'verification' | 'bilan' | 'fin';
@@ -132,7 +134,7 @@ export function answer(g: Game, found: boolean, now: number): Game {
   if (timeLeft(turn, now) === 0) return endTurn(g, 'temps', now);
   const [card, ...queue] = turn.queue;
   const next: Game = { ...g, touchedAt: now, turn: { ...turn, queue, log: [...turn.log, { card, found }] } };
-  return queue.length ? next : endTurn(next, 'pioche', now);
+  return queue.length ? next : endTurn(next, 'pioche', now, pausedAt(turn, now));
 }
 
 /** Puts the previous card back on screen, as if it had not been answered. The clock keeps running. */
@@ -143,9 +145,11 @@ export function undoAnswer(g: Game): Game {
   return { ...g, turn: { ...turn, queue: [last.card, ...turn.queue], log: turn.log.slice(0, -1) } };
 }
 
+const pausedAt = (turn: Turn, now: number): Turn => ({ ...turn, clock: { state: 'paused', left: timeLeft(turn, now) } });
+
 export function pauseTurn(g: Game, now: number): Game {
   if (!isRunning(g) || !g.turn) return g;
-  return { ...g, touchedAt: now, turn: { ...g.turn, clock: { state: 'paused', left: timeLeft(g.turn, now) } } };
+  return { ...g, touchedAt: now, turn: pausedAt(g.turn, now) };
 }
 
 export function resumeTurn(g: Game, now: number): Game {
@@ -170,7 +174,7 @@ export function recoverTurn(g: Game): Game {
   return { ...g, turn: { ...g.turn, clock: { state: 'paused', left: Math.min(g.seconds * 1000, Math.max(0, endsAt - beat)) } } };
 }
 
-export function endTurn(g: Game, end: TurnEnd, now: number): Game {
+export function endTurn(g: Game, end: TurnEnd, now: number, back: Turn | null = null): Game {
   const turn = g.turn;
   if (g.phase !== 'tour' || !turn) return g;
   const onScreen = turn.queue[0];
@@ -180,8 +184,19 @@ export function endTurn(g: Game, end: TurnEnd, now: number): Game {
     phase: 'verification',
     touchedAt: now,
     turn: null,
-    review: { end, attempts, last: onScreen ? attempts.length - 1 : null },
+    review: { end, attempts, last: onScreen ? attempts.length - 1 : null, back },
   };
+}
+
+/** The forbidden clue was heard: the turn stops there. */
+export function callFoul(g: Game, now: number): Game {
+  return g.phase === 'tour' && g.turn ? endTurn(g, 'faute', now, pausedAt(g.turn, now)) : g;
+}
+
+/** Undoes the tap that ended the turn (last card answered, or foul) and goes back to it, paused with the time that was left. */
+export function backToTurn(g: Game, now: number): Game {
+  if (g.phase !== 'verification' || !g.review?.back) return g;
+  return { ...g, phase: 'tour', touchedAt: now, turn: g.review.back, review: null };
 }
 
 export function toggleAttempt(g: Game, index: number): Game {

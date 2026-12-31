@@ -8,24 +8,25 @@ type AudioSessionNavigator = Navigator & { audioSession?: { type: string } };
 export function configureSound(options: { sound: boolean; evenWhenSilent: boolean }): void {
   muted = !options.sound;
   evenWhenSilent = options.evenWhenSilent;
-  applySession();
+  // Before a game, leave the phone's music alone.
+  if (ctx && ctx.state === 'running') applySession();
 }
 
 /**
  * On iPhone, web sounds follow the silent switch unless the page asks for "playback" (Safari 16.4+).
  * The price is that music playing on the same phone stops, so players can turn it off.
  */
-function applySession(): void {
+function applySession(type = !muted && evenWhenSilent ? 'playback' : 'ambient'): void {
   const session = (navigator as AudioSessionNavigator).audioSession;
   if (!session) return;
   try {
-    session.type = !muted && evenWhenSilent ? 'playback' : 'ambient';
+    session.type = type;
   } catch {
     /* unsupported value: sounds just follow the silent switch */
   }
 }
 
-/** iOS only plays Web Audio after a tap has unlocked it, and can leave it interrupted after a call: call this from every tap. */
+/** iOS only plays Web Audio after a tap has unlocked it, and can leave it interrupted after a call: call this from every tap of a game. */
 export function unlockAudio(): void {
   if (muted) return;
   try {
@@ -35,7 +36,10 @@ export function unlockAudio(): void {
       applySession();
       ctx = new Ctor();
     }
-    if (ctx.state !== 'running') void ctx.resume().catch(() => undefined);
+    if (ctx.state !== 'running') {
+      applySession();
+      void ctx.resume().catch(() => undefined);
+    }
     const src = ctx.createBufferSource();
     src.buffer = ctx.createBuffer(1, 1, 22050);
     src.connect(ctx.destination);
@@ -43,6 +47,13 @@ export function unlockAudio(): void {
   } catch {
     /* audio unavailable: every sound also has a visual cue */
   }
+}
+
+/** Outside a game: gives the phone's sound back to its music. */
+export function releaseAudio(): void {
+  if (!ctx || ctx.state === 'closed') return;
+  void ctx.suspend().catch(() => undefined);
+  applySession('auto');
 }
 
 interface Note {
