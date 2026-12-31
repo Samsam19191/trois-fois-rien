@@ -63,6 +63,14 @@ async function waitForControl(page: Page): Promise<void> {
   });
 }
 
+/** A new deploy within 10 minutes: new index.html and a new service worker version. */
+function deployNext(): void {
+  const indexPath = join(root, 'index.html');
+  writeFileSync(indexPath, readFileSync(indexPath, 'utf8').replace('<title>', '<meta name="build" content="next"><title>'));
+  const swPath = join(root, 'sw.js');
+  writeFileSync(swPath, readFileSync(swPath, 'utf8').replace(/const VERSION = '([^']+)'/, "const VERSION = '$1-next'"));
+}
+
 const start = async (page: Page) => {
   await page.getByRole('button', { name: 'Nouvelle partie' }).click();
   await page.getByRole('button', { name: 'Commencer' }).click();
@@ -94,12 +102,7 @@ test('une mise à jour attend la fin de la partie, prend les nouveaux fichiers e
   });
   await start(page);
 
-  // A new deploy within 10 minutes: new index.html and a new service worker version.
-  const indexPath = join(root, 'index.html');
-  writeFileSync(indexPath, readFileSync(indexPath, 'utf8').replace('<title>', '<meta name="build" content="next"><title>'));
-  const swPath = join(root, 'sw.js');
-  writeFileSync(swPath, readFileSync(swPath, 'utf8').replace(/const VERSION = '([^']+)'/, "const VERSION = '$1-next'"));
-
+  deployNext();
   await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
   const banner = page.getByRole('status').filter({ hasText: 'Une nouvelle version est prête' });
   await expect.poll(() => page.evaluate(async () => !!(await navigator.serviceWorker.getRegistration())?.waiting), { timeout: 15_000 }).toBe(true);
@@ -125,6 +128,25 @@ test('une mise à jour attend la fin de la partie, prend les nouveaux fichiers e
   // The new cache holds the new index.html, not the old one from the browser's HTTP cache.
   expect(await page.evaluate(async (n) => (await (await caches.open(n)).match('./'))!.text(), own[0])).toContain('content="next"');
   expect(await page.evaluate(() => localStorage.getItem('gym-tracker:data'))).toBe('à garder');
+});
+
+test('le bouton de mise à jour marche encore si un autre onglet l’a déjà installée @pwa', async ({ page, context }) => {
+  await page.goto(base);
+  await waitForControl(page);
+  const other = await context.newPage();
+  await other.goto(base);
+  deployNext();
+  await other.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
+  const update = (p: Page) => p.getByRole('button', { name: 'Mettre à jour' });
+  await expect(update(page)).toBeVisible({ timeout: 15_000 });
+  await Promise.all([other.waitForEvent('load'), update(other).click()]);
+  await expect(other.locator('meta[name="build"]')).toHaveCount(1);
+
+  // This tab was left alone, and its button loads the new version.
+  await expect(page.locator('meta[name="build"]')).toHaveCount(0);
+  await update(page).click();
+  await expect(page.locator('meta[name="build"]')).toHaveCount(1);
+  await expect(update(page)).toBeHidden();
 });
 
 test('la première installation ne propose pas de mise à jour @pwa', async ({ page }) => {

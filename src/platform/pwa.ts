@@ -54,6 +54,11 @@ export function registerServiceWorker(): void {
 
 export function applyUpdate(): void {
   if (!waiting) return;
+  if (waiting.state !== 'installed') {
+    // Another tab already switched to it, so control won't change again: just load it.
+    window.location.reload();
+    return;
+  }
   accepted = true;
   waiting.postMessage('skipWaiting');
 }
