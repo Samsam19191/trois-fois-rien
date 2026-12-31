@@ -67,7 +67,7 @@ La France | L'Hexagone
 L'Espagne | Pays de la paella
 L'Italie | Pays en forme de botte
 Le Japon | Pays du Soleil-Levant
-La Chine | Pays des baguettes et de la Grande Muraille
+La Chine | Pays du panda et de la Grande Muraille
 Le Brésil | Pays du football et de la samba
 L'Australie | Pays des kangourous
 Rome | La ville éternelle
@@ -188,7 +188,7 @@ Cabine d'essayage
 Monastère
 Station spatiale
 Le Canada | Pays de la feuille d'érable
-L'Inde | Pays des vaches sacrées
+L'Inde | Pays du Taj Mahal et de Bollywood
 L'Allemagne | Pays de la fête de la bière
 La Belgique | Le plat pays
 Le Portugal | Pays de la morue et du fado
@@ -214,4 +214,3 @@ L'Élysée | Palais du président
 Les Galeries Lafayette | Grand magasin parisien
 Le lac Léman | Entre la France et la Suisse
 Le Vésuve | Volcan de Naples
-Hiroshima | Ville frappée par la bombe atomique

@@ -28,7 +28,6 @@ Molière | Auteur de théâtre, « Le Malade imaginaire »
 Jean de La Fontaine | Poète, auteur de fables
 Jules Verne | Écrivain, « Vingt mille lieues sous les mers »
 William Shakespeare | Dramaturge anglais, « Roméo et Juliette »
-Anne Frank | Adolescente juive, auteure d'un célèbre journal
 Neil Armstrong | Premier homme à marcher sur la Lune
 Gustave Eiffel | Ingénieur de la tour qui porte son nom
 Les frères Lumière | Inventeurs du cinématographe
@@ -120,7 +119,6 @@ Alexander Graham Bell | Inventeur, téléphone
 Gutenberg | Imprimeur allemand
 Stephen Hawking | Physicien, spécialiste des trous noirs
 Alan Turing | Mathématicien qui déchiffra Enigma
-Dian Fossey | Spécialiste des gorilles
 Jane Goodall | Spécialiste des chimpanzés
 Ambroise Paré | Père de la chirurgie moderne
 Blaise Pascal | Savant et penseur, « Pensées »
@@ -249,3 +247,13 @@ Romain Gary | Écrivain, « La Promesse de l'aube »
 Louis XV | Roi de France surnommé « le Bien-Aimé »
 Le pape Léon XIV | Premier pape américain
 Franklin Roosevelt | Président américain du New Deal
+Les Misérables | Roman de Victor Hugo
+Germinal | Roman de Zola chez les mineurs
+Le Malade imaginaire | Pièce de Molière
+La Joconde | Tableau de Léonard de Vinci
+Le Cri | Tableau d'Edvard Munch
+Le Penseur | Statue de Rodin
+Le Lac des cygnes | Ballet de Tchaïkovski
+Carmen | Opéra de Bizet
+La Flûte enchantée | Opéra de Mozart
+Le Boléro | Musique de Ravel qui se répète

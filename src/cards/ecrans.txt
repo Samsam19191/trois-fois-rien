@@ -73,14 +73,11 @@ Miss France | Concours, une écharpe et une couronne
 Mask Singer | Émission, des célébrités costumées
 One Piece | Manga de pirates
 Fast and Furious | Films, voitures et cascades
-Harry Potter à l'école des sorciers | Premier film d'une saga magique
 Encanto | Dessin animé, une famille magique en Colombie
 Élémentaire | Dessin animé, le feu rencontre l'eau
-Super Mario Bros. | Film et jeu, un plombier moustachu
-Sonic, le film | Film, un hérisson très rapide
 Chicken Run | Film, l'évasion des poules
 Bob le bricoleur | Dessin animé, casque de chantier jaune
-Pat' Patrouille | Dessin animé, des chiots secouristes
+La Pat' Patrouille | Dessin animé, des chiots secouristes
 Pirouette, cacahuète | Comptine, une maison en carton
 Une souris verte | Comptine, qui courait dans l'herbe
 Alouette, gentille alouette | Comptine, « je te plumerai »
@@ -105,7 +102,6 @@ Alien | Film, un huitième passager
 Gladiator | Film, Maximus dans l'arène
 Braveheart | Film, la liberté pour l'Écosse
 Il faut sauver le soldat Ryan | Film sur le Débarquement
-La Liste de Schindler | Film en noir et blanc de Steven Spielberg
 La vie est belle | Film italien de Roberto Benigni
 Le Cercle des poètes disparus | Film, « Ô capitaine ! Mon capitaine ! »
 Dirty Dancing | Film, un porté devenu célèbre
@@ -140,7 +136,6 @@ Trois hommes et un couffin | Film, des colocataires et un bébé
 Les Trois Frères | Film, « Cent patates »
 Le Prénom | Film, un dîner qui tourne mal
 Qu'est-ce qu'on a fait au Bon Dieu ? | Film, quatre gendres
-Le Petit Baigneur | Film, un bateau et Louis de Funès
 Les Parapluies de Cherbourg | Film entièrement chanté
 Jeux interdits | Film et air de guitare
 À bout de souffle | Film de Jean-Luc Godard
@@ -151,7 +146,6 @@ Kaamelott | Série d'Alexandre Astier
 Un gars, une fille | Série, Chouchou et Loulou
 Caméra Café | Série devant une machine
 Scènes de ménages | Série, des couples au quotidien
-Nos chers voisins | Série, un immeuble animé
 H | Série à l'hôpital avec Jamel Debbouze
 Hélène et les Garçons | Série, une cafétéria et un garage
 Le Bureau des légendes | Série d'espionnage
@@ -206,25 +200,9 @@ La Tribu de Dana | Chanson de Manau
 Papaoutai | Chanson de Stromae
 Non, je ne regrette rien | Chanson d'Édith Piaf
 Le Temps des cerises | Chanson de la Commune
-Le Lac des cygnes | Ballet de Tchaïkovski
-Carmen | Opéra de Bizet
-La Flûte enchantée | Opéra de Mozart
-Le Boléro | Musique de Ravel qui se répète
 Les Dix Commandements | Comédie musicale, « L'envie d'aimer »
 Starmania | Opéra rock, « Le Blues du businessman »
 Mamma Mia ! | Comédie musicale sur les tubes d'ABBA
-Les Misérables | Roman de Victor Hugo
-Germinal | Roman de Zola chez les mineurs
-Le Malade imaginaire | Pièce de Molière
-La Joconde | Tableau de Léonard de Vinci
-Le Cri | Tableau d'Edvard Munch
-Le Penseur | Statue de Rodin
-Candy Crush | Jeu mobile de bonbons
-Tetris | Jeu vidéo de blocs qui tombent
-Minecraft | Jeu vidéo de cubes
-Fortnite | Jeu vidéo, le dernier survivant gagne
-Les Sims | Jeu vidéo de vie quotidienne
-Mario Kart | Jeu vidéo, course et peaux de banane
 Camping Paradis | Série, les vacances avec Tom Delormeau
 HPI | Série, une femme de ménage surdouée
 Capitaine Marleau | Série, une gendarme en chapka
@@ -261,5 +239,4 @@ Blade Runner | Film, la chasse aux androïdes
 Joker | Film avec Joaquin Phoenix
 Parasite | Film coréen, une famille s'incruste
 La Môme | Film sur Édith Piaf
-Le Pianiste | Film sur le ghetto de Varsovie
 Fantasia | Dessin animé, Mickey apprenti sorcier

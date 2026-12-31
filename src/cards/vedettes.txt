@@ -29,7 +29,7 @@ Jean Dujardin | Acteur, « The Artist », « OSS 117 »
 Louis de Funès | Acteur, « Le Gendarme de Saint-Tropez »
 Gad Elmaleh | Humoriste, « L'autre, c'est moi »
 Jamel Debbouze | Humoriste, « Mission Cléopâtre »
-Florence Foresti | Humoriste, « Mother Fucker »
+Florence Foresti | Humoriste et actrice, « Hollywoo »
 Kev Adams | Humoriste, série « Soda »
 Dany Boon | Acteur, « Bienvenue chez les Ch'tis »
 Leonardo DiCaprio | Acteur américain, « Titanic »
@@ -159,7 +159,7 @@ Adele | Chanteuse anglaise, « Someone Like You »
 Whitney Houston | Chanteuse, « I Will Always Love You »
 Mariah Carey | Chanteuse, « All I Want for Christmas Is You »
 Tina Turner | Chanteuse, « The Best »
-Britney Spears | Chanteuse, « ...Baby One More Time »
+Britney Spears | Chanteuse, « Toxic »
 Katy Perry | Chanteuse, « Roar »
 Miley Cyrus | Chanteuse, « Wrecking Ball »
 Dua Lipa | Chanteuse, « Levitating »
@@ -252,7 +252,7 @@ Audrey Hepburn | Actrice, « Diamants sur canapé »
 Grace Kelly | Actrice devenue princesse de Monaco
 Julia Roberts | Actrice, « Pretty Woman »
 Angelina Jolie | Actrice, « Lara Croft »
-Meryl Streep | Actrice, « Le diable s'habille en Prada »
+Meryl Streep | Actrice, « Le Diable s'habille en Prada »
 Jennifer Aniston | Actrice, Rachel dans « Friends »
 Scarlett Johansson | Actrice, Black Widow
 Penélope Cruz | Actrice espagnole
@@ -265,7 +265,6 @@ Raymond Devos | Humoriste, roi des jeux de mots
 Pierre Desproges | Humoriste, « Chroniques de la haine ordinaire »
 Muriel Robin | Humoriste, sketch « L'Addition »
 Élie Semoun | Humoriste, « Les Petites Annonces »
-Franck Gastambide | Acteur et réalisateur, « Validé »
 Laurent Gerra | Imitateur
 Nicolas Canteloup | Imitateur
 Anne Roumanoff | Humoriste, « On ne nous dit pas tout »
@@ -273,7 +272,7 @@ Mimie Mathy | Actrice, « Joséphine, ange gardien »
 Les Inconnus | Trio comique, « Les Trois Frères »
 Éric et Ramzy | Duo comique, « La Tour Montparnasse infernale »
 Paul Mirabel | Humoriste à la voix posée
-Inès Reg | Humoriste, « C'est quand qu'on va où ? »
+Inès Reg | Humoriste, « des paillettes dans ma vie »
 Blanche Gardin | Humoriste au ton grinçant
 Michel Drucker | Animateur, « Vivement dimanche »
 Jean-Pierre Foucault | Animateur, « Qui veut gagner des millions ? »
@@ -371,8 +370,6 @@ Nolwenn Leroy | Chanteuse bretonne, « Cassé »
 Grégory Lemarchal | Gagnant de la « Star Academy »
 Matthieu Chedid | Chanteur aux cheveux en M, « Machistador »
 Diam's | Rappeuse, « La Boulette »
-Damso | Rappeur belge
-Nekfeu | Rappeur, membre de 1995
 The Weeknd | Chanteur canadien, « Blinding Lights »
 Pierre Richard | Acteur, « La Chèvre »
 Jacques Villeret | Acteur, « Le Dîner de cons »
