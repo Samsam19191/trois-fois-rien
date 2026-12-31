@@ -23,14 +23,17 @@ export async function open(page: Page, saved: { settings?: object; game?: object
   return errors;
 }
 
+/** Runs every timer on the way. */
 export const later = (page: Page, ms: number) => page.clock.runFor(ms);
+/** Jumps ahead in one go, which is much faster. Each timer fires at most once, like on a phone that was busy. */
+export const jump = (page: Page, ms: number) => page.clock.fastForward(ms);
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const savedGame = (page: Page): Promise<any> => page.evaluate((k) => JSON.parse(localStorage.getItem(k)!), KEYS.game);
 
 /** From the handover screen to the first card. */
 export async function startTurn(page: Page): Promise<void> {
-  await later(page, 600);
+  await jump(page, 600);
   await button(page, /C’est parti/).click();
   await expect(page.getByText('Cachez l’écran à votre équipe')).toBeVisible();
   await expect(card(page)).toHaveCount(0);
@@ -39,12 +42,12 @@ export async function startTurn(page: Page): Promise<void> {
 }
 
 export async function answer(page: Page, kind: 'Trouvé' | 'Passer'): Promise<void> {
-  await later(page, 500);
+  await jump(page, 500);
   await button(page, new RegExp(kind)).click();
 }
 
 export async function confirmTurn(page: Page): Promise<void> {
-  await later(page, 1800);
+  await jump(page, 1800);
   await button(page, 'Valider').click();
 }
 

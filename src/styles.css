@@ -159,7 +159,7 @@ ul, ol { list-style: none; }
 .panel h2 { font-size: 22px; }
 .panel > * + * { margin-top: 12px; }
 .panel > h2:not(:first-child) { margin-top: 24px; }
-.note { font-size: 16px; opacity: 0.78; }
+.note { font-size: 16px; opacity: 0.85; }
 .kicker { font-size: 19px; font-weight: 600; }
 .lead { font-size: 20px; text-wrap: balance; }
 
@@ -392,6 +392,13 @@ details summary { font-weight: 600; font-size: 19px; min-height: 30px; cursor: p
 
 /* Small phones */
 @media (max-height: 700px) {
+  .intro { gap: 6px; }
+  .intro > .mark { zoom: 0.55; }
+  .intro h1 { font-size: 34px; }
+  .intro .lead { font-size: 18px; }
+  .intro .panel { padding: 14px; }
+  .intro .rules { gap: 8px; }
+  .intro .rules li { font-size: 17px; line-height: 1.25; }
   .answers .btn { min-height: 88px; }
   .clock { font-size: 50px; }
   .handover { gap: 9px; }

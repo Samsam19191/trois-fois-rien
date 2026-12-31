@@ -84,11 +84,11 @@ export const sounds = {
   found: () => play([{ freq: 784, at: 0, length: 0.12 }, { freq: 1175, at: 0.09, length: 0.22 }]),
   pass: () => play([{ freq: 330, at: 0, length: 0.18, slideTo: 220 }]),
   tick: () => play([{ freq: 1320, at: 0, length: 0.05, type: 'square', volume: 0.22 }]),
-  /** Long and low, so it can't be confused with a found card. */
+  /** A harsh triple buzz, so it can't be confused with a found card. Not too low: phone speakers barely play bass. */
   timeUp: () =>
     play([0, 0.28, 0.56].flatMap((at) => [
-      { freq: 196, at, length: 0.24, type: 'sawtooth' as const, volume: 0.55 },
-      { freq: 294, at, length: 0.24, type: 'square' as const, volume: 0.3 },
+      { freq: 392, at, length: 0.24, type: 'sawtooth' as const, volume: 0.55 },
+      { freq: 277, at, length: 0.24, type: 'square' as const, volume: 0.35 },
     ])),
   win: () => play([523, 659, 784, 1047, 784, 1047].map((freq, i) => ({ freq, at: i * 0.13, length: i === 5 ? 0.6 : 0.16 }))),
 };

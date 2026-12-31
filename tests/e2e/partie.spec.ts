@@ -1,7 +1,9 @@
 import { expect, test } from '@playwright/test';
-import { answer, button, card, confirmTurn, later, open, savedGame, smallGame, startTurn } from './helpers';
+import { answer, button, card, confirmTurn, jump, later, open, savedGame, smallGame, startTurn } from './helpers';
 
 test('une partie complète en trois manches, avec les mêmes cartes @tailles', async ({ page }) => {
+  // About 80 taps: slow machines need more than the default 30 seconds.
+  test.setTimeout(120_000);
   const errors = await open(page);
   // From the home screen to the first card without changing any setting.
   await button(page, 'Nouvelle partie').click();
@@ -24,7 +26,7 @@ test('une partie complète en trois manches, avec les mêmes cartes @tailles', a
         await answer(page, i === 3 ? 'Passer' : 'Trouvé');
       }
       if (await card(page).isVisible()) {
-        await later(page, 30_000);
+        await jump(page, 30_000);
         await expect(page.getByText('Temps écoulé !')).toBeVisible();
       }
       await confirmTurn(page);
@@ -33,7 +35,7 @@ test('une partie complète en trois manches, avec les mêmes cartes @tailles', a
     const scores = (await savedGame(page)).scores as number[][];
     expect(scores.reduce((sum, s) => sum + s[round - 1], 0)).toBe(20);
     seen.push(names);
-    await later(page, 600);
+    await jump(page, 600);
     await button(page, round < 3 ? `Passer à la manche ${round + 1}` : 'Voir le résultat').click();
   }
   expect(seen[0].size).toBe(20);

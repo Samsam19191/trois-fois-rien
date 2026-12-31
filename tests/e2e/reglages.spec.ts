@@ -2,7 +2,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 import { parseCards } from '../../src/lib/parse';
 import { nameSize } from '../../src/lib/text';
-import { answer, button, card, open, savedGame, smallGame, startTurn } from './helpers';
+import { answer, button, card, later, open, savedGame, smallGame, startTurn } from './helpers';
 
 test('équipes, durée, difficulté et thèmes sont respectés et gardés', async ({ page }) => {
   await open(page);
@@ -95,4 +95,29 @@ test('toutes les cartes tiennent dans leur cadre, et les boutons sont grands et 
   }
   expect(found.x - (pass.x + pass.width)).toBeGreaterThanOrEqual(12);
   await expect(card(page)).toBeVisible();
+});
+
+test('la fin du chrono sonne, sauf si les sons sont coupés', async ({ page }) => {
+  // Counts the notes played instead of listening to them.
+  await page.addInitScript(() => {
+    const w = window as unknown as { notes: number };
+    w.notes = 0;
+    const start = OscillatorNode.prototype.start;
+    OscillatorNode.prototype.start = function (this: OscillatorNode, at?: number) {
+      w.notes++;
+      start.call(this, at);
+    };
+  });
+  const notes = () => page.evaluate(() => (window as unknown as { notes: number }).notes);
+  for (const sound of [true, false]) {
+    await open(page, { settings: { sound }, game: smallGame(['Lampe', 'Chaise']) });
+    await startTurn(page);
+    await later(page, 24_000);
+    const before = await notes();
+    await later(page, 7000);
+    await expect(page.getByText('Temps écoulé !')).toBeVisible();
+    // Five ticks for the last seconds, then the buzzer.
+    if (sound) expect((await notes()) - before).toBeGreaterThanOrEqual(10);
+    else expect(await notes()).toBe(0);
+  }
 });

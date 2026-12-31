@@ -1,14 +1,22 @@
 import { useEffect, useState } from 'preact/hooks';
 
 let waiting: ServiceWorker | null = null;
+let accepted = false;
 const listeners = new Set<() => void>();
 const emit = () => listeners.forEach((l) => l());
 
-function watchInstalling(sw: ServiceWorker | null) {
+/**
+ * True for a new version waiting behind an older one, false for the very first install. Looking at the page's
+ * controller instead is not enough: a busy phone can report "installed" after the first version has taken control.
+ */
+export function isUpdate(reg: Pick<ServiceWorkerRegistration, 'active'>, sw: ServiceWorker): boolean {
+  return sw.state === 'installed' && !!reg.active && reg.active !== sw;
+}
+
+function watchInstalling(reg: ServiceWorkerRegistration, sw: ServiceWorker | null) {
   if (!sw) return;
   const check = () => {
-    // Only an update if a previous version is already in control (not the very first install).
-    if (sw.state === 'installed' && navigator.serviceWorker.controller) {
+    if (isUpdate(reg, sw)) {
       waiting = sw;
       emit();
     }
@@ -18,21 +26,18 @@ function watchInstalling(sw: ServiceWorker | null) {
 }
 
 function track(reg: ServiceWorkerRegistration) {
-  if (reg.waiting && navigator.serviceWorker.controller) {
-    waiting = reg.waiting;
-    emit();
-  }
-  // An update may already be installing by the time registration resolves.
-  watchInstalling(reg.installing);
-  reg.addEventListener('updatefound', () => watchInstalling(reg.installing));
+  // An update may already be waiting, or installing, by the time registration resolves.
+  watchInstalling(reg, reg.waiting);
+  watchInstalling(reg, reg.installing);
+  reg.addEventListener('updatefound', () => watchInstalling(reg, reg.installing));
 }
 
 export function registerServiceWorker(): void {
   if (!import.meta.env.PROD || !('serviceWorker' in navigator)) return;
-  let reloading = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
-    if (reloading || !waiting) return;
-    reloading = true;
+    // Only reload when the player asked for it: never in the middle of a game.
+    if (!accepted) return;
+    accepted = false;
     window.location.reload();
   });
   navigator.serviceWorker
@@ -48,7 +53,9 @@ export function registerServiceWorker(): void {
 }
 
 export function applyUpdate(): void {
-  if (waiting) waiting.postMessage('skipWaiting');
+  if (!waiting) return;
+  accepted = true;
+  waiting.postMessage('skipWaiting');
 }
 
 export function useUpdateAvailable(): boolean {

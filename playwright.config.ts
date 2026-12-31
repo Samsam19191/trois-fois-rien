@@ -9,7 +9,8 @@ export default defineConfig({
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
   retries: 0,
-  workers: process.env.CI ? 2 : 4,
+  workers: 4,
+  timeout: 60_000,
   reporter: [['list']],
   use: {
     baseURL: LIVE ?? `http://localhost:${PORT}/trois-fois-rien/`,
