@@ -1,0 +1,219 @@
+# facile
+Pomme
+Banane
+Fraise
+Cerise
+Orange
+Citron
+Raisin
+Poire
+Pêche
+Pastèque
+Melon
+Ananas
+Kiwi
+Noix de coco
+Framboise
+Carotte
+Tomate
+Pomme de terre
+Salade verte
+Concombre
+Poivron
+Haricots verts
+Petits pois
+Maïs
+Citrouille
+Champignon
+Oignon
+Ail
+Épinards
+Radis
+Baguette de pain
+Croissant
+Pain au chocolat
+Brioche
+Tartine de confiture
+Miel
+Céréales
+Œuf à la coque
+Omelette
+Crêpe
+Gaufre
+Pizza
+Hamburger
+Hot-dog
+Frites
+Ketchup
+Moutarde
+Mayonnaise
+Spaghettis bolognaise
+Lasagnes
+Purée
+Riz
+Poulet rôti
+Saucisson
+Jambon
+Steak haché
+Nuggets
+Poisson pané
+Soupe
+Camembert
+Gruyère
+Yaourt
+Beurre
+Lait
+Chocolat chaud
+Jus d'orange
+Limonade
+Coca-Cola
+Glace à la vanille
+Barbe à papa
+Pop-corn
+Chips
+Bonbon
+Sucette
+Chewing-gum
+Réglisse
+Gâteau d'anniversaire
+Tarte aux pommes
+Mousse au chocolat
+Bûche de Noël
+Galette des Rois
+Œuf de Pâques
+Sucre
+Sel
+# normal
+Abricot
+Figue
+Mangue
+Litchi
+Clémentine
+Pamplemousse
+Myrtille
+Datte
+Avocat
+Artichaut
+Asperge
+Aubergine
+Courgette
+Brocoli
+Chou-fleur
+Choux de Bruxelles
+Endive
+Poireau
+Betterave
+Lentilles
+Cornichon
+Olive
+Piment
+Truffe
+Noisette
+Cacahuète
+Amande
+Châtaigne
+Cannelle
+Vanille
+Persil
+Menthe
+Wasabi
+Huile d'olive
+Vinaigre
+Roquefort
+Mozzarella
+Comté
+Fromage de chèvre
+Babybel
+La Vache qui rit
+Fondue savoyarde
+Raclette
+Tartiflette
+Gratin dauphinois
+Choucroute
+Cassoulet
+Bouillabaisse
+Ratatouille niçoise
+Pot-au-feu
+Blanquette de veau
+Bœuf bourguignon
+Coq au vin
+Quiche lorraine
+Croque-monsieur
+Moules-frites
+Soupe à l'oignon
+Escargots de Bourgogne
+Cuisses de grenouille
+Foie gras
+Plateau de fruits de mer
+Saumon fumé
+Caviar
+Steak tartare
+Magret de canard
+Andouillette
+Boudin noir
+Merguez
+Couscous
+Tajine
+Paella
+Tapas
+Sushi
+Nems
+Ramen
+Curry
+Kebab
+Tacos
+Guacamole
+Risotto
+Tiramisu
+Crème brûlée
+Île flottante
+Profiteroles
+Éclair au chocolat
+Mille-feuille
+Paris-brest
+Religieuse au chocolat
+Macaron
+Madeleine
+Baba au rhum
+Chouquette
+Kouign-amann
+Cannelé
+Far breton
+Tarte Tatin
+Tarte au citron meringuée
+Clafoutis
+Forêt-Noire
+Pain d'épices
+Nougat
+Calisson
+Praline
+Caramel au beurre salé
+Chantilly
+Cookie
+Donut
+Cheesecake
+Pain perdu
+Sorbet
+Café
+Thé à la menthe
+Champagne
+Vin rouge
+Bière
+Cidre
+Pastis
+Mojito
+Vin chaud
+Grenadine
+Eau gazeuse
+Smoothie
+Fraise Tagada
+Dragibus
+Nutella
+Carambar
+Kinder Surprise
+Big Mac
+Sandwich jambon-beurre
+Pique-nique
+Buffet à volonté
+Apéro
+Brunch

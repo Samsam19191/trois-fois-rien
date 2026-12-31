@@ -1,0 +1,366 @@
+# facile
+Brosse à dents
+Dentifrice
+Savon
+Shampoing
+Sèche-cheveux
+Peigne
+Miroir
+Rouge à lèvres
+Parfum
+Papier toilette
+Baignoire
+Parapluie
+Lunettes de soleil
+Chapeau
+Écharpe
+Gants
+Chaussette
+Tongs
+Baskets
+Bottes
+Pyjama
+Maillot de bain
+Cravate
+Ceinture
+Bague
+Montre
+Sac à dos
+Valise
+Porte-monnaie
+Clé
+Téléphone portable
+Ordinateur
+Télévision
+Télécommande
+Manette de jeux vidéo
+Casque audio
+Appareil photo
+Lampe de poche
+Bougie
+Allumette
+Briquet
+Horloge
+Réveil
+Canapé
+Chaise
+Hamac
+Oreiller
+Couette
+Lit superposé
+Réfrigérateur
+Four à micro-ondes
+Machine à laver
+Aspirateur
+Balai
+Poubelle
+Éponge
+Fer à repasser
+Casserole
+Poêle
+Cuillère
+Fourchette
+Couteau
+Tire-bouchon
+Bouteille
+Paille
+Assiette
+Grille-pain
+Machine à café
+Crayon
+Gomme
+Stylo
+Ciseaux
+Colle
+Trousse
+Cartable
+Tableau noir
+Livre
+Journal
+Enveloppe
+Timbre
+Cadeau
+Ballon de baudruche
+Ballon de foot
+Raquette de tennis
+Corde à sauter
+Trottinette
+Vélo
+Skateboard
+Rollers
+Voiture
+Moto
+Camion de pompiers
+Ambulance
+Autobus
+Tracteur
+Train
+Avion
+Hélicoptère
+Fusée
+Bateau à voile
+Sous-marin
+Montgolfière
+Parachute
+Guitare
+Piano
+Violon
+Batterie
+Flûte
+Trompette
+Tambour
+Micro
+Marteau
+Tournevis
+Scie
+Échelle
+Pelle
+Seau
+Arrosoir
+Tondeuse à gazon
+Tente
+Sac de couchage
+Doudou
+Peluche
+Poupée
+Toupie
+Yo-yo
+Cerf-volant
+Balançoire
+Toboggan
+Trampoline
+Puzzle
+Dé
+Jeu de cartes
+Couronne
+Baguette magique
+Épée
+Bouclier
+Masque
+Perruque
+Sapin de Noël
+Boule de neige
+Luge
+Parasol
+Bouée
+Pansement
+Thermomètre
+Couche-culotte
+Biberon
+Poussette
+Tétine
+Drapeau
+Trésor
+Ventilateur
+Sifflet
+# normal
+Rasoir électrique
+Coton-tige
+Fil dentaire
+Brosse à cheveux
+Vernis à ongles
+Pince à épiler
+Fer à lisser
+Déodorant
+Crème solaire
+Balance
+Rideau de douche
+Porte-serviettes
+Ventouse
+Brosse à toilettes
+Nœud papillon
+Bretelles
+Béret
+Casquette
+Bonnet de bain
+Marinière
+Collant
+Soutien-gorge
+Caleçon
+Kilt
+Kimono
+Talons aiguilles
+Santiags
+Lacets
+Fermeture éclair
+Aiguille à coudre
+Machine à écrire
+Machine à coudre
+Dé à coudre
+Boucles d'oreilles
+Collier de perles
+Alliance
+Carte bancaire
+Tirelire
+Chéquier
+Carte d'identité
+Passeport
+Permis de conduire
+Plaque d'immatriculation
+Pare-brise
+Volant
+Ceinture de sécurité
+Rétroviseur
+Klaxon
+Roue de secours
+GPS
+Radar automatique
+Feu rouge
+Parcmètre
+Caddie
+Escalator
+Distributeur de billets
+Photocopieuse
+Agrafeuse
+Trombone
+Calculatrice
+Compas
+Équerre
+Surligneur
+Post-it
+Clé USB
+Imprimante
+Perche à selfie
+Drone
+Radiocassette
+Disque vinyle
+Minitel
+Cabine téléphonique
+Boîte aux lettres
+Sonnette
+Paillasson
+Serrure
+Cadenas
+Coffre-fort
+Boîte à outils
+Perceuse
+Mètre ruban
+Clou
+Vis
+Hache
+Tronçonneuse
+Pioche
+Brouette
+Râteau
+Sécateur
+Épouvantail
+Nain de jardin
+Barbecue
+Transat
+Moustiquaire
+Tapette à mouches
+Piège à souris
+Lave-vaisselle
+Cocotte-minute
+Fouet de cuisine
+Rouleau à pâtisserie
+Passoire
+Râpe à fromage
+Ouvre-boîte
+Tablier
+Théière
+Carafe
+Glacière
+Appareil à raclette
+Gaufrier
+Sablier
+Pendule à coucou
+Lustre
+Bibliothèque
+Table basse
+Matelas gonflable
+Moulin à poivre
+Boule à facettes
+Karaoké
+Accordéon
+Harpe
+Saxophone
+Cornemuse
+Triangle
+Maracas
+Harmonica
+Xylophone
+Orgue
+Castagnettes
+Jumelles
+Télescope
+Microscope
+Loupe
+Boussole
+Stéthoscope
+Seringue
+Béquille
+Fauteuil roulant
+Plâtre
+Appareil dentaire
+Lentilles de contact
+Bouillotte
+Haltère
+Tapis de course
+Gants de boxe
+Raquettes à neige
+Planche de surf
+Palmes
+Tuba
+Canne à pêche
+Hameçon
+Arc à flèches
+Fléchettes
+Boules de pétanque
+Quille de bowling
+Table de ping-pong
+Baby-foot
+Échiquier
+Rubik's Cube
+Dominos
+Lego
+Pistolet à eau
+Feu d'artifice
+Confettis
+Cotillons
+Piñata
+Extincteur
+Gilet de sauvetage
+Gilet jaune
+Menottes
+Matraque
+Catapulte
+Guillotine
+Armure
+Canon
+Sarcophage
+Boule de cristal
+Chaudron
+Balai de sorcière
+Lampe à lave
+Aquarium
+Laisse
+Niche
+Litière
+Selle de cheval
+Bulldozer
+Grue
+Tramway
+Téléphérique
+Télésiège
+Gondole
+Paquebot
+Canoë
+Pédalo
+Ancre
+Bouteille à la mer
+Machine à sous
+Billet de loto
+Urne
+Ampoule
+Prise électrique
+Rallonge
+Panneau solaire
+Éolienne
+Robot
+Détecteur de métaux
+Polaroid
+Kleenex
+Bic
+Cocotte en papier
+Couteau suisse

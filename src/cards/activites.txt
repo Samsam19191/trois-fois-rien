@@ -1,0 +1,189 @@
+# facile
+Football
+Basketball
+Tennis
+Natation
+Judo
+Karaté
+Boxe
+Escrime
+Équitation
+Gymnastique
+Danse classique
+Ski
+Patin à glace
+Surf
+Escalade
+Course à pied
+Saut en longueur
+Lancer de javelot
+Tir à l'arc
+Ping-pong
+Bowling
+Pétanque
+Golf
+Cache-cache
+Colin-maillard
+La marelle
+La chasse aux œufs
+La bataille de boules de neige
+La chaise musicale
+Se brosser les dents
+Prendre une douche
+Se laver les cheveux
+Se moucher
+Ronfler
+Faire son lit
+Passer l'aspirateur
+Faire la vaisselle
+Faire un gâteau
+Éplucher un oignon
+Manger des spaghettis
+Souffler ses bougies
+Ouvrir un cadeau
+Gonfler un ballon
+Faire du toboggan
+Construire un château de sable
+Faire un bonhomme de neige
+Promener le chien
+Traire une vache
+Pêcher un poisson
+Conduire une voiture
+Prendre l'avion
+Prendre une photo
+Faire un selfie
+Jouer aux cartes
+Jouer aux échecs
+Rater le bus
+Avoir le hoquet
+Avoir le mal de mer
+Marcher sur un chewing-gum
+Se couper les ongles
+Aller chez le dentiste
+Changer une couche
+Faire une grimace
+Faire la roue
+Marcher sur les mains
+Danser le rock
+# normal
+Rugby
+Handball
+Volley-ball
+Badminton
+Squash
+Water-polo
+Plongée sous-marine
+Plongeon
+Aviron
+Planche à voile
+Snowboard
+Curling
+Biathlon
+Bobsleigh
+Hockey sur glace
+Patinage artistique
+Saut à la perche
+Saut en hauteur
+Lancer du poids
+Haltérophilie
+Lutte
+Formule 1
+Rallye automobile
+Billard
+Saut à l'élastique
+Parapente
+Spéléologie
+Randonnée
+Marathon
+Tour de France
+Coupe du monde de football
+Jeux olympiques
+Yoga
+Musculation
+Zumba
+Salsa
+Tango
+Valse
+Hip-hop
+Flamenco
+Claquettes
+Danse du ventre
+Limbo
+Slow
+Tricot
+Poterie
+Origami
+Jardinage
+Bricolage
+Méditation
+Sudoku
+Mots croisés
+Monopoly
+Scrabble
+Poker
+Escape game
+Saut en parachute
+Monter un meuble en kit
+Changer un pneu
+Se garer en créneau
+Passer son permis
+Faire de l'auto-stop
+Prendre un coup de soleil
+Passer un entretien d'embauche
+Demander en mariage
+Couper le gâteau de mariage
+Danser à un mariage
+Accoucher
+Payer ses impôts
+Faire la queue
+Chercher ses clés
+Marcher dans une crotte de chien
+S'endormir au cinéma
+Repasser une chemise
+Suspendre le linge
+Sortir les poubelles
+Déboucher les toilettes
+Enlever une écharde
+Se faire épiler
+Se raser
+Essayer un jean trop serré
+Marcher avec des talons
+Chanter sous la douche
+Parler à son chat
+Rentrer le ventre
+Tuer un moustique
+Traverser un champ d'orties
+Manger une huître
+Ouvrir une bouteille de champagne
+Faire sauter une crêpe
+Allumer un barbecue
+Monter une tente
+Planter un clou
+Peindre un plafond
+Porter un canapé
+Passer à la télévision
+Signer des autographes
+Tirer un penalty
+Faire une ola
+Siffler un taxi
+Prendre le métro à l'heure de pointe
+Passer le contrôle de sécurité
+Être en retard
+Sécher les cours
+Tricher à un examen
+Redoubler
+Passer le bac
+Faire grève
+Voter
+Déménager
+Braquer une banque
+S'évader de prison
+Sauter dans une flaque
+Lire l'avenir
+Hypnotiser quelqu'un
+Marcher sur la Lune
+Se réveiller en sursaut
+Faire un cauchemar
+Avoir un fou rire
+Vendée Globe
+Tournoi des Six Nations

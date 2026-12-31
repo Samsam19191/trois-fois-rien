@@ -1,0 +1,342 @@
+# facile
+Astérix | Gaulois à la potion magique
+Obélix | Livreur de menhirs
+Idéfix | Petit chien d'Obélix
+Panoramix | Druide gaulois
+Tintin | Reporter à la houppette
+Milou | Chien de Tintin
+Le capitaine Haddock | « Mille milliards de mille sabords ! »
+Le professeur Tournesol | Savant dur d'oreille
+Dupond et Dupont | Policiers à moustache et chapeau melon
+Lucky Luke | Il tire plus vite que son ombre
+Les Dalton | Quatre frères bandits
+Titeuf | Écolier à la mèche blonde
+Boule et Bill | Un garçon et son cocker
+Gaston Lagaffe | Employé de bureau gaffeur
+Marsupilami | Animal à la très longue queue
+Spirou | Groom en costume rouge
+Le Schtroumpf farceur | Petit bleu aux cadeaux explosifs
+La Schtroumpfette | Petite bleue aux cheveux blonds
+Gargamel | Ennemi des Schtroumpfs
+Harry Potter | Sorcier à la cicatrice
+Hermione Granger | Sorcière, amie de Harry Potter
+Dumbledore | Directeur de Poudlard
+Voldemort | « Celui dont on ne doit pas prononcer le nom »
+Gandalf | Magicien gris du « Seigneur des anneaux »
+Gollum | « Mon précieux ! »
+Dark Vador | « Je suis ton père »
+Maître Yoda | Petit maître Jedi vert
+Chewbacca | Copilote poilu du Faucon Millenium
+R2-D2 | Petit robot de « Star Wars »
+Luke Skywalker | Jedi, héros de « Star Wars »
+Batman | Justicier de Gotham
+Superman | Héros venu de Krypton
+Spider-Man | L'homme-araignée
+Iron Man | Héros en armure rouge et or
+Hulk | Géant vert en colère
+Thor | Dieu du tonnerre au marteau
+Captain America | Héros au bouclier étoilé
+Wonder Woman | Amazone au lasso magique
+Catwoman | Femme-chat de Gotham
+Le Joker | Ennemi de Batman au sourire figé
+Wolverine | Mutant aux griffes de métal
+Mickey Mouse | Souris vedette de Disney
+Minnie | Fiancée de Mickey
+Donald Duck | Canard colérique en costume marin
+Dingo | Ami maladroit de Mickey
+Pluto | Chien de Mickey
+Picsou | Canard le plus riche du monde
+Blanche-Neige | Princesse aux sept nains
+Cendrillon | Elle perd une pantoufle de verre
+La Belle au bois dormant | Princesse endormie cent ans
+La Petite Sirène | Elle rêve d'avoir des jambes
+Raiponce | Princesse aux très longs cheveux
+La Reine des neiges | Elsa et ses pouvoirs de glace
+Olaf | Bonhomme de neige qui rêve de l'été
+Aladdin | Voleur au grand cœur et à la lampe
+Le Génie de la lampe | Il exauce trois vœux
+Simba | Futur roi lion
+Timon et Pumbaa | « Hakuna matata »
+Bambi | Petit faon orphelin
+Dumbo | Éléphant aux grandes oreilles
+Pinocchio | Son nez s'allonge quand il ment
+Peter Pan | Garçon qui ne veut pas grandir
+La fée Clochette | Fée de Peter Pan
+Le capitaine Crochet | Ennemi de Peter Pan
+Mowgli | Petit d'homme élevé par des loups
+Baloo | « Il en faut peu pour être heureux »
+Tarzan | Homme de la jungle élevé par des singes
+Mulan | Guerrière chinoise de Disney
+Vaiana | Héroïne polynésienne de Disney
+Pocahontas | Amérindienne, héroïne de Disney
+Cruella d'Enfer | Elle veut la peau des dalmatiens
+Winnie l'ourson | Ourson qui adore le miel
+Tigrou | Tigre bondissant, ami de Winnie
+Alice au pays des merveilles | Elle suit un lapin blanc
+Le Chapelier fou | Il prend le thé avec Alice
+Shrek | Ogre vert
+L'Âne de Shrek | Compagnon très bavard
+Le Chat potté | Chat bretteur aux grands yeux
+Nemo | Petit poisson-clown perdu
+Buzz l'Éclair | « Vers l'infini et au-delà ! »
+Flash McQueen | Voiture de course rouge
+Les Minions | Petits êtres jaunes en salopette
+Kirikou | Il n'est pas grand mais il est vaillant
+Bob l'éponge | Il vit dans un ananas sous la mer
+Homer Simpson | « D'oh ! », amateur de donuts
+Bart Simpson | Garnement en skateboard
+Scooby-Doo | Grand chien peureux
+Titi et Grosminet | Un canari et un chat affamé
+Bugs Bunny | « Quoi de neuf, docteur ? »
+Tom et Jerry | Un chat et une souris
+Bip Bip et Coyote | Poursuite sans fin dans le désert
+La Panthère rose | Félin rose et musique célèbre
+Popeye | Marin amateur d'épinards
+Pikachu | Pokémon électrique jaune
+Mario | Plombier à la casquette rouge
+Luigi | Frère de Mario en vert
+La princesse Peach | Princesse souvent enlevée par Bowser
+Sonic | Hérisson bleu très rapide
+Lara Croft | Aventurière de « Tomb Raider »
+Pac-Man | Rond jaune mangeur de points
+Son Goku | Héros de « Dragon Ball »
+Naruto | Ninja blond au bandeau
+Hello Kitty | Petite chatte japonaise au nœud rouge
+Totoro | Gros esprit de la forêt
+Ladybug | Super-héroïne parisienne à pois
+T'choupi | Petit personnage des tout-petits
+Peppa Pig | Petite cochonne en robe rouge
+Babar | Roi des éléphants
+Barbapapa | Personnage rose qui change de forme
+Barbie | Poupée la plus célèbre du monde
+Dora l'exploratrice | Petite fille au sac à dos magique
+Le Petit Prince | « Dessine-moi un mouton »
+Le Petit Chaperon rouge | Elle rencontre un loup en allant chez sa grand-mère
+Le grand méchant loup | Il souffle, souffle…
+Les Trois Petits Cochons | Paille, bois ou briques ?
+Boucle d'or | Fillette chez les trois ours
+Le Petit Poucet | Il sème des cailloux
+Hansel et Gretel | Enfants dans la maison en pain d'épices
+Barbe-Bleue | Mari à ne pas contrarier
+Le père Noël | Il passe par la cheminée
+Le père Fouettard | Compagnon sévère de saint Nicolas
+La petite souris | Elle échange les dents contre une pièce
+Le croque-mitaine | Il fait peur aux enfants
+Dracula | Comte vampire
+King Kong | Gorille géant sur l'Empire State Building
+Godzilla | Monstre géant japonais
+E.T. l'extraterrestre | « Téléphone maison »
+Indiana Jones | Archéologue au fouet et au chapeau
+James Bond | Agent secret 007
+Sherlock Holmes | Détective de Baker Street
+Arsène Lupin | Gentleman cambrioleur
+Zorro | Justicier masqué à la pointe de l'épée
+Robin des Bois | Il vole aux riches pour donner aux pauvres
+D'Artagnan | Mousquetaire gascon
+Le roi Arthur | Il retira l'épée du rocher
+Merlin l'Enchanteur | Magicien de la légende arthurienne
+Mary Poppins | Nounou au parapluie volant
+Mister Bean | Anglais gaffeur et muet, ou presque
+Mercredi Addams | Fille aux nattes noires
+Jack Sparrow | Pirate des Caraïbes
+Rocky Balboa | Boxeur de Philadelphie
+Terminator | « Je reviendrai »
+Zeus | Dieu grec de la foudre
+Hercule | Héros aux douze travaux
+Le cheval de Troie | Ruse de bois des Grecs
+Cupidon | Dieu de l'amour à l'arc
+Le Père Castor | « Raconte-nous une histoire »
+Casimir | Dinosaure orange de « L'Île aux enfants »
+# normal
+Assurancetourix | Barde gaulois qu'on ligote
+Abraracourcix | Chef gaulois porté sur un bouclier
+Falbala | Belle Gauloise, amour secret d'Obélix
+La Castafiore | Cantatrice, « Ah ! je ris… »
+Rantanplan | Chien de prison pas très malin
+Jolly Jumper | Cheval de Lucky Luke
+Le Grand Schtroumpf | Chef barbu au bonnet rouge
+Achille Talon | Personnage de BD au gros nez, très bavard
+Iznogoud | Il veut être calife à la place du calife
+Corto Maltese | Marin aventurier de Hugo Pratt
+Blake et Mortimer | Duo britannique de bande dessinée
+Mafalda | Petite Argentine qui refait le monde
+Snoopy | Chien de Charlie Brown
+Garfield | Chat roux amateur de lasagnes
+Le Petit Nicolas | Écolier de Sempé et Goscinny
+Bécassine | Bretonne en robe verte
+Bibendum | Bonhomme en pneus
+Ron Weasley | Meilleur ami roux de Harry Potter
+Severus Rogue | Professeur de potions
+Hagrid | Demi-géant, garde-chasse de Poudlard
+Dobby | Elfe de maison libéré par une chaussette
+Frodon | Hobbit porteur de l'anneau
+Legolas | Elfe archer
+Sauron | Seigneur des Ténèbres, œil de feu
+Bilbo | Hobbit parti à l'aventure
+Han Solo | Pilote du Faucon Millenium
+La princesse Leia | Rebelle aux macarons sur les oreilles
+C-3PO | Droïde doré et peureux
+Obi-Wan Kenobi | Jedi, maître de Luke
+Deadpool | Mercenaire masqué et bavard
+Black Panther | Roi du Wakanda
+Doctor Strange | Sorcier de Marvel à la cape rouge
+Thanos | Il claque des doigts avec le Gant de l'infini
+Loki | Dieu de la malice, frère de Thor
+Harley Quinn | Compagne du Joker aux couettes colorées
+Aquaman | Roi de l'Atlantide
+Groot | « Je s'appelle Groot »
+Les Tortues Ninja | Elles mangent des pizzas dans les égouts
+La Belle et la Bête | Elle l'aime malgré son apparence
+Jafar | Grand vizir, ennemi d'Aladdin
+Scar | Oncle félon de Simba
+Rafiki | Singe sage du « Roi lion »
+Ursula | Sorcière des mers à tentacules
+Maléfique | Sorcière à cornes de « La Belle au bois dormant »
+Quasimodo | Sonneur de cloches de Notre-Dame
+Esmeralda | Danseuse bohémienne de « Notre-Dame de Paris »
+Jiminy Cricket | La conscience de Pinocchio
+Geppetto | Père de Pinocchio
+Les Aristochats | « Tout le monde veut devenir un cat »
+Woody | Shérif de « Toy Story »
+Dory | Poisson bleu qui oublie tout
+Bob Razowski | Monstre vert à un seul œil
+Sulli | Gros monstre bleu et poilu
+Wall-E | Petit robot nettoyeur
+Rémy | Rat cuisinier de « Ratatouille »
+Gru | Méchant au grand cœur, chef des Minions
+Scrat | Rongeur qui court après son gland
+Sid | Paresseux de « L'Âge de glace »
+Nicky Larson | Détective privé de Tokyo
+Olive et Tom | Footballeurs aux terrains interminables
+Sailor Moon | Guerrière au costume marin
+Princesse Sarah | Orpheline de dessin animé
+Candy | Orpheline blonde de dessin animé
+Rémi sans famille | Enfant vendu au signor Vitalis
+Heidi | Petite fille des montagnes
+Albator | Corsaire de l'espace
+Goldorak | Robot géant, « Fulguropoing ! »
+Inspecteur Gadget | « Go go gadgeto ! »
+Capitaine Caverne | Homme préhistorique très poilu
+Denver, le dernier dinosaure | C'est mon ami et bien plus encore
+Les Télétubbies | Quatre bonshommes avec un écran sur le ventre
+Monsieur Patate | Jouet au visage démontable
+Oui-Oui | Pantin au taxi jaune
+Bisounours | Ours tout doux avec un dessin sur le ventre
+Marge Simpson | Mère aux grands cheveux bleus
+Tortue Géniale | Vieux maître de « Dragon Ball »
+Vegeta | Prince des Saiyans
+Luffy | Pirate au chapeau de paille
+Zelda | Princesse du royaume d'Hyrule
+Link | Héros en tunique verte
+Bowser | Ennemi de Mario
+Donkey Kong | Gorille lanceur de tonneaux
+Rayman | Héros de jeu vidéo sans bras ni jambes
+Les Lapins crétins | « Bwaaaah ! »
+Hercule Poirot | Détective belge à la moustache soignée
+Miss Marple | Vieille dame qui résout des crimes
+Le docteur Watson | Ami de Sherlock Holmes
+Le commissaire Maigret | Policier à la pipe
+L'inspecteur Columbo | « Ma femme me dit toujours… »
+Fantômas | Criminel masqué
+Le Fantôme de l'Opéra | Il hante le palais Garnier
+Belphégor | Fantôme du Louvre
+Frankenstein | Savant et créateur d'un monstre
+La Momie | Morte vivante en bandelettes
+Le docteur Jekyll et Mister Hyde | Un homme, deux personnalités
+Moby Dick | Cachalot blanc
+Le capitaine Nemo | Commandant du Nautilus
+Phileas Fogg | Il fait le tour du monde en 80 jours
+Robinson Crusoé | Naufragé sur une île
+Gulliver | Géant chez les Lilliputiens
+Don Quichotte | Il se bat contre des moulins
+Cyrano de Bergerac | « C'est un cap ! Que dis-je… »
+Roméo et Juliette | Amants de Vérone
+Hamlet | « Être ou ne pas être »
+Don Juan | Séducteur impénitent
+Casanova | Séducteur vénitien
+Tartuffe | Faux dévot de Molière
+Harpagon | L'avare de Molière
+Figaro | Barbier de Séville
+Arlequin | Personnage au costume à losanges
+Polichinelle | Bossu qui a un secret
+Guignol | Marionnette lyonnaise
+Gavroche | Gamin des barricades
+Cosette | Petite fille chez les Thénardier
+Jean Valjean | Ancien forçat des « Misérables »
+Edmond Dantès | Le comte de Monte-Cristo
+Gargantua | Géant à l'appétit énorme
+Fifi Brindacier | Fillette rousse très forte
+Edward aux mains d'argent | Garçon aux ciseaux
+Willy Wonka | Patron de la chocolaterie
+Beetlejuice | Fantôme au costume rayé
+Hannibal Lecter | Psychiatre cannibale
+Forrest Gump | « Cours, Forrest, cours ! »
+Rambo | Ancien soldat au bandeau rouge
+Mad Max | Guerrier de la route
+Néo | Héros de « Matrix »
+Jason Bourne | Agent amnésique
+OSS 117 | Agent secret français très sûr de lui
+Amélie Poulain | Serveuse de Montmartre
+Jacquouille la Fripouille | « Okaaay ! »
+Le Gendarme de Saint-Tropez | Cruchot en uniforme
+Brice de Nice | « Cassé ! »
+François Pignon | Le champion des « cons » à dîner
+Le grand blond avec une chaussure noire | Pierre Richard pris pour un espion
+Don Camillo | Curé en guerre contre Peppone
+Joséphine, ange gardien | Elle disparaît en claquant des doigts
+Julie Lescaut | Commissaire jouée par Véronique Genest
+Perceval | « C'est pas faux », dans « Kaamelott »
+Karadoc | Chevalier très gourmand de « Kaamelott »
+MacGyver | Il s'en sort avec un trombone
+Docteur House | Médecin boiteux et génial
+Walter White | Professeur de chimie de « Breaking Bad »
+Dexter | Expert en sang et tueur
+Daenerys Targaryen | Mère des dragons
+Jon Snow | Bâtard du Nord, « Game of Thrones »
+Sheldon Cooper | Physicien, « Bazinga ! »
+Buffy | Tueuse de vampires
+La famille Addams | Famille macabre au grand manoir
+Apollon | Dieu grec du soleil et des arts
+Poséidon | Dieu grec de la mer au trident
+Aphrodite | Déesse grecque de l'amour
+Athéna | Déesse grecque de la sagesse
+Hadès | Dieu grec des Enfers
+Dionysos | Dieu grec du vin
+Ulysse | Héros de « L'Odyssée »
+Pénélope | Elle défait son ouvrage chaque nuit
+Icare | Il vola trop près du soleil
+Narcisse | Amoureux de son reflet
+Le Minotaure | Monstre du labyrinthe
+Œdipe | Il répondit à l'énigme du Sphinx
+Sisyphe | Il pousse son rocher sans fin
+Le Cyclope | Géant à un œil
+Pégase | Cheval ailé
+Cerbère | Chien à trois têtes
+Atlas | Il porte le ciel sur ses épaules
+Pandore | Elle ouvrit une boîte interdite
+Anubis | Dieu égyptien à tête de chacal
+Romulus et Rémus | Jumeaux nourris par une louve
+Lancelot | Chevalier de la Table ronde
+Tristan et Iseut | Amants liés par un philtre
+La fée Morgane | Magicienne, demi-sœur d'Arthur
+Ali Baba | « Sésame, ouvre-toi ! »
+Shéhérazade | Conteuse des « Mille et Une Nuits »
+Sinbad | Marin des « Mille et Une Nuits »
+Le Yéti | Abominable homme des neiges
+Le monstre du loch Ness | Créature d'un lac écossais
+La Bête du Gévaudan | Elle terrorisa la Lozère
+La Dame blanche | Fantôme d'auto-stoppeuse
+La Faucheuse | La mort en personne
+Le marchand de sable | Il endort les enfants
+Marianne | Symbole de la République
+L'Oncle Sam | Symbole des États-Unis
+Le Vilain Petit Canard | Il devient un cygne
+Le joueur de flûte de Hamelin | Il débarrassa une ville de ses rats
+La princesse au petit pois | Son matelas ne suffit pas
+Le Soldat de plomb | Jouet à une seule jambe
+Peau d'Âne | Princesse cachée sous une peau d'animal
+Le Chat du Cheshire | Chat au sourire flottant
+Monsieur Propre | Chauve à la boucle d'oreille
+Ronald McDonald | Clown d'un restaurant rapide
+Géant Vert | Il vend du maïs
+Captain Igloo | Marin des poissons panés

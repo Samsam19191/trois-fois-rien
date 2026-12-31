@@ -1,0 +1,265 @@
+# facile
+Titanic | Film, un paquebot et un iceberg
+Le Roi lion | Dessin animé, « L'Histoire de la vie »
+Star Wars | Saga de l'espace et de sabres laser
+Jurassic Park | Film, des dinosaures ressuscités
+Avatar | Film, le peuple bleu de Pandora
+Intouchables | Film avec Omar Sy et François Cluzet
+Les Visiteurs | Film, des chevaliers à notre époque
+La Grande Vadrouille | Film avec Bourvil et Louis de Funès
+Les Bronzés font du ski | Film, vacances à la neige
+Le Père Noël est une ordure | Film, un réveillon qui dérape
+Bienvenue chez les Ch'tis | Film, un postier muté dans le Nord
+Le Dîner de cons | Film, un invité catastrophique
+Les Choristes | Film, une chorale de pensionnat
+Taxi | Film, un chauffeur marseillais très rapide
+Retour vers le futur | Film, une DeLorean voyage dans le temps
+Maman, j'ai raté l'avion | Film, Kevin seul à Noël
+Matrix | Film, pilule bleue ou pilule rouge
+Les Dents de la mer | Film, un requin affamé
+Le Seigneur des anneaux | Film, un anneau pour les gouverner tous
+Pirates des Caraïbes | Film, aventures en mer
+Toy Story | Dessin animé, des jouets vivants
+Ratatouille | Dessin animé, un rat aux fourneaux
+Là-haut | Dessin animé, une maison à ballons
+Vice-versa | Dessin animé, des émotions dans la tête
+Kung Fu Panda | Dessin animé, un panda combattant
+L'Âge de glace | Dessin animé, un mammouth et un paresseux
+Moi, moche et méchant | Dessin animé avec Gru
+Madagascar | Dessin animé, animaux échappés du zoo
+Les 101 Dalmatiens | Dessin animé, beaucoup de chiots
+Le Livre de la jungle | Dessin animé, Mowgli et Baloo
+Zootopie | Dessin animé, une lapine policière
+Coco | Dessin animé, la fête des Morts au Mexique
+Monstres et Cie | Dessin animé, ils font peur aux enfants
+Les Indestructibles | Dessin animé, une famille de super-héros
+Avengers | Film, une équipe de super-héros
+SOS Fantômes | Film, des chasseurs de fantômes
+Jumanji | Film, un jeu de société dangereux
+Charlie et la chocolaterie | Film, un ticket d'or
+La Famille Bélier | Film, une chanteuse et ses parents sourds
+Les Simpson | Série, une famille jaune
+Dragon Ball | Dessin animé, sept boules de cristal
+Pokémon | « Attrapez-les tous ! »
+Koh-Lanta | Émission d'aventure sur une île
+The Voice | Émission, des fauteuils qui se retournent
+Star Academy | Émission, des élèves chanteurs au château
+Danse avec les stars | Émission, des célébrités sur le parquet
+Top Chef | Émission, un concours de cuisine
+Le Meilleur Pâtissier | Émission, des gâteaux sous une tente
+Fort Boyard | Émission, des clés et des tigres
+Qui veut gagner des millions ? | Émission, « C'est votre dernier mot ? »
+Questions pour un champion | Émission, « Je suis, je suis… »
+Des chiffres et des lettres | Émission, « Le compte est bon »
+N'oubliez pas les paroles ! | Émission, un karaoké qui rapporte gros
+L'amour est dans le pré | Émission, des agriculteurs célibataires
+C'est pas sorcier | Émission, le camion des sciences
+Stranger Things | Série, le Monde à l'envers
+La Casa de papel | Série, braqueurs en combinaison rouge
+Squid Game | Série coréenne, « Un, deux, trois, soleil »
+Friends | Série, six amis à New York
+Plus belle la vie | Feuilleton marseillais
+Joyeux anniversaire | Chanson des gâteaux et des bougies
+La Marseillaise | Hymne national français
+Frère Jacques | Comptine, « Dormez-vous ? »
+Au clair de la lune | Comptine, « Mon ami Pierrot »
+Libérée, délivrée | Chanson de « La Reine des neiges »
+La Danse des canards | Chanson pour secouer les ailes
+La Macarena | Danse avec les mains, une par une
+Gangnam Style | Tube coréen, danse du cheval
+Petit Papa Noël | Chanson de Noël de Tino Rossi
+Baby Shark | Chanson d'une famille de requins
+Miss France | Concours, une écharpe et une couronne
+Mask Singer | Émission, des célébrités costumées
+One Piece | Manga de pirates
+Fast and Furious | Films, voitures et cascades
+Harry Potter à l'école des sorciers | Premier film d'une saga magique
+Encanto | Dessin animé, une famille magique en Colombie
+Élémentaire | Dessin animé, le feu rencontre l'eau
+Super Mario Bros. | Film et jeu, un plombier moustachu
+Sonic, le film | Film, un hérisson très rapide
+Chicken Run | Film, l'évasion des poules
+Bob le bricoleur | Dessin animé, casque de chantier jaune
+Pat' Patrouille | Dessin animé, des chiots secouristes
+Pirouette, cacahuète | Comptine, une maison en carton
+Une souris verte | Comptine, qui courait dans l'herbe
+Alouette, gentille alouette | Comptine, « je te plumerai »
+Il était un petit navire | Comptine de marin
+Vive le vent | Chanson de Noël
+# normal
+Autant en emporte le vent | Film, Scarlett O'Hara
+Casablanca | Film avec Humphrey Bogart
+Psychose | Film, une scène de douche
+Le Parrain | Film, une famille de la mafia
+Scarface | Film, Tony Montana
+Les Évadés | Film, une longue évasion
+Le Silence des agneaux | Film, Hannibal Lecter
+Pulp Fiction | Film de Quentin Tarantino
+Kill Bill | Film, une mariée au sabre
+Fight Club | Film, une règle à ne pas répéter
+Seven | Film, sept péchés capitaux
+Sixième Sens | Film, « Je vois des gens qui sont morts »
+Shining | Film, un hôtel isolé en hiver
+L'Exorciste | Film, une fillette possédée
+Alien | Film, un huitième passager
+Gladiator | Film, Maximus dans l'arène
+Braveheart | Film, la liberté pour l'Écosse
+Il faut sauver le soldat Ryan | Film sur le Débarquement
+La Liste de Schindler | Film en noir et blanc de Steven Spielberg
+La vie est belle | Film italien de Roberto Benigni
+Le Cercle des poètes disparus | Film, « Ô capitaine ! Mon capitaine ! »
+Dirty Dancing | Film, un porté devenu célèbre
+Grease | Film, Danny et Sandy
+Pretty Woman | Film avec Julia Roberts et Richard Gere
+Coup de foudre à Notting Hill | Film, une star chez un libraire
+Le Journal de Bridget Jones | Film, une célibataire londonienne
+Quatre mariages et un enterrement | Film avec Hugh Grant
+La La Land | Film, une comédie musicale à Los Angeles
+Le Diable s'habille en Prada | Film, une assistante de mode
+Very Bad Trip | Film, un enterrement de vie de garçon
+Inception | Film, un rêve dans un rêve
+Interstellar | Film, un voyage à travers un trou noir
+Gravity | Film, seule dans l'espace
+Apollo 13 | Film, « Houston, on a un problème »
+Armageddon | Film, un astéroïde à détruire
+Top Gun | Film, des pilotes de chasse
+Le Cinquième Élément | Film, Leeloo et son multipass
+Le Grand Bleu | Film, des apnéistes
+Léon | Film, un tueur et sa plante verte
+La Haine | Film, « Jusqu'ici tout va bien »
+Le Fabuleux Destin d'Amélie Poulain | Film à Montmartre
+La Cité de la peur | Film, « Prenez un chewing-gum, Émile »
+Astérix et Obélix : Mission Cléopâtre | Film avec Numérobis
+Les Tontons flingueurs | Film, une cuisine et un alcool fort
+Le Corniaud | Film avec Bourvil et une Cadillac
+Les Aventures de Rabbi Jacob | Film avec Louis de Funès
+La Soupe aux choux | Film, un extraterrestre à la campagne
+L'Aile ou la Cuisse | Film, un guide gastronomique
+La Boum | Film, Vic et son slow
+Trois hommes et un couffin | Film, des colocataires et un bébé
+Les Trois Frères | Film, « Cent patates »
+Le Prénom | Film, un dîner qui tourne mal
+Qu'est-ce qu'on a fait au Bon Dieu ? | Film, quatre gendres
+Le Petit Baigneur | Film, un bateau et Louis de Funès
+Les Parapluies de Cherbourg | Film entièrement chanté
+Jeux interdits | Film et air de guitare
+À bout de souffle | Film de Jean-Luc Godard
+Le Comte de Monte-Cristo | Roman et film, une longue vengeance
+Un p'tit truc en plus | Film d'Artus, une colonie de vacances
+Bref. | Série courte, tout va très vite
+Kaamelott | Série d'Alexandre Astier
+Un gars, une fille | Série, Chouchou et Loulou
+Caméra Café | Série devant une machine
+Scènes de ménages | Série, des couples au quotidien
+Nos chers voisins | Série, un immeuble animé
+H | Série à l'hôpital avec Jamel Debbouze
+Hélène et les Garçons | Série, une cafétéria et un garage
+Le Bureau des légendes | Série d'espionnage
+Dix pour cent | Série, des agents d'acteurs
+Peaky Blinders | Série, des gangsters de Birmingham
+Game of Thrones | Série, « Winter is coming »
+Breaking Bad | Série, un prof de chimie fabrique de la drogue
+Prison Break | Série, un plan tatoué
+Lost | Série, des naufragés sur une île
+Desperate Housewives | Série, les voisines de Wisteria Lane
+Grey's Anatomy | Série, des chirurgiens de Seattle
+Urgences | Série avec le docteur Ross
+X-Files | Série, Mulder et Scully
+Le Prince de Bel-Air | Série avec Will Smith
+Alerte à Malibu | Série, des sauveteurs en rouge
+La Petite Maison dans la prairie | Série, la famille Ingalls
+L'Agence tous risques | Série, une camionnette noire
+Starsky et Hutch | Série, une voiture rouge à bande blanche
+How I Met Your Mother | Série, un très long récit de père
+The Crown | Série sur la famille royale anglaise
+Bridgerton | Série, des bals et une chronique mondaine
+Les Experts | Série, la police scientifique
+Intervilles | Émission, des jeux avec des vachettes
+La Roue de la fortune | Émission, « J'achète un A »
+Le Juste Prix | Émission, trouver combien ça coûte
+Motus | Émission de lettres et une boule noire
+Les Guignols de l'info | Marionnettes satiriques
+Loft Story | Émission, une piscine et des caméras
+Pékin Express | Émission, un euro par jour
+Le Bigdil | Émission avec un extraterrestre
+Thalassa | Émission sur la mer
+Ushuaïa | Émission nature et gel douche
+L'Eurovision | Concours européen de la chanson
+Le Festival de Cannes | Tapis rouge et Palme d'or
+Les Lacs du Connemara | Chanson de fin de mariage
+La Bamba | Chanson, « Para bailar… »
+YMCA | Chanson des Village People, avec les bras
+I Will Survive | Chanson reprise par les Bleus en 1998
+Bohemian Rhapsody | Chanson de Queen, « Mamma mia ! »
+Billie Jean | Chanson de Michael Jackson
+La Lambada | Danse brésilienne de l'été 1989
+La Chenille | Danse en file indienne des mariages
+Le Petit Bonhomme en mousse | Chanson de Patrick Sébastien
+Tourner les serviettes | Chanson de fête, un linge en l'air
+Alexandrie Alexandra | Chanson de Claude François
+Les Démons de minuit | Chanson du groupe Images
+Femme libérée | Chanson de Cookie Dingler
+Partenaire particulier | Chanson des années 80
+Nuit de folie | Chanson, « Et tu chantes, chantes, chantes »
+Voyage, voyage | Chanson de Desireless
+La Tribu de Dana | Chanson de Manau
+Papaoutai | Chanson de Stromae
+Non, je ne regrette rien | Chanson d'Édith Piaf
+Le Temps des cerises | Chanson de la Commune
+Le Lac des cygnes | Ballet de Tchaïkovski
+Carmen | Opéra de Bizet
+La Flûte enchantée | Opéra de Mozart
+Le Boléro | Musique de Ravel qui se répète
+Les Dix Commandements | Comédie musicale, « L'envie d'aimer »
+Starmania | Opéra rock, « Le Blues du businessman »
+Mamma Mia ! | Comédie musicale sur les tubes d'ABBA
+Les Misérables | Roman de Victor Hugo
+Germinal | Roman de Zola chez les mineurs
+Le Malade imaginaire | Pièce de Molière
+La Joconde | Tableau de Léonard de Vinci
+Le Cri | Tableau d'Edvard Munch
+Le Penseur | Statue de Rodin
+Candy Crush | Jeu mobile de bonbons
+Tetris | Jeu vidéo de blocs qui tombent
+Minecraft | Jeu vidéo de cubes
+Fortnite | Jeu vidéo, le dernier survivant gagne
+Les Sims | Jeu vidéo de vie quotidienne
+Mario Kart | Jeu vidéo, course et peaux de banane
+Camping Paradis | Série, les vacances avec Tom Delormeau
+HPI | Série, une femme de ménage surdouée
+Capitaine Marleau | Série, une gendarme en chapka
+Demain nous appartient | Feuilleton tourné à Sète
+Les Feux de l'amour | Feuilleton américain interminable
+The Walking Dead | Série, des zombies partout
+Vikings | Série, Ragnar et ses drakkars
+The Last of Us | Série et jeu vidéo, un champignon contamine le monde
+Black Mirror | Série, une technologie inquiétante
+Malcolm | Série, un petit génie et ses frères
+Doctor Who | Série, une cabine bleue voyage dans le temps
+Le Jeu de la dame | Série, une prodige des échecs
+L'Attaque des Titans | Manga, des géants derrière un mur
+Les Enfoirés | Concert annuel des Restos du cœur
+Tout le monde veut prendre sa place | Jeu télévisé
+Hunger Games | Film, un arc et un combat télévisé
+X-Men | Film, une école pour mutants
+Twilight | Film, une histoire d'amour entre vampires
+Bella ciao | Chanson des partisans italiens
+Mission impossible | Film, un message qui s'autodétruit
+Les Goonies | Film, des enfants et un trésor de pirates
+Gremlins | Film, ne pas les nourrir après minuit
+La Mort aux trousses | Film, un avion poursuit un homme
+Le Bon, la Brute et le Truand | Western et sa musique célèbre
+Il était une fois dans l'Ouest | Western et son harmonica
+Orange mécanique | Film de Stanley Kubrick
+2001, l'Odyssée de l'espace | Film de Stanley Kubrick
+Un jour sans fin | Film, la même journée en boucle
+The Truman Show | Film, une vie filmée à son insu
+Slumdog Millionaire | Film, un jeu télévisé en Inde
+Billy Elliot | Film, un garçon qui danse
+Sister Act | Film, une chanteuse chez les bonnes sœurs
+Blade Runner | Film, la chasse aux androïdes
+Joker | Film avec Joaquin Phoenix
+Parasite | Film coréen, une famille s'incruste
+La Môme | Film sur Édith Piaf
+Le Pianiste | Film sur le ghetto de Varsovie
+Fantasia | Dessin animé, Mickey apprenti sorcier

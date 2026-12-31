@@ -1,0 +1,193 @@
+# facile
+Boulanger
+Boucher
+Pâtissier
+Cuisinier
+Serveur
+Coiffeur
+Pompier
+Policier
+Médecin
+Infirmière
+Dentiste
+Vétérinaire
+Professeur
+Maîtresse d'école
+Facteur
+Éboueur
+Jardinier
+Agriculteur
+Berger
+Pêcheur
+Peintre
+Musicien
+Chef d'orchestre
+Chanteur d'opéra
+Danseuse étoile
+Clown
+Magicien
+Jongleur
+Dompteur
+Acrobate
+Pilote d'avion
+Hôtesse de l'air
+Conducteur de train
+Chauffeur de taxi
+Astronaute
+Footballeur
+Arbitre
+Maître-nageur
+Mécanicien
+Plombier
+Électricien
+Maçon
+Menuisier
+Photographe
+Journaliste
+Acteur
+Mannequin
+Roi
+Reine
+Princesse
+Chevalier
+Pirate
+Cow-boy
+Ninja
+Sorcière
+Fantôme
+Vampire
+Bébé
+Voleur
+Détective
+Espion
+Youtubeur
+Dresseur de chiens
+# normal
+Fromager
+Poissonnier
+Primeur
+Fleuriste
+Caissière
+Barman
+Sommelier
+Pizzaïolo
+Traiteur
+Bijoutier
+Couturière
+Cordonnier
+Esthéticienne
+Tatoueur
+Masseur
+Opticien
+Pharmacien
+Chirurgien
+Sage-femme
+Kinésithérapeute
+Psychologue
+Ophtalmologue
+Ostéopathe
+Ambulancier
+Croque-mort
+Juge
+Notaire
+Huissier
+Banquier
+Comptable
+Secrétaire
+Agent immobilier
+Informaticien
+Architecte
+Ingénieur
+Grutier
+Couvreur
+Charpentier
+Forgeron
+Ébéniste
+Ramoneur
+Bûcheron
+Apiculteur
+Vigneron
+Garde forestier
+Garde du corps
+Vigile
+Gendarme
+Douanier
+Militaire
+Démineur
+Agent secret
+Gardien de prison
+Gardien de but
+Concierge
+Femme de ménage
+Majordome
+Baby-sitter
+Nourrice
+Animateur de colonie
+Directeur d'école
+Surveillant
+Bibliothécaire
+Écrivain
+Poète
+Sculpteur
+Dessinateur
+Réalisateur
+Cascadeur
+Doubleur
+Ventriloque
+Imitateur
+Humoriste
+Présentateur météo
+Présentateur du journal
+Critique gastronomique
+Commissaire-priseur
+Archéologue
+Paléontologue
+Chercheur
+Météorologue
+Astronome
+Spéléologue
+Alpiniste
+Moniteur de ski
+Jockey
+Torero
+Sumo
+Boxeur
+Majorette
+Pom-pom girl
+DJ
+Voyante
+Hypnotiseur
+Guide touristique
+Contrôleur de train
+Chauffeur routier
+Moniteur d'auto-école
+Livreur de pizzas
+Déménageur
+Laveur de vitres
+Trapéziste
+Fakir
+Gladiateur
+Pharaon
+Samouraï
+Viking
+Mousquetaire
+Troubadour
+Bouffon du roi
+Bourreau
+Druide
+Moine
+Pape
+Curé
+Bonne sœur
+Rabbin
+Maire
+Député
+Ministre
+Président de la République
+Ambassadeur
+Syndicaliste
+Influenceuse
+Paparazzi
+Mime
+Stagiaire
+Retraité

@@ -1,0 +1,217 @@
+# facile
+La tour Eiffel | La grande dame de fer
+L'Arc de Triomphe | Au bout des Champs-Élysées
+Le Louvre | Musée à la pyramide de verre
+Le château de Versailles | Palais de Louis XIV
+Notre-Dame de Paris | Monument de l'île de la Cité
+Disneyland Paris | Parc à Marne-la-Vallée
+Le parc Astérix | Parc gaulois au nord de Paris
+Le Mont-Saint-Michel | Abbaye entourée par la marée
+Le mont Blanc | Plus haut sommet des Alpes
+La statue de la Liberté | Cadeau de la France à New York
+Les pyramides d'Égypte | Tombeaux de pharaons
+La Grande Muraille de Chine | Très long rempart
+Le Colisée | Arène de Rome
+La tour de Pise | Elle penche
+Big Ben | Horloge de Londres
+Le pôle Nord | Tout en haut du globe
+Le désert du Sahara | Plus grand désert chaud
+La jungle amazonienne | Immense forêt d'Amérique du Sud
+La Lune | Satellite de la Terre
+Mars | Planète rouge
+Saturne | Planète aux anneaux
+Le Soleil | Notre étoile
+Volcan
+Île déserte
+Plage
+Piscine
+Zoo
+Cirque
+Cinéma
+Supermarché
+Boulangerie
+Cantine
+Cour de récréation
+Hôpital
+Pharmacie
+Gare
+Aéroport
+Métro
+Caserne de pompiers
+Ferme
+Montagne
+Forêt
+Désert
+Manège
+Fête foraine
+Musée
+Stade de foot
+Patinoire
+Cimetière
+Château fort
+Maison hantée
+Igloo
+Cabane dans les arbres
+Grotte
+Grenier
+Cave
+Jardin
+Salle de bains
+Toilettes
+Ascenseur
+Parking
+Salle de classe
+Paris | Capitale de la France
+Marseille | La cité phocéenne
+La France | L'Hexagone
+L'Espagne | Pays de la paella
+L'Italie | Pays en forme de botte
+Le Japon | Pays du Soleil-Levant
+La Chine | Pays des baguettes et de la Grande Muraille
+Le Brésil | Pays du football et de la samba
+L'Australie | Pays des kangourous
+Rome | La ville éternelle
+Le Maroc | Pays du couscous et de l'Atlas
+Parc d'attractions
+Aire de jeux
+Magasin de jouets
+# normal
+Le Sacré-Cœur | Basilique de Montmartre
+Le Moulin-Rouge | Cabaret parisien
+Le Centre Pompidou | Musée aux tuyaux colorés
+Le Panthéon | Ici reposent de grands personnages
+Le Stade de France | Enceinte de Saint-Denis
+Le Père-Lachaise | Cimetière parisien
+Les catacombes de Paris | Ossuaire souterrain
+Les Champs-Élysées | La plus belle avenue du monde
+Le pont d'Avignon | On y danse tous en rond
+Le pont du Gard | Aqueduc romain
+Le viaduc de Millau | Pont géant dans l'Aveyron
+Le Futuroscope | Parc près de Poitiers
+Le Puy du Fou | Spectacles historiques en Vendée
+Le château de Chambord | Château de la Loire
+Carcassonne | Cité fortifiée
+Lourdes | Ville de pèlerinage
+Saint-Tropez | Port de la jet-set
+La dune du Pilat | Montagne de sable
+Les falaises d'Étretat | Aiguille creuse
+Les plages du Débarquement | Normandie, 6 juin 1944
+Les calanques de Marseille | Criques méditerranéennes
+Le Vieux-Port | Cœur de Marseille
+La grotte de Lascaux | Peintures préhistoriques
+Le Périphérique | Boulevard autour de Paris
+La promenade des Anglais | Bord de mer de Nice
+La place Bellecour | Grande place de Lyon
+Le tunnel sous la Manche | Entre Calais et l'Angleterre
+La Bretagne | Région des crêpes
+La Corse | Île de beauté
+La Réunion | Île du piton de la Fournaise
+Tahiti | Île de Polynésie
+Monaco | Principauté du Rocher
+Venise | Ville des gondoles
+Pompéi | Ville ensevelie par le Vésuve
+Le Vatican | Le plus petit État du monde
+La Sagrada Família | Basilique de Barcelone
+Ibiza | Île des boîtes de nuit
+Londres | Capitale des bus rouges
+Buckingham Palace | Résidence de la famille royale
+Stonehenge | Cercle de pierres anglais
+L'Écosse | Pays des kilts
+Amsterdam | Ville des canaux et des vélos
+Bruxelles | Capitale au petit garçon qui fait pipi
+L'Atomium | Neuf boules géantes en Belgique
+La Suisse | Pays du chocolat et des coucous
+Berlin | Ville autrefois coupée par un mur
+La porte de Brandebourg | Monument de Berlin
+Le mur de Berlin | Tombé en 1989
+La place Rouge | Moscou
+La Laponie | Pays des rennes
+L'Islande | Île de geysers et de volcans
+L'Acropole | Colline d'Athènes
+Istanbul | Ville entre l'Europe et l'Asie
+Jérusalem | Ville du mur des Lamentations
+Dubaï | Ville de la plus haute tour du monde
+Marrakech | Place Jemaa el-Fna
+Le Sphinx de Gizeh | Il a perdu son nez
+Le Kilimandjaro | Sommet africain
+Le Taj Mahal | Mausolée blanc en Inde
+Bali | Île d'Indonésie
+Tokyo | Capitale du Japon
+Le mont Fuji | Volcan japonais
+L'Everest | Toit du monde
+La Cité interdite | Palais de Pékin
+L'opéra de Sydney | Toits en forme de voiles
+La Grande Barrière de corail | Récifs d'Australie
+New York | La ville qui ne dort jamais
+Times Square | Place aux écrans géants
+Central Park | Poumon vert de Manhattan
+L'Empire State Building | Gratte-ciel de King Kong
+La Maison-Blanche | Résidence du président américain
+Hollywood | Neuf lettres sur une colline
+Las Vegas | Ville des casinos
+Le Golden Gate Bridge | Pont rouge de San Francisco
+Alcatraz | Prison sur une île
+Le Grand Canyon | Gorge géante en Arizona
+Le mont Rushmore | Quatre présidents sculptés
+Les chutes du Niagara | Entre le Canada et les États-Unis
+Le Québec | Province à l'accent chantant
+Le Machu Picchu | Cité inca
+L'île de Pâques | Statues géantes
+Rio de Janeiro | Ville du carnaval et du Pain de Sucre
+Le Christ rédempteur | Il ouvre les bras au-dessus de Rio
+Le triangle des Bermudes | Avions et bateaux y disparaissent
+L'Antarctique | Continent des manchots
+L'Atlantide | Cité engloutie de la légende
+Poudlard | École de sorciers
+Tchernobyl | Centrale accidentée en 1986
+Phare
+Gratte-ciel
+Labyrinthe
+Casino
+Sauna
+Commissariat
+Tribunal
+Bureau de vote
+Station-service
+Aire d'autoroute
+Rond-point
+Péage
+Salle d'attente
+Salon de coiffure
+Salon de tatouage
+Boîte de nuit
+Brocante
+Maison de retraite
+Déchetterie
+Cabine d'essayage
+Église
+Monastère
+Station spatiale
+Le Canada | Pays de la feuille d'érable
+L'Inde | Pays des vaches sacrées
+L'Allemagne | Pays de la fête de la bière
+La Belgique | Le plat pays
+Le Portugal | Pays de la morue et du fado
+La Grèce | Pays des dieux de l'Olympe
+L'Irlande | Pays du trèfle
+La Russie | Pays des matriochkas
+Le Mexique | Pays des sombreros
+L'Argentine | Pays du tango
+Cuba | Île des cigares
+La Norvège | Pays des fjords
+Le Groenland | Immense île glacée
+La Martinique | Île des Antilles, montagne Pelée
+Lyon | Ville des bouchons et des lumières
+Bordeaux | Ville du vin
+Strasbourg | Ville du marché de Noël
+Lille | Ville de la grande braderie
+Barcelone | Ville de Gaudí
+Los Angeles | La cité des anges
+Zone 51 | Base américaine et petits hommes verts
+Roland-Garros | Terre battue parisienne
+La Sorbonne | Université parisienne
+L'Élysée | Palais du président
+Les Galeries Lafayette | Grand magasin parisien
+Le lac Léman | Entre la France et la Suisse
+Le Vésuve | Volcan de Naples
+Hiroshima | Ville frappée par la bombe atomique

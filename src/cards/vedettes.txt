@@ -1,0 +1,426 @@
+# facile
+Johnny Hallyday | Chanteur, « Allumer le feu »
+Céline Dion | Chanteuse québécoise
+Michael Jackson | Roi de la pop, « Thriller »
+Madonna | Chanteuse américaine, « Like a Virgin »
+Beyoncé | Chanteuse américaine, « Single Ladies »
+Rihanna | Chanteuse née à la Barbade, « Umbrella »
+Lady Gaga | Chanteuse américaine, « Poker Face »
+Taylor Swift | Chanteuse américaine, « Shake It Off »
+Shakira | Chanteuse colombienne, « Waka Waka »
+Elvis Presley | Le roi du rock 'n' roll
+Stromae | Chanteur belge, « Papaoutai »
+Angèle | Chanteuse belge, « Balance ton quoi »
+Aya Nakamura | Chanteuse, « Djadja »
+Soprano | Rappeur et chanteur marseillais
+Gims | Chanteur, « Sapés comme jamais »
+Jul | Rappeur marseillais, signe avec les mains
+Orelsan | Rappeur de Caen, « Basique »
+Bigflo et Oli | Duo de frères rappeurs toulousains
+Vianney | Chanteur, « Pas là »
+Louane | Chanteuse et actrice, « La Famille Bélier »
+Kendji Girac | Chanteur, « Color Gitano »
+Clara Luciani | Chanteuse, « La Grenade »
+Zaho de Sagazan | Chanteuse, « La Symphonie des éclairs »
+Mylène Farmer | Chanteuse, « Désenchantée »
+Jean-Jacques Goldman | Chanteur, « Je marche seul »
+Omar Sy | Acteur, « Intouchables », « Lupin »
+Jean Dujardin | Acteur, « The Artist », « OSS 117 »
+Louis de Funès | Acteur, « Le Gendarme de Saint-Tropez »
+Gad Elmaleh | Humoriste, « L'autre, c'est moi »
+Jamel Debbouze | Humoriste, « Mission Cléopâtre »
+Florence Foresti | Humoriste, « Mother Fucker »
+Kev Adams | Humoriste, série « Soda »
+Dany Boon | Acteur, « Bienvenue chez les Ch'tis »
+Leonardo DiCaprio | Acteur américain, « Titanic »
+Brad Pitt | Acteur américain, « Fight Club »
+Will Smith | Acteur américain, « Le Prince de Bel-Air »
+Tom Cruise | Acteur américain, « Mission impossible »
+Marilyn Monroe | Actrice américaine à la robe blanche
+Charlie Chaplin | Cinéaste et acteur du cinéma muet
+Jackie Chan | Acteur et cascadeur, kung-fu
+Arnold Schwarzenegger | Acteur, « Terminator »
+Sylvester Stallone | Acteur, « Rocky », « Rambo »
+Emma Watson | Actrice, Hermione au cinéma
+Zendaya | Actrice américaine, « Dune », « Euphoria »
+Kylian Mbappé | Footballeur français
+Zinédine Zidane | Footballeur, champion du monde 1998
+Lionel Messi | Footballeur argentin
+Cristiano Ronaldo | Footballeur portugais
+Neymar | Footballeur brésilien
+Antoine Griezmann | Footballeur français
+Antoine Dupont | Rugbyman français, demi de mêlée
+Rafael Nadal | Tennisman espagnol, roi de Roland-Garros
+Roger Federer | Tennisman suisse
+Novak Djokovic | Tennisman serbe
+Usain Bolt | Sprinteur jamaïcain
+Teddy Riner | Judoka français
+Tony Parker | Basketteur français
+Michael Jordan | Basketteur américain des Chicago Bulls
+LeBron James | Basketteur américain
+Victor Wembanyama | Très grand basketteur français
+Léon Marchand | Nageur français, champion olympique
+Tiger Woods | Golfeur américain
+Squeezie | Youtubeur français
+Cyprien | Youtubeur français
+Barack Obama | Ancien président des États-Unis
+Donald Trump | Président américain à la mèche blonde
+Emmanuel Macron | Président français élu en 2017
+Thomas Pesquet | Astronaute français
+Philippe Etchebest | Chef cuisinier, « Cauchemar en cuisine »
+Cyril Lignac | Chef cuisinier à l'accent aveyronnais
+Nikos Aliagas | Animateur, « Star Academy »
+Denis Brogniart | Animateur de « Koh-Lanta »
+Harry Styles | Chanteur anglais, ex-One Direction
+Justin Bieber | Chanteur canadien, « Baby »
+Ed Sheeran | Chanteur anglais, « Shape of You »
+Billie Eilish | Chanteuse américaine, « Bad Guy »
+Ariana Grande | Chanteuse américaine à la queue de cheval
+Bruno Mars | Chanteur américain, « Uptown Funk »
+Eminem | Rappeur américain, « Lose Yourself »
+Daft Punk | Duo électro casqué
+Les Beatles | Groupe anglais de Liverpool
+ABBA | Groupe suédois, « Mamma Mia »
+Dwayne Johnson | Acteur et ancien catcheur, « The Rock »
+Daniel Radcliffe | Acteur, Harry Potter au cinéma
+Selena Gomez | Chanteuse et actrice américaine
+Jennifer Lopez | Chanteuse et actrice, « On the Floor »
+Mika | Chanteur, « Relax, Take It Easy »
+DJ Snake | DJ français, « Taki Taki »
+BTS | Groupe de K-pop, « Dynamite »
+Kids United | Groupe d'enfants chanteurs
+Lamine Yamal | Footballeur espagnol du Barça
+Stephen Curry | Basketteur américain, roi du tir à trois points
+N'Golo Kanté | Footballeur, « il est petit, il est gentil »
+Paul Pogba | Footballeur, champion du monde 2018
+# normal
+Édith Piaf | Chanteuse, « La Vie en rose »
+Charles Aznavour | Chanteur, « La Bohème »
+Jacques Brel | Chanteur belge, « Ne me quitte pas »
+Georges Brassens | Chanteur, « Les Copains d'abord »
+Serge Gainsbourg | Chanteur, « La Javanaise »
+Jane Birkin | Chanteuse et actrice, « Ex-fan des sixties »
+Claude François | Chanteur, « Alexandrie Alexandra »
+Dalida | Chanteuse, « Gigi l'Amoroso »
+Joe Dassin | Chanteur, « Les Champs-Élysées »
+Michel Sardou | Chanteur, « Les Lacs du Connemara »
+Michel Polnareff | Chanteur aux lunettes blanches
+Jacques Dutronc | Chanteur, « Et moi, et moi, et moi »
+Françoise Hardy | Chanteuse, « Tous les garçons et les filles »
+Sylvie Vartan | Chanteuse yéyé, « La plus belle pour aller danser »
+Sheila | Chanteuse yéyé, « L'école est finie »
+France Gall | Chanteuse, « Ella, elle l'a »
+Michel Berger | Compositeur de « Starmania »
+Daniel Balavoine | Chanteur, « L'Aziza »
+Francis Cabrel | Chanteur, « Je l'aime à mourir »
+Alain Souchon | Chanteur, « Foule sentimentale »
+Laurent Voulzy | Chanteur, « Rockcollection »
+Renaud | Chanteur, « Mistral gagnant »
+Téléphone | Groupe de rock, « Un autre monde »
+Indochine | Groupe de rock, « L'Aventurier »
+Patricia Kaas | Chanteuse, « Mon mec à moi »
+Véronique Sanson | Chanteuse, « Amoureuse »
+Eddy Mitchell | Chanteur, « Pas de boogie woogie »
+Florent Pagny | Chanteur, « Savoir aimer »
+Pascal Obispo | Chanteur, « Lucie »
+Zazie | Chanteuse, « Je suis un homme »
+Vanessa Paradis | Chanteuse, « Joe le taxi »
+Lara Fabian | Chanteuse, « Je t'aime »
+Garou | Chanteur québécois, Quasimodo sur scène
+Hélène Ségara | Chanteuse, « Il y a trop de gens qui t'aiment »
+Christophe Maé | Chanteur, « On s'attache »
+M. Pokora | Chanteur et danseur
+Jenifer | Première gagnante de la « Star Academy »
+Amel Bent | Chanteuse, « Ma philosophie »
+Zaz | Chanteuse, « Je veux »
+Bénabar | Chanteur, « Le Dîner »
+Grand Corps Malade | Slameur
+IAM | Groupe de rap marseillais, « Je danse le Mia »
+MC Solaar | Rappeur, « Bouge de là »
+PNL | Duo de frères rappeurs, « Au DD »
+Julien Doré | Chanteur, « Le Lac »
+Juliette Armanet | Chanteuse, « Le Dernier Jour du disco »
+Pierre Garnier | Gagnant de la « Star Academy »
+Carla Bruni | Chanteuse et ancienne mannequin
+Philippe Katerine | Chanteur, « Louxor j'adore »
+David Guetta | DJ français
+Jean-Michel Jarre | Pionnier de la musique électronique
+Freddie Mercury | Chanteur de Queen
+David Bowie | Chanteur anglais, « Space Oddity »
+Elton John | Pianiste et chanteur aux lunettes extravagantes
+Mick Jagger | Chanteur des Rolling Stones
+John Lennon | Beatle, « Imagine »
+Paul McCartney | Beatle, « Yesterday »
+Bob Marley | Roi du reggae
+Bob Dylan | Chanteur américain, prix Nobel de littérature
+Jimi Hendrix | Guitariste américain de légende
+Amy Winehouse | Chanteuse anglaise, « Back to Black »
+Adele | Chanteuse anglaise, « Someone Like You »
+Whitney Houston | Chanteuse, « I Will Always Love You »
+Mariah Carey | Chanteuse, « All I Want for Christmas Is You »
+Tina Turner | Chanteuse, « The Best »
+Britney Spears | Chanteuse, « ...Baby One More Time »
+Katy Perry | Chanteuse, « Roar »
+Miley Cyrus | Chanteuse, « Wrecking Ball »
+Dua Lipa | Chanteuse, « Levitating »
+Stevie Wonder | Chanteur américain, « Superstition »
+Ray Charles | Chanteur et pianiste, « Hit the Road Jack »
+Louis Armstrong | Trompettiste de jazz
+Frank Sinatra | Chanteur, « My Way »
+George Michael | Chanteur, « Careless Whisper »
+Kurt Cobain | Chanteur de Nirvana
+Snoop Dogg | Rappeur américain
+Jay-Z | Rappeur américain, mari de Beyoncé
+Les Rolling Stones | Groupe de rock à la langue rouge
+Queen | Groupe anglais, « We Will Rock You »
+AC/DC | Groupe de rock, « Highway to Hell »
+Coldplay | Groupe anglais, « Viva la Vida »
+Les Spice Girls | Groupe féminin anglais, « Wannabe »
+Boney M. | Groupe disco, « Rasputin »
+Luciano Pavarotti | Ténor italien
+Maria Callas | Cantatrice grecque
+André Rieu | Violoniste et chef d'orchestre néerlandais
+Jean-Paul Belmondo | Acteur, « Le Magnifique »
+Alain Delon | Acteur, « Le Samouraï »
+Bourvil | Acteur, « La Grande Vadrouille »
+Fernandel | Acteur, « Don Camillo »
+Jean Gabin | Acteur, « Le Quai des brumes »
+Lino Ventura | Acteur, « Les Tontons flingueurs »
+Coluche | Humoriste, fondateur des Restos du cœur
+Brigitte Bardot | Actrice, « Et Dieu… créa la femme »
+Catherine Deneuve | Actrice, « Les Parapluies de Cherbourg »
+Romy Schneider | Actrice, « Sissi »
+Simone Signoret | Actrice, « Casque d'or »
+Yves Montand | Chanteur et acteur, « Les Feuilles mortes »
+Jean Reno | Acteur, « Léon », « Les Visiteurs »
+Christian Clavier | Acteur, « Les Visiteurs »
+Gérard Jugnot | Acteur, « Les Choristes »
+Michel Blanc | Acteur, « Les Bronzés »
+Thierry Lhermitte | Acteur, « Le Dîner de cons »
+Josiane Balasko | Actrice, « Gazon maudit »
+Valérie Lemercier | Actrice, « Les Visiteurs »
+Daniel Auteuil | Acteur, « Jean de Florette »
+Fabrice Luchini | Acteur qui déclame les grands textes
+Vincent Cassel | Acteur, « La Haine »
+Marion Cotillard | Actrice, « La Môme »
+Audrey Tautou | Actrice, « Le Fabuleux Destin d'Amélie Poulain »
+Sophie Marceau | Actrice, « La Boum »
+Isabelle Adjani | Actrice, « La Reine Margot »
+Juliette Binoche | Actrice, « Le Patient anglais »
+Isabelle Huppert | Actrice, « La Pianiste »
+Charlotte Gainsbourg | Actrice et chanteuse, fille de Jane Birkin
+Romain Duris | Acteur, « L'Auberge espagnole »
+Guillaume Canet | Acteur et réalisateur, « Les Petits Mouchoirs »
+François Cluzet | Acteur, « Intouchables »
+Gilles Lellouche | Acteur et réalisateur, « Le Grand Bain »
+Pierre Niney | Acteur, « Le Comte de Monte-Cristo »
+François Civil | Acteur, D'Artagnan au cinéma
+Adèle Exarchopoulos | Actrice, « La Vie d'Adèle »
+Virginie Efira | Actrice belge, ancienne animatrice
+Camille Cottin | Actrice, « Connasse », « Dix pour cent »
+Franck Dubosc | Acteur, « Camping »
+Alexandra Lamy | Actrice, Chouchou dans « Un gars, une fille »
+Léa Seydoux | Actrice, James Bond girl
+Alain Chabat | Réalisateur de « Mission Cléopâtre »
+Benoît Poelvoorde | Acteur belge, « Podium »
+Jean-Claude Van Damme | Acteur belge, roi du grand écart
+Luc Besson | Réalisateur, « Le Grand Bleu »
+Steven Spielberg | Réalisateur, « E.T. »
+Alfred Hitchcock | Réalisateur, « Psychose »
+Quentin Tarantino | Réalisateur, « Pulp Fiction »
+Tim Burton | Réalisateur, « Edward aux mains d'argent »
+James Cameron | Réalisateur, « Titanic », « Avatar »
+Hayao Miyazaki | Cinéaste japonais, « Mon voisin Totoro »
+Walt Disney | Créateur de Mickey
+Johnny Depp | Acteur, « Pirates des Caraïbes »
+George Clooney | Acteur, « Urgences »
+Robert De Niro | Acteur, « Taxi Driver »
+Al Pacino | Acteur, « Scarface »
+Clint Eastwood | Acteur et réalisateur de westerns
+Harrison Ford | Acteur, « Indiana Jones »
+Tom Hanks | Acteur, « Forrest Gump »
+Bruce Willis | Acteur, « Piège de cristal »
+Keanu Reeves | Acteur, « Matrix »
+Morgan Freeman | Acteur, « Les Évadés »
+Jim Carrey | Acteur, « The Mask »
+Robin Williams | Acteur, « Madame Doubtfire »
+Hugh Grant | Acteur anglais, « Coup de foudre à Notting Hill »
+Daniel Craig | Acteur anglais, James Bond
+Sean Connery | Acteur écossais, premier James Bond au cinéma
+Bruce Lee | Maître des arts martiaux
+Audrey Hepburn | Actrice, « Diamants sur canapé »
+Grace Kelly | Actrice devenue princesse de Monaco
+Julia Roberts | Actrice, « Pretty Woman »
+Angelina Jolie | Actrice, « Lara Croft »
+Meryl Streep | Actrice, « Le diable s'habille en Prada »
+Jennifer Aniston | Actrice, Rachel dans « Friends »
+Scarlett Johansson | Actrice, Black Widow
+Penélope Cruz | Actrice espagnole
+Natalie Portman | Actrice, « Black Swan »
+Margot Robbie | Actrice australienne, « Barbie »
+Timothée Chalamet | Acteur, « Dune », « Wonka »
+Laurel et Hardy | Duo comique du cinéma muet et parlant
+Les Marx Brothers | Frères comiques américains, dont Groucho
+Raymond Devos | Humoriste, roi des jeux de mots
+Pierre Desproges | Humoriste, « Chroniques de la haine ordinaire »
+Muriel Robin | Humoriste, sketch « L'Addition »
+Élie Semoun | Humoriste, « Les Petites Annonces »
+Franck Gastambide | Acteur et réalisateur, « Validé »
+Laurent Gerra | Imitateur
+Nicolas Canteloup | Imitateur
+Anne Roumanoff | Humoriste, « On ne nous dit pas tout »
+Mimie Mathy | Actrice, « Joséphine, ange gardien »
+Les Inconnus | Trio comique, « Les Trois Frères »
+Éric et Ramzy | Duo comique, « La Tour Montparnasse infernale »
+Paul Mirabel | Humoriste à la voix posée
+Inès Reg | Humoriste, « C'est quand qu'on va où ? »
+Blanche Gardin | Humoriste au ton grinçant
+Michel Drucker | Animateur, « Vivement dimanche »
+Jean-Pierre Foucault | Animateur, « Qui veut gagner des millions ? »
+Jean-Pierre Pernaut | Présentateur du 13 heures de TF1
+Jean-Luc Reichmann | Animateur, « Les 12 Coups de midi »
+Nagui | Animateur, « N'oubliez pas les paroles ! »
+Christophe Dechavanne | Animateur, « Coucou c'est nous ! »
+Laurent Ruquier | Animateur, « Les Grosses Têtes »
+Julien Lepers | Ancien animateur de « Questions pour un champion »
+Stéphane Bern | Animateur passionné de têtes couronnées
+Karine Le Marchand | Animatrice, « L'amour est dans le pré »
+Anne-Sophie Lapix | Journaliste, ancienne présentatrice du 20 heures
+Jacques-Yves Cousteau | Explorateur des mers au bonnet rouge
+Paul Bocuse | Grand chef cuisinier lyonnais
+Jamy Gourmaud | Animateur, « C'est pas sorcier »
+Michel Platini | Footballeur français des années 80
+Pelé | Footballeur brésilien, trois Coupes du monde
+Diego Maradona | Footballeur argentin, « la main de Dieu »
+Thierry Henry | Footballeur, buteur d'Arsenal
+Didier Deschamps | Capitaine puis sélectionneur des Bleus
+Olivier Giroud | Footballeur, buteur des Bleus
+Karim Benzema | Footballeur, Ballon d'or 2022
+Ousmane Dembélé | Footballeur, Ballon d'or 2025
+Didier Drogba | Footballeur ivoirien
+David Beckham | Footballeur anglais
+Zlatan Ibrahimović | Footballeur suédois
+Éric Cantona | Footballeur au col relevé
+Aimé Jacquet | Entraîneur des Bleus en 1998
+Yannick Noah | Tennisman et chanteur
+Serena Williams | Tenniswoman américaine
+Amélie Mauresmo | Tenniswoman, directrice de Roland-Garros
+Bernard Hinault | Cycliste, cinq Tours de France
+Raymond Poulidor | Cycliste surnommé « Poupou »
+Eddy Merckx | Cycliste belge surnommé « le Cannibale »
+Tadej Pogačar | Cycliste slovène
+Muhammad Ali | Boxeur américain
+Marie-José Pérec | Athlète, trois titres olympiques
+Carl Lewis | Sprinteur américain
+Renaud Lavillenie | Perchiste français
+Laure Manaudou | Nageuse française
+Florent Manaudou | Nageur français, champion olympique du 50 m
+Michael Phelps | Nageur américain aux 23 titres olympiques
+Martin Fourcade | Biathlète français
+Simone Biles | Gymnaste américaine
+Surya Bonaly | Patineuse artistique française
+Tony Estanguet | Céiste, patron des JO de Paris 2024
+Clarisse Agbégnénou | Judoka française
+David Douillet | Judoka français
+Nikola Karabatic | Handballeur français
+Sébastien Chabal | Rugbyman barbu surnommé « l'Homme des cavernes »
+Alain Prost | Pilote de F1 français
+Ayrton Senna | Pilote de F1 brésilien
+Michael Schumacher | Pilote de F1 allemand
+Lewis Hamilton | Pilote de F1 anglais
+Max Verstappen | Pilote de F1 néerlandais
+Sébastien Loeb | Pilote de rallye
+Florence Arthaud | Navigatrice, « la petite fiancée de l'Atlantique »
+Éric Tabarly | Navigateur du Pen Duick
+Elon Musk | Patron de Tesla et de SpaceX
+Bill Gates | Cofondateur de Microsoft
+Steve Jobs | Cofondateur d'Apple
+Mark Zuckerberg | Fondateur de Facebook
+Elizabeth II | Reine d'Angleterre pendant 70 ans
+Charles III | Roi d'Angleterre
+Lady Di | Princesse de Galles
+Kate Middleton | Princesse de Galles, épouse de William
+Meghan Markle | Épouse du prince Harry
+Le prince William | Fils aîné de Charles III
+Le prince Albert de Monaco | Souverain du Rocher
+Nicolas Sarkozy | Ancien président de la République
+François Hollande | Ancien président de la République
+Brigitte Macron | Épouse d'Emmanuel Macron
+Angela Merkel | Ancienne chancelière allemande
+Greta Thunberg | Militante suédoise pour le climat
+Oprah Winfrey | Animatrice de télévision américaine
+Kim Kardashian | Vedette américaine de télé-réalité
+Nabilla | « Allô, non mais allô, quoi »
+Loana | Gagnante de « Loft Story »
+Léna Situations | Youtubeuse et créatrice de contenu
+Mcfly et Carlito | Duo de youtubeurs
+Inoxtag | Youtubeur parti gravir l'Everest
+Michou | Youtubeur, « Danse avec les stars »
+Karl Lagerfeld | Couturier au catogan blanc et aux lunettes noires
+Jean-Paul Gaultier | Couturier à la marinière
+Claudia Schiffer | Mannequin allemand
+Naomi Campbell | Mannequin anglais
+Julien Clerc | Chanteur, « Ma préférence »
+Mireille Mathieu | Chanteuse à la coupe au bol
+Serge Lama | Chanteur, « Je suis malade »
+Enrico Macias | Chanteur, « Enfants de tous pays »
+Annie Cordy | Chanteuse belge, « Tata Yoyo »
+Line Renaud | Chanteuse et meneuse de revue
+Patrick Sébastien | Animateur, « Le Plus Grand Cabaret du monde »
+Nolwenn Leroy | Chanteuse bretonne, « Cassé »
+Grégory Lemarchal | Gagnant de la « Star Academy »
+Matthieu Chedid | Chanteur aux cheveux en M, « Machistador »
+Diam's | Rappeuse, « La Boulette »
+Damso | Rappeur belge
+Nekfeu | Rappeur, membre de 1995
+The Weeknd | Chanteur canadien, « Blinding Lights »
+Pierre Richard | Acteur, « La Chèvre »
+Jacques Villeret | Acteur, « Le Dîner de cons »
+Michel Galabru | Acteur, l'adjudant des « Gendarmes »
+Kad Merad | Acteur, « Bienvenue chez les Ch'tis »
+Michaël Youn | Humoriste, « Fatal Bazooka »
+Philippe Lacheau | Acteur et réalisateur, « Babysitting »
+Alexandre Astier | Créateur de « Kaamelott »
+Audrey Fleurot | Actrice, « HPI »
+Monica Bellucci | Actrice italienne, Cléopâtre au cinéma
+Eva Longoria | Actrice, « Desperate Housewives »
+John Travolta | Acteur, « La Fièvre du samedi soir »
+Patrick Swayze | Acteur, « Dirty Dancing »
+Matt Damon | Acteur, Jason Bourne au cinéma
+Ryan Gosling | Acteur, « La La Land »
+Denzel Washington | Acteur, « Training Day »
+Nicolas Cage | Acteur, « Volte-face »
+Jason Statham | Acteur, « Le Transporteur »
+Vin Diesel | Acteur, « Fast and Furious »
+Jason Momoa | Acteur, « Aquaman »
+Cillian Murphy | Acteur, « Oppenheimer »
+Robert Pattinson | Acteur, « Twilight »
+Kate Winslet | Actrice, Rose dans « Titanic »
+Nicole Kidman | Actrice, « Moulin Rouge »
+Jennifer Lawrence | Actrice, « Hunger Games »
+Emma Stone | Actrice, « La La Land »
+Jodie Foster | Actrice, « Le Silence des agneaux »
+Pamela Anderson | Actrice, « Alerte à Malibu »
+James Dean | Acteur, « La Fureur de vivre »
+Michael J. Fox | Acteur, « Retour vers le futur »
+Terence Hill | Acteur, « Mon nom est Personne »
+Mike Horn | Explorateur de l'extrême
+Hugo Lloris | Gardien de but, champion du monde 2018
+Franck Ribéry | Footballeur, ancien du Bayern Munich
+Ronaldinho | Footballeur brésilien au grand sourire
+Erling Haaland | Footballeur norvégien
+David Ginola | Footballeur aux cheveux longs et shampoing
+Kobe Bryant | Basketteur américain des Lakers
+Jo-Wilfried Tsonga | Tennisman français
+Gaël Monfils | Tennisman français spectaculaire
+Carlos Alcaraz | Tennisman espagnol
+Armand Duplantis | Perchiste suédois, recordman du monde
+Julian Alaphilippe | Cycliste français, champion du monde
+Pauline Ferrand-Prévot | Cycliste, gagnante du Tour de France femmes
+Charles Leclerc | Pilote de F1 monégasque
+Jeff Bezos | Fondateur d'Amazon
+Bernard Tapie | Homme d'affaires et patron de l'OM
+Boris Johnson | Ancien Premier ministre anglais décoiffé
+Camilla | Reine consort, épouse de Charles III
+Bernadette Chirac | Première dame aux pièces jaunes
+Geneviève de Fontenay | Dame au chapeau de Miss France

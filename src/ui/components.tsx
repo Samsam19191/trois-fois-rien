@@ -1,0 +1,133 @@
+import type { ComponentChildren } from 'preact';
+import { useEffect, useState } from 'preact/hooks';
+import { typo } from '../lib/text';
+import { total, type Game, type Round } from '../lib/game';
+
+export const t = typo;
+
+/** The logo doubles as the round symbols: plenty of words, one word, nothing at all. */
+export function RoundMark({ round, size = 48 }: { round: Round; size?: number }) {
+  return (
+    <svg class={`mark mark-${round}`} width={size} height={size} viewBox="0 0 48 48" aria-hidden="true">
+      <circle class="mark-disc" cx="24" cy="24" r="20.5" />
+      {round === 1 && [14, 24, 34].map((x) => <circle key={x} class="mark-dot" cx={x} cy="24" r="3.6" />)}
+      {round === 2 && <circle class="mark-dot" cx="24" cy="24" r="4.6" />}
+    </svg>
+  );
+}
+
+export function Icon({ name, size = 26 }: { name: 'back' | 'pause' | 'undo' | 'check' | 'cross' | 'next' | 'plus' | 'minus' | 'menu'; size?: number }) {
+  const d = {
+    back: 'M15 5l-7 7 7 7',
+    pause: 'M8.5 5v14M15.5 5v14',
+    undo: 'M8 5L4 9l4 4M4.5 9H14a5.5 5.5 0 010 11h-3',
+    check: 'M5 12.5l4.5 4.5L19 7.5',
+    cross: 'M6 6l12 12M18 6L6 18',
+    next: 'M9 5l7 7-7 7',
+    plus: 'M12 5v14M5 12h14',
+    minus: 'M5 12h14',
+    menu: 'M5 7h14M5 12h14M5 17h14',
+  }[name];
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d={d} />
+    </svg>
+  );
+}
+
+export function TopBar({ title, onBack }: { title: string; onBack: () => void }) {
+  return (
+    <header class="topbar">
+      <button type="button" class="round-btn" aria-label="Retour" onClick={onBack}>
+        <Icon name="back" />
+      </button>
+      <h1>{t(title)}</h1>
+    </header>
+  );
+}
+
+export interface Option<T> {
+  value: T;
+  label: string;
+}
+
+export function Segmented<T extends string | number>({ label, options, value, onChange }: { label: string; options: Option<T>[]; value: T; onChange: (v: T) => void }) {
+  return (
+    <div class="segmented" role="radiogroup" aria-label={label}>
+      {options.map((o) => (
+        <button key={o.value} type="button" role="radio" aria-checked={o.value === value} onClick={() => onChange(o.value)}>
+          {t(o.label)}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+export function Switch({ label, note, on, onChange }: { label: string; note?: string; on: boolean; onChange: (on: boolean) => void }) {
+  return (
+    <button type="button" class="switch-row" role="switch" aria-checked={on} aria-label={t(label)} onClick={() => onChange(!on)}>
+      <span class="switch-text">
+        <span>{t(label)}</span>
+        {note && <small>{t(note)}</small>}
+      </span>
+      <span class="switch" aria-hidden="true" />
+    </button>
+  );
+}
+
+/** False for a moment after the screen appears, so a tap meant for the previous screen does nothing here. */
+export function useSettled(ms: number): boolean {
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    const id = setTimeout(() => setReady(true), ms);
+    return () => clearTimeout(id);
+  }, []);
+  return ready;
+}
+
+export function ScoreTable({ game, highlight }: { game: Game; highlight?: number }) {
+  return (
+    <table class="scores">
+      <thead>
+        <tr>
+          <th scope="col">Équipe</th>
+          {([1, 2, 3] as Round[]).map((r) => (
+            <th key={r} scope="col" class={r > game.round ? 'later' : ''}>
+              <RoundMark round={r} size={26} />
+              <span class="sr">{`Manche ${r}`}</span>
+            </th>
+          ))}
+          <th scope="col">Total</th>
+        </tr>
+      </thead>
+      <tbody>
+        {game.teams.map((team, i) => (
+          <tr key={i} class={i === highlight ? 'on' : ''}>
+            <th scope="row">
+              <span class="team-name">
+                <span class="team-dot" style={{ background: team.color }}>{team.emoji}</span>
+                <span>{t(team.name)}</span>
+              </span>
+            </th>
+            {game.scores[i].map((n, r) => (
+              <td key={r} class={r + 1 > game.round ? 'later' : ''}>{r + 1 > game.round ? '·' : n}</td>
+            ))}
+            <td class="sum">{total(game.scores[i])}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  );
+}
+
+export function Sheet({ title, onClose, children }: { title: string; onClose: () => void; children: ComponentChildren }) {
+  return (
+    <div class="dialog-wrap">
+      <div class="scrim" onClick={onClose} />
+      <div class="dialog sheet" role="dialog" aria-modal="true" aria-label={t(title)}>
+        <div class="dialog-title">{t(title)}</div>
+        {children}
+      </div>
+    </div>
+  );
+}
