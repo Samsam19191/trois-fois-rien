@@ -31,6 +31,8 @@ export interface Settings {
   names: string[];
   /** Number of games started on this phone. */
   games: number;
+  /** The next game uses the cards of lib/prepared.ts. */
+  prepared: boolean;
 }
 
 export const defaultSettings = (): Settings => ({
@@ -44,6 +46,7 @@ export const defaultSettings = (): Settings => ({
   teamCount: 2,
   names: DEFAULT_TEAMS.map(() => ''),
   games: 0,
+  prepared: false,
 });
 
 const oneOf = <T>(value: unknown, allowed: readonly T[], fallback: T): T => (allowed.includes(value as T) ? (value as T) : fallback);
@@ -66,6 +69,7 @@ export function cleanSettings(raw: unknown): Settings {
     teamCount: oneOf<number>(r.teamCount, [2, 3, 4, 5, 6], d.teamCount),
     names: d.names.map((_, i) => (typeof names[i] === 'string' ? (names[i] as string).slice(0, NAME_MAX) : '')),
     games: typeof r.games === 'number' && Number.isInteger(r.games) && r.games >= 0 ? r.games : 0,
+    prepared: bool(r.prepared, d.prepared),
   };
 }
 

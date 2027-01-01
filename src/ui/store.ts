@@ -1,12 +1,13 @@
 import { useEffect, useState } from 'preact/hooks';
 import { CARDS } from '../lib/cards';
 import { drawCards, type Played } from '../lib/draw';
+import { drawPrepared } from '../lib/prepared';
 import { createGame, isRunning, pauseTurn, shownCards, type Game } from '../lib/game';
 import { teamsOf, type Settings } from '../lib/settings';
 import { KEYS, load, write } from '../lib/storage';
 import { toast } from './toast';
 
-export type Screen = 'accueil' | 'preparation' | 'regles' | 'reglages' | 'partie';
+export type Screen = 'accueil' | 'preparation' | 'regles' | 'reglages' | 'partie' | 'secret';
 
 interface State {
   screen: Screen;
@@ -76,8 +77,13 @@ export function updateSettings(patch: Partial<Settings>): void {
 /** Applies a rule to the current game, saves it, and remembers which cards have now been seen. */
 export function play(fn: (g: Game) => Game): void {
   if (!state.game) return;
-  const game = fn(state.game);
+  let game = fn(state.game);
   if (game === state.game) return;
+  if (game.prepared && game.phase === 'tour') {
+    // Used up by the first turn, not when the game is created: going back to change the teams must not waste it.
+    game = { ...game, prepared: undefined };
+    updateSettings({ prepared: false });
+  }
   let { played } = state;
   const fresh = shownCards(game).filter((id) => played[id] !== game.number);
   if (fresh.length) {
@@ -96,10 +102,12 @@ export function newGame(options: { rematch?: boolean } = {}): void {
   const { settings, played } = state;
   const last = options.rematch ? state.game : null;
   const number = settings.games + 1;
-  const cards = drawCards(CARDS, last ? { ...settings, count: last.cards.length } : settings, played, Math.random);
+  const draw = settings.prepared ? drawPrepared : drawCards;
+  const cards = draw(CARDS, last ? { ...settings, count: last.cards.length } : settings, played, Math.random);
   const teams = last?.teams ?? teamsOf(settings);
   const firstTeam = last ? (last.firstTeam + 1) % teams.length : 0;
-  const game = createGame({ number, seconds: last?.seconds ?? settings.seconds, teams, cards, firstTeam }, Date.now(), Math.random);
+  const fresh = createGame({ number, seconds: last?.seconds ?? settings.seconds, teams, cards, firstTeam }, Date.now(), Math.random);
+  const game = settings.prepared ? { ...fresh, prepared: true } : fresh;
   updateSettings({ games: number });
   set({ game, screen: 'partie' });
   save(KEYS.game, game);

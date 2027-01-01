@@ -221,7 +221,8 @@ ul, ol { list-style: none; }
 .home { justify-content: space-between; gap: 18px; overflow-y: auto; }
 .logo { margin: auto 0; text-align: center; }
 .logo-marks { display: flex; align-items: flex-end; justify-content: center; margin-bottom: 14px; }
-.logo-marks .mark + .mark { margin-left: -14px; }
+.logo-marks > span { display: flex; }
+.logo-marks > span + span { margin-left: -14px; }
 .logo h1 { font-size: clamp(52px, 17.5vw, 82px); line-height: 0.92; letter-spacing: -0.01em; }
 .logo h1 span { display: inline-block; }
 .logo p { margin: 16px auto 0; max-width: 19em; font-size: 19px; text-wrap: balance; }
@@ -274,6 +275,10 @@ ul, ol { list-style: none; }
 .rules svg { width: 30px; height: 30px; padding: 6px; border-radius: 50%; }
 .do svg { background: var(--ok); color: var(--ok-ink); }
 .dont svg { background: var(--danger); color: var(--danger-ink); }
+.secret-cards { display: flex; flex-direction: column; gap: 10px; padding-left: 34px; list-style: decimal; }
+.secret-cards li { padding-left: 4px; font-size: 19px; font-weight: 600; line-height: 1.2; }
+.secret-cards li::marker { font-size: 16px; font-weight: 500; }
+.secret-cards small { display: block; margin-top: 2px; font-size: 16px; font-weight: 500; opacity: 0.85; }
 .steps { counter-reset: s; display: flex; flex-direction: column; gap: 10px; }
 .steps li { counter-increment: s; display: grid; grid-template-columns: 30px 1fr; gap: 12px; }
 .steps li::before { content: counter(s); display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--soft); font-weight: 700; }

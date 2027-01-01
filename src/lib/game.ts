@@ -73,6 +73,8 @@ export interface Game extends Progress {
   touchedAt: number;
   /** State before the last review was confirmed, so a mistake can still be fixed afterwards. */
   before: Progress | null;
+  /** Uses the prepared cards, and nobody has played yet. Removed at the first turn. */
+  prepared?: boolean;
 }
 
 export interface NewGame {

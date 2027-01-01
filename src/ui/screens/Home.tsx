@@ -1,3 +1,4 @@
+import { useRef } from 'preact/hooks';
 import { total, type Game } from '../../lib/game';
 import { applyUpdate, useUpdateAvailable } from '../../platform/pwa';
 import { RoundMark, Screen, t } from '../components';
@@ -11,8 +12,25 @@ function summary(game: Game): string {
   return `Manche ${game.round} sur 3   ${scores}`;
 }
 
+/** "Trois fois rien", then "blabla": three taps on the empty circle, then one on the circle with three dots. */
+const SECRET = '3331';
+const TAP_WITHIN = 1500;
+
+/** Opens the secret page. Gives no sign of life before the last tap, so nobody finds it by playing with the logo. */
+function useSecretTaps(): (circle: number) => void {
+  const taps = useRef({ done: '', at: 0 });
+  return (circle) => {
+    const now = Date.now();
+    const { done, at } = taps.current;
+    const next = `${now - at < TAP_WITHIN ? done : ''}${circle}`.slice(-SECRET.length);
+    taps.current = { done: next, at: now };
+    if (next === SECRET) go('secret');
+  };
+}
+
 export function Home() {
-  const { game } = useStore();
+  const { game, settings } = useStore();
+  const tap = useSecretTaps();
   const update = useUpdateAvailable();
   return (
     <Screen class="home">
@@ -24,14 +42,15 @@ export function Home() {
       )}
       <div class="logo">
         <div class="logo-marks" aria-hidden="true">
-          <RoundMark round={1} size={104} />
-          <RoundMark round={2} size={80} />
-          <RoundMark round={3} size={58} />
+          <span onClick={() => tap(1)}><RoundMark round={1} size={104} /></span>
+          <span onClick={() => tap(2)}><RoundMark round={2} size={80} /></span>
+          <span onClick={() => tap(3)}><RoundMark round={3} size={58} /></span>
         </div>
         <h1>
           <span>Trois</span> <span>Fois</span> <span>Rien</span>
         </h1>
-        <p>{t('Les mêmes cartes, trois manches, et de moins en moins de mots.')}</p>
+        {/* The exclamation mark tells whoever set up the prepared game that it is ready. */}
+        <p>{t(`Les mêmes cartes, trois manches, et de moins en moins de mots${settings.prepared ? ' !' : '.'}`)}</p>
       </div>
       <div class="stack">
         {game && (

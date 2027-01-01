@@ -37,12 +37,20 @@ const resume = (p) => p.getByRole('button', { name: 'Reprendre' }).click();
 const open = (name) => (p) => p.getByRole('button', { name }).first().click();
 const down = async (p) => p.locator('.scroll').evaluate((el) => el.scrollTo(0, 9999));
 
+const secret = async (p) => {
+  await p.waitForTimeout(520);
+  for (const n of [3, 3, 3, 1]) await p.locator(`.logo-marks .mark-${n}`).click();
+};
+
 /** [name, saved game or null, action before the picture] */
 const SHOTS = [
   ['accueil', null],
   ['accueil-reprise', { ...base, touchedAt: 1 }],
   ['regles', null, open('Règles')],
   ['regles-bas', null, async (p) => { await open('Règles')(p); await down(p); }],
+  ['secret', null, secret],
+  ['secret-bas', null, async (p) => { await secret(p); await down(p); }],
+  ['accueil-secret', null, async (p) => { await secret(p); await p.getByRole('switch').click(); await p.getByRole('button', { name: 'Retour' }).click(); }],
   ['reglages', null, open('Réglages')],
   ['reglages-bas', null, async (p) => { await open('Réglages')(p); await down(p); }],
   ['preparation', null, open('Nouvelle partie')],

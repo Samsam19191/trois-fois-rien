@@ -7,6 +7,7 @@ import { DialogHost } from './dialog';
 import { GameScreen } from './screens/Game';
 import { Home } from './screens/Home';
 import { Rules } from './screens/Rules';
+import { Secret } from './screens/Secret';
 import { SettingsScreen } from './screens/Settings';
 import { Setup } from './screens/Setup';
 import { abandonGame, getState, pauseNow, useStore } from './store';
@@ -93,6 +94,7 @@ export function App() {
       {screen === 'preparation' && <Setup />}
       {screen === 'regles' && <Rules />}
       {screen === 'reglages' && <SettingsScreen />}
+      {screen === 'secret' && <Secret />}
       {screen === 'partie' && <Rescue><GameScreen /></Rescue>}
       <DialogHost />
       {/* Never over the clock and the card during a turn. */}
