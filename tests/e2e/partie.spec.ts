@@ -110,3 +110,11 @@ test('une carte passée ne revient pas pendant le même tour', async ({ page }) 
   await startTurn(page);
   await expect(card(page)).toHaveText(passed!);
 });
+
+test('la carte ne montre que le nom et le thème, sans phrase à lire', async ({ page }) => {
+  const game = smallGame(['Diogène', 'Le Machu Picchu']) as { cards: object[] };
+  await open(page, { game: { ...game, cards: game.cards.map((c) => ({ ...c, hint: 'Phrase qui aide trop' })) } });
+  await startTurn(page);
+  await expect(page.locator('.card')).toHaveText(/^\S+ Objet(Diogène|Le Machu Picchu)$/);
+  await expect(page.locator('body')).not.toContainText('Phrase qui aide trop');
+});

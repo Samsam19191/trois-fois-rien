@@ -1,5 +1,6 @@
-import { THEME_IDS, type Level, type ThemeId } from './cards';
+import { CARDS, THEME_IDS, type Level, type ThemeId } from './cards';
 import type { Team } from './game';
+import { PREPARED_IDS } from './prepared-ids';
 
 export const SKINS = ['acidule', 'neon', 'cabaret', 'ardoise'] as const;
 export type Skin = (typeof SKINS)[number];
@@ -31,8 +32,12 @@ export interface Settings {
   names: string[];
   /** Number of games started on this phone. */
   games: number;
-  /** The next game uses the cards of lib/prepared.ts. */
+  /** The next game uses the cards of `secretCards`. */
   prepared: boolean;
+  /** Cards of the prepared game, in order: a game of 20 cards uses the first 20, and so on. */
+  secretCards: string[];
+  /** Themes used to draw new cards for that list. */
+  secretThemes: ThemeId[];
 }
 
 export const defaultSettings = (): Settings => ({
@@ -47,16 +52,29 @@ export const defaultSettings = (): Settings => ({
   names: DEFAULT_TEAMS.map(() => ''),
   games: 0,
   prepared: false,
+  secretCards: [...PREPARED_IDS],
+  secretThemes: [...THEME_IDS],
 });
 
 const oneOf = <T>(value: unknown, allowed: readonly T[], fallback: T): T => (allowed.includes(value as T) ? (value as T) : fallback);
 const bool = (value: unknown, fallback: boolean): boolean => (typeof value === 'boolean' ? value : fallback);
 
+function themesFrom(value: unknown, fallback: ThemeId[]): ThemeId[] {
+  const themes = Array.isArray(value) ? THEME_IDS.filter((id) => value.includes(id)) : [];
+  return themes.length ? themes : fallback;
+}
+
+/** Someone may have learnt this list by heart: if an app update removed one of its cards, keep all the others. */
+function cardsFrom(value: unknown, fallback: string[]): string[] {
+  const known = new Set(CARDS.map((c) => c.id));
+  const ids = Array.isArray(value) ? [...new Set(value as string[])].filter((id) => known.has(id)) : [];
+  return ids.length ? ids.slice(0, fallback.length) : fallback;
+}
+
 /** Accepts anything read from storage and replaces what is missing or damaged with the default value. */
 export function cleanSettings(raw: unknown): Settings {
   const d = defaultSettings();
   const r = (raw && typeof raw === 'object' ? raw : {}) as Partial<Record<keyof Settings, unknown>>;
-  const themes = Array.isArray(r.themes) ? THEME_IDS.filter((id) => (r.themes as unknown[]).includes(id)) : d.themes;
   const names = Array.isArray(r.names) ? r.names : [];
   return {
     skin: oneOf(r.skin, SKINS, d.skin),
@@ -65,11 +83,13 @@ export function cleanSettings(raw: unknown): Settings {
     seconds: oneOf<number>(r.seconds, SECONDS, d.seconds),
     count: oneOf<number>(r.count, COUNTS, d.count),
     level: oneOf<Level>(r.level, ['facile', 'normal'], d.level),
-    themes: themes.length ? themes : d.themes,
+    themes: themesFrom(r.themes, d.themes),
     teamCount: oneOf<number>(r.teamCount, [2, 3, 4, 5, 6], d.teamCount),
     names: d.names.map((_, i) => (typeof names[i] === 'string' ? (names[i] as string).slice(0, NAME_MAX) : '')),
     games: typeof r.games === 'number' && Number.isInteger(r.games) && r.games >= 0 ? r.games : 0,
     prepared: bool(r.prepared, d.prepared),
+    secretCards: cardsFrom(r.secretCards, d.secretCards),
+    secretThemes: themesFrom(r.secretThemes, d.secretThemes),
   };
 }
 

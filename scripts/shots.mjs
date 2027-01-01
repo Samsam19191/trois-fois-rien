@@ -50,6 +50,7 @@ const SHOTS = [
   ['regles-bas', null, async (p) => { await open('Règles')(p); await down(p); }],
   ['secret', null, secret],
   ['secret-bas', null, async (p) => { await secret(p); await down(p); }],
+  ['secret-change', null, async (p) => { await secret(p); await p.getByRole('button', { name: 'Vedettes' }).click(); await p.getByRole('button', { name: 'Changer toute la liste' }).click(); await p.getByRole('button', { name: 'Envoyer' }).scrollIntoViewIfNeeded(); }],
   ['accueil-secret', null, async (p) => { await secret(p); await p.getByRole('switch').click(); await p.getByRole('button', { name: 'Retour' }).click(); }],
   ['reglages', null, open('Réglages')],
   ['reglages-bas', null, async (p) => { await open('Réglages')(p); await down(p); }],

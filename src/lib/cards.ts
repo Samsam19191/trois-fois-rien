@@ -17,6 +17,7 @@ export { parseCards, type Level };
 export interface GameCard {
   id: string;
   text: string;
+  /** Who or what it is. Never shown during a game: reading it out loud would give the answer away. */
   hint: string;
   theme: ThemeId;
 }

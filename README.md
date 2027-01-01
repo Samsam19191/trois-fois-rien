@@ -38,7 +38,7 @@ Girafe
 Marie Curie | Physicienne, deux prix Nobel
 ```
 
-The part after `|` is a small hint shown at the bottom of the card. Then run `npm run cards`, which looks for duplicates, spacing and accent mistakes and names that are too long. `npm run cards -- --relire` also lists cards that look alike.
+The part after `|` says who or what it is. It is never shown during a game, since reading it out loud would give the answer away. Then run `npm run cards`, which looks for duplicates, spacing and accent mistakes and names that are too long. `npm run cards -- --relire` also lists cards that look alike.
 
 The list was put together for this game. Two open sources helped choose and check it: the public [Wikimedia pageview statistics](https://dumps.wikimedia.org/other/pageviews/readme.html) (CC0), to know which names people look up most in French, and French Wikipedia article titles, to check spellings. No text was copied from either.
 

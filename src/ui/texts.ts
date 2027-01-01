@@ -18,7 +18,7 @@ export const ROUND_TEXTS: Record<Round, RoundTexts> = {
     intro: 'Faites deviner chaque carte en parlant autant que vous voulez.',
     dos: ["L'équipe peut proposer autant de réponses qu'elle veut.", 'Vous bloquez ? Passez : la carte reviendra plus tard.'],
     donts: ['Dire un mot à deviner, même en partie ou traduit.', 'Épeler ou donner des lettres.'],
-    tip: "L'indice en petit est permis. Et écoutez les autres équipes : les mêmes cartes reviennent aux manches 2 et 3.",
+    tip: 'Écoutez aussi les autres équipes : les mêmes cartes reviennent aux manches 2 et 3.',
   },
   2: {
     name: 'Un seul mot',

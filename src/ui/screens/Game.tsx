@@ -259,7 +259,6 @@ function PlayingCard({ card }: { card: Game['cards'][number] }) {
     <article class="card">
       <span class="card-theme"><span aria-hidden="true">{theme.emoji}</span> {t(theme.label)}</span>
       <h1 style={{ '--size': nameSize(card.text) }} data-testid="carte">{card.text}</h1>
-      <p class="card-hint">{card.hint}</p>
     </article>
   );
 }

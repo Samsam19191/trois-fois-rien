@@ -102,8 +102,10 @@ export function newGame(options: { rematch?: boolean } = {}): void {
   const { settings, played } = state;
   const last = options.rematch ? state.game : null;
   const number = settings.games + 1;
-  const draw = settings.prepared ? drawPrepared : drawCards;
-  const cards = draw(CARDS, last ? { ...settings, count: last.cards.length } : settings, played, Math.random);
+  const choice = last ? { ...settings, count: last.cards.length } : settings;
+  const cards = settings.prepared
+    ? drawPrepared(CARDS, settings.secretCards, choice, played, Math.random)
+    : drawCards(CARDS, choice, played, Math.random);
   const teams = last?.teams ?? teamsOf(settings);
   const firstTeam = last ? (last.firstTeam + 1) % teams.length : 0;
   const fresh = createGame({ number, seconds: last?.seconds ?? settings.seconds, teams, cards, firstTeam }, Date.now(), Math.random);

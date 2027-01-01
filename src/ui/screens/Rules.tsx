@@ -46,8 +46,6 @@ export function Rules() {
         <section class="panel">
           <h2>{t('En cas de faute')}</h2>
           <p>{t("Un mot interdit a échappé à quelqu'un ? Le tour s'arrête et la carte retourne dans la pioche. Touchez Pause, puis « Faute ».")}</p>
-          <h2>{t("L'indice")}</h2>
-          <p>{t("Certaines cartes portent un indice en petit. Il aide la personne qui fait deviner, et elle peut s'en servir à la première manche.")}</p>
           <h2>{t('La fin')}</h2>
           <p>{t("Après la troisième manche, l'équipe qui a le plus de points gagne.")}</p>
         </section>

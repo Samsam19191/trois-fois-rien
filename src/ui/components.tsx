@@ -1,7 +1,9 @@
 import type { ComponentChildren } from 'preact';
 import { useEffect, useState } from 'preact/hooks';
+import { THEME_IDS, THEMES, type ThemeId } from '../lib/cards';
 import { typo } from '../lib/text';
 import { total, type Game, type Round } from '../lib/game';
+import { toast } from './toast';
 
 export const t = typo;
 
@@ -60,6 +62,28 @@ export function Segmented<T extends string | number>({ label, options, value, on
         </button>
       ))}
     </div>
+  );
+}
+
+export function ThemeChips({ value, onChange }: { value: ThemeId[]; onChange: (themes: ThemeId[]) => void }) {
+  const toggle = (id: ThemeId) => {
+    const themes = THEME_IDS.filter((x) => (x === id ? !value.includes(x) : value.includes(x)));
+    if (themes.length) onChange(themes);
+    else toast('Gardez au moins un thème.');
+  };
+  return (
+    <>
+      <div class="chips">
+        {THEMES.map((th) => (
+          <button key={th.id} type="button" class="chip" aria-pressed={value.includes(th.id)} onClick={() => toggle(th.id)}>
+            <span aria-hidden="true">{th.emoji}</span> {t(th.name)}
+          </button>
+        ))}
+      </div>
+      {value.length < THEME_IDS.length && (
+        <button type="button" class="link" onClick={() => onChange([...THEME_IDS])}>{t('Tout cocher')}</button>
+      )}
+    </>
   );
 }
 

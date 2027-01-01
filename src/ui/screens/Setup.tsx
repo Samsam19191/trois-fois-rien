@@ -1,11 +1,10 @@
-import { CARDS, THEME_IDS, THEMES, type Level, type ThemeId } from '../../lib/cards';
+import { CARDS, type Level } from '../../lib/cards';
 import { eligible, unseenCount } from '../../lib/draw';
 import { COUNTS, DEFAULT_TEAMS, MIN_TEAMS, NAME_MAX, SECONDS } from '../../lib/settings';
 import { plural } from '../../lib/text';
-import { Icon, Screen, Segmented, t, TopBar } from '../components';
+import { Icon, Screen, Segmented, t, ThemeChips, TopBar } from '../components';
 import { confirmDialog } from '../dialog';
 import { go, newGame, updateSettings, useStore } from '../store';
-import { toast } from '../toast';
 
 export function Setup() {
   const { settings: s, game, played } = useStore();
@@ -13,12 +12,6 @@ export function Setup() {
   const unseen = unseenCount(CARDS, s, played);
   const count = Math.min(s.count, available);
   const minutes = Math.ceil((count * 0.75) / 5) * 5;
-
-  const toggleTheme = (id: ThemeId) => {
-    const themes = THEME_IDS.filter((x) => (x === id ? !s.themes.includes(x) : s.themes.includes(x)));
-    if (themes.length) updateSettings({ themes });
-    else toast('Gardez au moins un thème.');
-  };
 
   const start = async () => {
     if (game && !(await confirmDialog({ title: t('Remplacer la partie en cours ?'), message: t('Ses scores seront perdus.'), confirmLabel: t('Remplacer'), danger: true }))) return;
@@ -81,16 +74,7 @@ export function Setup() {
 
         <section class="panel">
           <h2>{t('Thèmes des cartes')}</h2>
-          <div class="chips">
-            {THEMES.map((th) => (
-              <button key={th.id} type="button" class="chip" aria-pressed={s.themes.includes(th.id)} onClick={() => toggleTheme(th.id)}>
-                <span aria-hidden="true">{th.emoji}</span> {t(th.name)}
-              </button>
-            ))}
-          </div>
-          {s.themes.length < THEME_IDS.length && (
-            <button type="button" class="link" onClick={() => updateSettings({ themes: [...THEME_IDS] })}>{t('Tout cocher')}</button>
-          )}
+          <ThemeChips value={s.themes} onChange={(themes) => updateSettings({ themes })} />
           <p class="note">{t(available < s.count ? `Ces choix ne donnent que ${plural(available, 'carte')}.` : `Encore ${plural(unseen, 'carte jamais vue', 'cartes jamais vues')} sur ce téléphone.`)}</p>
         </section>
       </div>

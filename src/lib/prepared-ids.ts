@@ -1,7 +1,8 @@
 import { slug } from './text';
 
 /**
- * A game whose cards are known in advance, so that one team can learn them and amaze the others.
+ * The first list of a game whose cards are known in advance, so that one team can learn them and amaze the others.
+ * It stays until someone asks for new cards.
  * The order matters: a game of 20 cards uses the first 20, and so on. Each part mixes every theme, like a normal draw.
  */
 export const PREPARED_IDS: string[] = [

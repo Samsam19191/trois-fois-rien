@@ -71,19 +71,17 @@ test('toutes les cartes tiennent dans leur cadre, et les boutons sont grands et 
   const tooBig = await page.evaluate((cards) => {
     const box = document.querySelector<HTMLElement>('.card')!;
     const name = box.querySelector<HTMLElement>('h1')!;
-    const hint = box.querySelector<HTMLElement>('.card-hint')!;
     const theme = box.querySelector<HTMLElement>('.card-theme')!;
     const bad: string[] = [];
     for (const c of cards) {
       name.textContent = c.text;
       name.style.setProperty('--size', String(c.size));
-      hint.textContent = c.hint;
       const n = name.getBoundingClientRect();
-      const fits = name.scrollWidth <= name.clientWidth + 1 && n.top >= theme.getBoundingClientRect().bottom && n.bottom <= hint.getBoundingClientRect().top + 1 && box.scrollHeight <= box.clientHeight + 1;
+      const fits = name.scrollWidth <= name.clientWidth + 1 && n.top >= theme.getBoundingClientRect().bottom && n.bottom <= box.getBoundingClientRect().bottom - 10 && box.scrollHeight <= box.clientHeight + 1;
       if (!fits || parseFloat(getComputedStyle(name).fontSize) < 25) bad.push(c.text);
     }
     return bad;
-  }, all.map((c) => ({ text: c.text, hint: c.hint, size: nameSize(c.text) })));
+  }, all.map((c) => ({ text: c.text, size: nameSize(c.text) })));
   expect(tooBig).toEqual([]);
 
   const view = page.viewportSize()!;

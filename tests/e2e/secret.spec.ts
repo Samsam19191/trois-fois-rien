@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 import { PREPARED_IDS } from '../../src/lib/prepared-ids';
-import { answer, button, jump, later, open, savedGame, smallGame, startTurn } from './helpers';
+import { answer, button, jump, KEYS, later, open, savedGame, smallGame, startTurn } from './helpers';
 
 const circle = (page: Page, n: number) => page.locator(`.logo-marks .mark-${n}`);
 const title = (page: Page) => page.getByRole('heading', { name: 'Partie secrète' });
@@ -100,4 +100,87 @@ test('le piège préparé pendant une autre partie attend la suivante', async ({
   await button(page, 'Remplacer').click();
   await expect(page.getByRole('heading', { name: 'Blabla' })).toBeVisible();
   expect(await cardIds(page)).toEqual(first(40));
+});
+
+const list = (page: Page) => page.locator('.secret-cards li > span').evaluateAll((els) => els.map((el) => el.firstChild!.textContent!));
+const savedList = (page: Page): Promise<string[]> => page.evaluate((k) => JSON.parse(localStorage.getItem(k)!).secretCards, KEYS.settings);
+
+test('la liste secrète se change partie par partie, avec les thèmes choisis, et la partie l’utilise', async ({ page }) => {
+  await open(page);
+  await jump(page, 600);
+  await tapCircles(page, [3, 3, 3, 1]);
+  const before = await list(page);
+  await button(page, 'Changer ces 20 cartes').first().click();
+  const first20 = await list(page);
+  expect(first20.slice(20)).toEqual(before.slice(20));
+  expect(first20.slice(0, 20).filter((c) => before.includes(c))).toEqual([]);
+  await button(page, 'Changer ces 10 cartes').first().click();
+  await button(page, 'Annuler').click();
+  expect(await list(page)).toEqual(first20);
+  await button(page, 'Annuler').click();
+  expect(await list(page)).toEqual(before);
+  await expect(button(page, 'Annuler')).toHaveCount(0);
+
+  // Only two themes. They change nothing until new cards are asked for.
+  for (const name of ['Vedettes', 'Personnages', 'Histoire et arts', 'Films, télé et chansons', 'Lieux', 'Objets', 'Métiers et rôles', 'Sports et activités', 'Expressions et fêtes']) {
+    await button(page, name).click();
+  }
+  expect(await list(page)).toEqual(before);
+  await button(page, 'Changer toute la liste').click();
+  await expect(page.getByText('Nouvelle liste prête')).toBeVisible();
+  const changed = await list(page);
+  expect(new Set([...changed, ...before]).size).toBe(120);
+  await page.getByRole('switch', { name: 'Piéger la prochaine partie' }).click();
+
+  // Still there after closing the app, with its own themes.
+  await page.reload();
+  await jump(page, 600);
+  await tapCircles(page, [3, 3, 3, 1]);
+  expect(await list(page)).toEqual(changed);
+  await expect(button(page, 'Vedettes')).toHaveAttribute('aria-pressed', 'false');
+  const ids = await savedList(page);
+  await button(page, 'Retour').click();
+  await button(page, 'Nouvelle partie').click();
+  await expect(button(page, 'Vedettes')).toHaveAttribute('aria-pressed', 'true');
+  await button(page, 'Commencer').click();
+  await expect(page.getByRole('heading', { name: 'Blabla' })).toBeVisible();
+  expect(await cardIds(page)).toEqual(ids.slice(0, 40).sort());
+  expect(new Set((await savedGame(page)).cards.map((c: { theme: string }) => c.theme))).toEqual(new Set(['animaux', 'table']));
+});
+
+test('la liste secrète s’envoie par le menu de partage, ou se copie', async ({ page }) => {
+  await page.addInitScript(() => {
+    const w = window as unknown as { sent: string[]; mode: string };
+    w.sent = [];
+    w.mode = 'ok';
+    const share = (d: { text: string }) => {
+      w.sent.push(d.text);
+      return w.mode === 'ok' ? Promise.resolve() : Promise.reject(new DOMException('', w.mode));
+    };
+    Object.defineProperty(navigator, 'share', { configurable: true, value: share });
+  });
+  const set = (mode: string) => page.evaluate((m) => void ((window as unknown as { mode: string }).mode = m), mode);
+  const sent = () => page.evaluate(() => (window as unknown as { sent: string[] }).sent);
+  await open(page);
+  await jump(page, 600);
+  await tapCircles(page, [3, 3, 3, 1]);
+  await button(page, 'Envoyer la liste').click();
+  expect((await sent())[0]).toMatch(/^Dans toutes les parties\n1\. Philippe Katerine/);
+  await set('AbortError');
+  await button(page, 'Envoyer la liste').click();
+  await expect(page.locator('.toast')).toHaveCount(0);
+  await set('NotAllowedError');
+  await button(page, 'Envoyer la liste').click();
+  await expect(page.getByText('La liste n’a pas pu être envoyée.')).toBeVisible();
+  expect(await sent()).toHaveLength(3);
+
+  // Without a share menu, the list goes to the clipboard.
+  await page.evaluate(() => {
+    Object.defineProperty(navigator, 'share', { configurable: true, value: undefined });
+    const writeText = (text: string) => Promise.resolve((window as unknown as { sent: string[] }).sent.push(text));
+    Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText } });
+  });
+  await button(page, 'Envoyer la liste').click();
+  await expect(page.getByText('Liste copiée.')).toBeVisible();
+  expect(await sent()).toHaveLength(4);
 });
